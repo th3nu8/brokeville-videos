@@ -1,0 +1,104 @@
+[
+ {
+  "voice": "en-US-GuyNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-GuyNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-GuyNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-GuyNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-AndrewNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-AndrewNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-RogerNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-RogerNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-RogerNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-RogerNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-ChristopherNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-ChristopherNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-ChristopherNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-ChristopherNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EricNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-EricNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EricNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-EricNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianNeural",
+  "pitch": "+60Hz",
+  "file": "en-US-BrianNeural_p60.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianNeural",
+  "pitch": "+100Hz",
+  "file": "en-US-BrianNeural_p100.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EmmaNeural",
+  "pitch": "+40Hz",
+  "file": "en-US-EmmaNeural_p40.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EmmaNeural",
+  "pitch": "+70Hz",
+  "file": "en-US-EmmaNeural_p70.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AnaNeural",
+  "pitch": "-20Hz",
+  "file": "en-US-AnaNeural_p-20.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AnaNeural",
+  "pitch": "-40Hz",
+  "file": "en-US-AnaNeural_p-40.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-MaisieNeural",
+  "pitch": "-30Hz",
+  "file": "en-GB-MaisieNeural_p-30.mp3",
+  "ok": true
+ }
+]
