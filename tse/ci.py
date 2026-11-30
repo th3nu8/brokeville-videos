@@ -4,7 +4,7 @@
     python tse/ci.py render <name> <spec>      render frames for spec "seg:a-b,seg:a-b" into stage/
     python tse/ci.py finish <name>             merge stage/ frames, grade+captions+audio+encode -> videos/<name>.mp4
 The engine checkout lives in $ENGINE (default ./engine). Settings for a job: jobs/<name>/render.json
-  {"res": "1080x1920", "samples": 24, "quality": "final", "shards": 16}
+  {"res": "720x1280", "samples": 12, "quality": "final", "shards": 16, "out": "1080x1920"}
 """
 import glob, json, os, shutil, subprocess, sys, time
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,7 +17,7 @@ import plan_story  # noqa: E402
 FPS, SEGMENTS, frames_of, build = plan_story.load(os.path.dirname(os.path.abspath(__file__)))
 '''
 def cfg(name):
-    c = {"res": "1080x1920", "samples": 24, "quality": "final", "shards": 16}
+    c = {"res": "720x1280", "samples": 12, "quality": "final", "shards": 16, "out": "1080x1920"}
     p = os.path.join(REPO, "jobs", name, "render.json")
     if os.path.exists(p): c.update(json.load(open(p)))
     return c
@@ -101,7 +101,11 @@ def finish(name):
         shutil.copy(f, dst)
     subprocess.run([sys.executable, os.path.join(B, "tools", "story_render.py"), d, "--only-post"], check=True)
     os.makedirs(os.path.join(REPO, "videos"), exist_ok=True)
-    shutil.copy(os.path.join(d, "out.mp4"), os.path.join(REPO, "videos", name + ".mp4"))
+    c = cfg(name); W, H = c.get("out", "1080x1920").split("x")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(d, "out.mp4"), "-vf",
+                    "scale=%s:%s:flags=lanczos,unsharp=5:5:0.4" % (W, H), "-c:v", "libx264", "-preset", "slow", "-crf", "18",
+                    "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart",
+                    os.path.join(REPO, "videos", name + ".mp4")], check=True)
     stats = []
     for s in glob.glob(os.path.join(REPO, "stage", "stats_*.json")): stats += json.load(open(s))
     pf = [s["per_frame"] for s in stats]
