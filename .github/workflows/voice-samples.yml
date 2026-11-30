@@ -1,0 +1,22 @@
+# Records a sample line with every English edge-tts voice when jobs/_voices/request.json is pushed.
+name: Voice samples
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/_voices/request.json"]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q edge-tts
+      - run: python tse/voice_samples.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs/_voices && git commit -m "Voice samples (edge-tts, all English voices)"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((k*5)); done
