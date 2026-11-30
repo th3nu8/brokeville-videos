@@ -1,0 +1,49 @@
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart packagekit.service php8.3-fpm.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+00:00.405  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.405  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+00:00.408  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.408  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+00:00.582  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.582  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+01:08.352  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0073.png'
+02:04.996  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0074.png'
+03:01.371  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0075.png'
+03:57.468  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0076.png'
+04:53.277  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0077.png'
+05:49.674  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0078.png'
+06:46.253  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0079.png'
+07:43.957  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0080.png'
+ /home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/render/blender_render.py:477: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = ng
+
+::error title=render failed 0:73-81::/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/render/blender_render.py:477: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0%0A  scene.compositing_node_group = ng
+render failed 0:73-81
+00:00.410  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.411  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+00:00.413  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.413  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+00:00.585  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/ARLRDBD.TTF' not found
+00:00.585  reports          | ERROR Unable to pack file, source path '/c/Windows/Fonts/arialbd.ttf' not found
+00:47.495  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0073.png'
+01:43.990  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0074.png'
+02:40.230  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0075.png'
+03:36.344  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0076.png'
+04:32.349  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0077.png'
+05:28.518  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0078.png'
+06:24.812  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0079.png'
+07:22.406  render           | Saved: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/0/frames/0080.png'
+ /home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/render/blender_render.py:477: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  scene.compositing_node_group = ng
+
+::error title=render failed 0:73-81::/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/render/blender_render.py:477: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0%0A  scene.compositing_node_group = ng
+render failed 0:73-81
