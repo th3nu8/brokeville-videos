@@ -1,0 +1,39 @@
+# Records the narration for jobs/<name>/ with the engine's voice program (Microsoft edge-tts by default)
+# when jobs/<name>/voice.json is pushed. Commits jobs/<name>/audio/vo_raw.* + jobs/<name>/voice_done.json to main.
+# voice.json: {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}
+name: Roblox voice
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/*/voice.json"]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env: { VOICE_ONLY: "1" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: pick
+        run: |
+          n=$(git diff --name-only HEAD~1 HEAD | grep -m1 -E '^jobs/[^/]+/voice.json$' | cut -d/ -f2 || true)
+          [ -n "$n" ] || { echo "no voice job in this push"; exit 1; }
+          echo "name=$n" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: set -o pipefail; tse/setup_runner.sh 2>&1 | tee voice.log
+      - run: |
+          set -o pipefail
+          python tse/voice_ci.py "${{ steps.pick.outputs.name }}" 2>&1 | tee -a voice.log
+      - if: failure()
+        run: tse/push_log.sh voice.log "voice-${{ steps.pick.outputs.name }}"
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - name: commit voice
+        run: |
+          n="${{ steps.pick.outputs.name }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "jobs/$n/audio" "jobs/$n/voice_done.json"
+          git commit -m "Voice for $n"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((k*5)); done

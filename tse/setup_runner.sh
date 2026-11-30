@@ -2,10 +2,14 @@
 # Prepare a GitHub runner: GL/EGL libs for Blender's EEVEE (software), ffmpeg, Python packages, pinned engine checkout.
 set -euo pipefail
 retry() { for k in 1 2 3 4; do "$@" && return 0; echo "retry $k: $*"; sleep $((k * 10)); done; echo "::error title=setup failed::$*"; return 1; }
+if [ -z "${VOICE_ONLY:-}" ]; then
 retry sudo apt-get update -qq
 retry sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libglx-mesa0 \
   libgbm1 libvulkan1 mesa-vulkan-drivers libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 >/dev/null
 retry pip install -q "bpy==$(cat tse/BPY)" numpy scipy pillow opencv-python-headless soundfile
+else
+retry pip install -q edge-tts numpy scipy soundfile kokoro-onnx
+fi
 SHA=$(cat tse/ENGINE_SHA)
 if [ ! -d engine/.git ]; then
   git init -q engine && git -C engine remote add origin https://github.com/CocajolaOffical/town-story-engine.git

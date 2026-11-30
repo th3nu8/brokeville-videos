@@ -1,0 +1,1109 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "teacher": "teacher",
+  "fogg": "fogg"
+ },
+ "beats": [
+  {
+   "text": "In this town, every compliment makes you float one foot higher.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -9,
+     0.5,
+     -90
+    ],
+    "mia": [
+     6,
+     -1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -1,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -1,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 3.0,
+     "dur": 0.5,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Say nice shoes, and boom, you're off the ground.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -2,
+     0.5,
+     20
+    ],
+    "mia": [
+     3,
+     0.5,
+     -30
+    ]
+   },
+   "flying": {
+    "jax": 3.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -2,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 6.5,
+     "dur": 0.4,
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Jax is so popular, he floats to school every morning.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "flying": {
+    "jax": 6.0
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "bus": "w6",
+   "life": [
+    4,
+    2
+   ]
+  },
+  {
+   "text": "He eats his pizza in the air.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     10
+    ]
+   },
+   "flying": {
+    "jax": 5.0
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    }
+   ],
+   "life": [
+    4,
+    2
+   ]
+  },
+  {
+   "text": "Teachers float. Moms float. The mailman hasn't touched the ground in years.",
+   "set": "driveway",
+   "place": {
+    "teacher": [
+     -5,
+     0.5,
+     20
+    ],
+    "mom": [
+     0,
+     0.5,
+     0
+    ],
+    "fogg": [
+     5,
+     0.5,
+     -20
+    ]
+   },
+   "flying": {
+    "teacher": 4.0,
+    "mom": 5.0,
+    "fogg": 7.0
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "wave",
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w2"
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "at": "w2"
+    },
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The only way down is an insult. Each one drops you a foot.",
+   "set": "baseplate",
+   "place": {
+    "jax": [
+     2,
+     0.5,
+     -20
+    ],
+    "mia": [
+     -3,
+     0.5,
+     30
+    ]
+   },
+   "flying": {
+    "jax": 5.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      2,
+      0.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 3.5,
+     "dur": 0.35,
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo. Nobody has ever complimented me. Not once.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -20,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    4,
+    1
+   ]
+  },
+  {
+   "text": "Even my mom just says I'm okay. Okay doesn't count.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     30
+    ],
+    "mom": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "flying": {
+    "mom": 1.0
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My feet have never left the floor.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But my best friend Mia gets compliments all day.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     -6,
+     0.5,
+     -90
+    ],
+    "leo": [
+     4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 1.2,
+     "dur": 0.4,
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ]
+  },
+  {
+   "text": "Nice hair. Cool backpack. Great jokes.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     4,
+     0.5,
+     -40
+    ]
+   },
+   "flying": {
+    "mia": 1.2
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 2.4,
+     "dur": 0.3,
+     "at": "w0"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 3.8,
+     "dur": 0.3,
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 5.4,
+     "dur": 0.3,
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -25,
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w0",
+     0.4
+    ],
+    [
+     "ding",
+     "w2",
+     0.4
+    ],
+    [
+     "ding",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "By lunch, she was floating over the cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     3,
+     2.0,
+     -30
+    ]
+   },
+   "flying": {
+    "mia": 9.0
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -35,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ]
+  },
+  {
+   "text": "By recess, she was higher than the swings.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "mia": [
+     0,
+     -2,
+     0
+    ],
+    "leo": [
+     4,
+     1.0,
+     -30
+    ]
+   },
+   "flying": {
+    "mia": 13.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -35,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Then the whole school started a contest. Who can compliment Mia the most?",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     20
+    ],
+    "mia": [
+     3,
+     -2,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 16.0
+   },
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 18,
+     "cols": 6,
+     "gap": 2.2,
+     "back": 3.0,
+     "row": 2.3,
+     "appear": "w3",
+     "appear_step": 0.03
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      3,
+      -2
+     ],
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She shot up into the clouds.",
+   "set": "baseplate",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 6.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 45.0,
+     "dur": 1.1,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kids were still yelling, you're so brave, Mia! She went even higher.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     20
+    ],
+    "mia": [
+     3,
+     -3,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 26.0
+   },
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 18,
+     "cols": 6,
+     "gap": 2.2,
+     "back": 3.0,
+     "row": 2.3,
+     "loop": "wave",
+     "loop_at": "w3"
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 34.0,
+     "dur": 0.8,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody would say one mean thing to her. Nobody except me.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w0",
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "I had to be the worst best friend ever.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I looked up and yelled the meanest things I could think of.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -40,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Mia, your jokes are not funny. She dropped a foot.",
+   "set": "baseplate",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 12.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 10.5,
+     "dur": 0.3,
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "You snore like a truck. Two feet.",
+   "set": "baseplate",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 10.5
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 8.5,
+     "dur": 0.3,
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Your hair looks like a broom. Ten feet.",
+   "set": "baseplate",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     5,
+     2,
+     -40
+    ]
+   },
+   "flying": {
+    "mia": 8.5
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 5.0,
+     "dur": 0.4,
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Your handwriting looks like a chicken wrote it. Twenty feet. She was coming down fast.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     -1,
+     0
+    ],
+    "leo": [
+     6,
+     1.0,
+     -60
+    ]
+   },
+   "flying": {
+    "mia": 9.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 4.0,
+     "dur": 0.6,
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      1.6,
+      0.2
+     ],
+     "at": "w10"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I caught her right before she hit the ground.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     -1,
+     0
+    ],
+    "leo": [
+     1.6,
+     0.2,
+     90
+    ]
+   },
+   "flying": {
+    "mia": 3.0
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "land",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "scoop",
+     "target": "mia",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "She looked at me and said, Leo, you're the best friend ever.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -1.8,
+     0.5,
+     60
+    ],
+    "mia": [
+     1.8,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "love",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "to": "leo",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And for the first time in my life, my feet left the floor.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     3,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 2.5,
+     "dur": 0.5,
+     "at": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  }
+ ]
+}
