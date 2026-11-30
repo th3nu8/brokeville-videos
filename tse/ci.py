@@ -70,9 +70,9 @@ def render(name, spec):
     stats = []
     for piece in spec.split(","):
         i, rng = piece.split(":"); i = int(i)
-        sd = os.path.join(d, "segs", str(i)); bake = os.path.join(sd, "bake.json")
-        if not os.path.exists(bake):
-            shutil.copy(os.path.join(REPO, "bakes", str(i), "bake.json"), bake) if os.path.exists(os.path.join(REPO, "bakes", str(i), "bake.json")) else None
+        sd = os.path.join(d, "segs", str(i)); bake = os.path.join(sd, "bake.json"); os.makedirs(sd, exist_ok=True)
+        src = os.path.join(REPO, "bakes", str(i), "bake.json")
+        if os.path.exists(src): shutil.copy(src, bake)
         fdir = os.path.join(sd, "frames"); os.makedirs(fdir, exist_ok=True)
         cmd = [blender, "-b", "--python", os.path.join(B, "render", "blender_render.py"), "--", bake, fdir,
                "--res", c["res"], "--samples", str(c["samples"]), "--blur", "0.0", "--dof", "0", "--frames", rng]
