@@ -2,6 +2,7 @@
 
 | # | Date | Title | Premise | Hook action | Video | Metricool post |
 |---|------|-------|---------|-------------|-------|----------------|
+| r001 | 2026-11-30 | Don't Compliment MIA | every compliment makes you float a foot; insults bring you down | Jax sprints and lifts off the sidewalk on a compliment | videos/r001_compliment_float.mp4 | 448282863 (17:00 America/Chicago) |
 
 # Brokeville episode log
 
