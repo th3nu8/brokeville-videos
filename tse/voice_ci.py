@@ -4,7 +4,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENG = os.path.join(REPO, "engine")
 name = sys.argv[1]
 job = os.path.join(REPO, "jobs", name)
-v = {"provider": "edge", "voice": "en-US-AnaNeural", "speed": 1.1, "pitch": "-20Hz"}
+v = {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}
 v.update(json.load(open(os.path.join(job, "voice.json"))))
 key = {"edge": "edge_voice", "kokoro": "kokoro_voice", "elevenlabs": "elevenlabs_voice"}[v["provider"]]
 s = json.load(open(os.path.join(ENG, "settings.json")))
@@ -15,7 +15,7 @@ os.makedirs(os.path.join(clip, "audio"), exist_ok=True)
 shutil.copy(os.path.join(job, "script.txt"), clip)
 for f in glob.glob(os.path.join(clip, "audio", "vo_raw.*")): os.remove(f)
 if v["provider"] == "edge" and v.get("pitch"):
-    # same call as the engine's make_voice.edge(), plus edge-tts's pitch option (the kid voice is Ana at -20Hz)
+    # same call as the engine's make_voice.edge(), plus edge-tts's pitch option (only used when voice.json sets a pitch)
     import asyncio, edge_tts
     text = open(os.path.join(clip, "script.txt"), encoding="utf8").read().strip()
     rate = "%+d%%" % round((float(v["speed"]) - 1.0) * 100)
