@@ -1,0 +1,45 @@
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart packagekit.service php8.3-fpm.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Traceback (most recent call last):
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 117, in <module>
+    {"plan": lambda: plan(name), "render": lambda: render(name, sys.argv[3]), "finish": lambda: finish(name)}[cmd]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 117, in <lambda>
+    {"plan": lambda: plan(name), "render": lambda: render(name, sys.argv[3]), "finish": lambda: finish(name)}[cmd]()
+                                                   ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 75, in render
+    shutil.copy(os.path.join(REPO, "bakes", str(i), "bake.json"), bake) if os.path.exists(os.path.join(REPO, "bakes", str(i), "bake.json")) else None
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/shutil.py", line 262, in copyfile
+    with open(dst, 'wb') as fdst:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/1/bake.json'
+Traceback (most recent call last):
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 117, in <module>
+    {"plan": lambda: plan(name), "render": lambda: render(name, sys.argv[3]), "finish": lambda: finish(name)}[cmd]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 117, in <lambda>
+    {"plan": lambda: plan(name), "render": lambda: render(name, sys.argv[3]), "finish": lambda: finish(name)}[cmd]()
+                                                   ~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/brokeville-videos/brokeville-videos/tse/ci.py", line 75, in render
+    shutil.copy(os.path.join(REPO, "bakes", str(i), "bake.json"), bake) if os.path.exists(os.path.join(REPO, "bakes", str(i), "bake.json")) else None
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/shutil.py", line 262, in copyfile
+    with open(dst, 'wb') as fdst:
+         ~~~~^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/demo/segs/1/bake.json'
