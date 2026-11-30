@@ -74,15 +74,24 @@ def render(name, spec):
         src = os.path.join(REPO, "bakes", str(i), "bake.json")
         if os.path.exists(src): shutil.copy(src, bake)
         fdir = os.path.join(sd, "frames"); os.makedirs(fdir, exist_ok=True)
-        cmd = [blender, "-b", "--python", os.path.join(B, "render", "blender_render.py"), "--", bake, fdir,
-               "--res", c["res"], "--samples", str(c["samples"]), "--blur", "0.0", "--dof", "0", "--frames", rng]
-        if c.get("quality"): cmd += ["--quality", c["quality"]]
-        t = time.time(); r = subprocess.run(cmd, capture_output=True, text=True); dt = time.time() - t
-        if "RENDERED" not in r.stdout:
-            print(r.stdout[-4000:], r.stderr[-4000:])
-            tail = (r.stderr.strip() or r.stdout.strip())[-900:].replace("%", "%25").replace("\r", "").replace("\n", "%0A")
-            print("::error title=render failed %s::%s" % (piece, tail)); sys.exit("render failed %s" % piece)
-        a, b = map(int, rng.split("-")); stats.append({"piece": piece, "sec": round(dt, 1), "per_frame": round(dt / (b - a + 1), 2)})
+        a, b = map(int, rng.split("-")); CH = int(c.get("chunk", 6)); t = time.time()
+        for c0 in range(a, b + 1, CH):
+            c1 = min(b, c0 + CH - 1)
+            cmd = [blender, "-b", "--python", os.path.join(B, "render", "blender_render.py"), "--", bake, fdir,
+                   "--res", c["res"], "--samples", str(c["samples"]), "--blur", "0.0", "--dof", "0", "--frames", "%d-%d" % (c0, c1)]
+            if c.get("quality"): cmd += ["--quality", c["quality"]]
+            for attempt in range(3):
+                r = subprocess.run(cmd, capture_output=True, text=True)
+                if "RENDERED" in r.stdout: break
+                print("chunk %d:%d-%d exit %s (attempt %d)" % (i, c0, c1, r.returncode, attempt + 1), flush=True)
+                print(r.stdout[-2500:], r.stderr[-2500:], flush=True)
+            else:
+                tail = ("exit %s " % r.returncode) + (r.stderr.strip() or r.stdout.strip())[-700:]
+                print("::error title=render failed %d:%d-%d::%s" % (i, c0, c1, tail.replace("%", "%25").replace("\n", "%0A")))
+                sys.exit("render failed %d:%d-%d" % (i, c0, c1))
+            print("rendered %d:%d-%d in %.0fs" % (i, c0, c1, time.time() - t), flush=True)
+        dt = time.time() - t
+        stats.append({"piece": piece, "sec": round(dt, 1), "per_frame": round(dt / (b - a + 1), 2)})
         print(stats[-1], flush=True)
         data = json.load(open(bake))
         post.captions(fdir, data)          # same per-segment overlay pass run.py does after rendering
