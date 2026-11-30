@@ -1,0 +1,1697 @@
+[
+ {
+  "voice": "en-AU-WilliamMultilingualNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-AU",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-AU-WilliamMultilingualNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-AU-WilliamMultilingualNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-AU",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-AU-WilliamMultilingualNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-AU-WilliamMultilingualNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-AU",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-AU-WilliamMultilingualNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-AU-NatashaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-AU",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-AU-NatashaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-CA-ClaraNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-CA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-CA-ClaraNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-CA-LiamNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-CA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-CA-LiamNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-CA-LiamNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-CA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-CA-LiamNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-CA-LiamNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-CA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-CA-LiamNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-HK-YanNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-HK",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-HK-YanNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-HK-SamNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-HK",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-HK-SamNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-HK-SamNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-HK",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-HK-SamNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-HK-SamNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-HK",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-HK-SamNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-IN",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IN-NeerjaExpressiveNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IN-NeerjaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-IN",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IN-NeerjaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IN-PrabhatNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-IN",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IN-PrabhatNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IN-PrabhatNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-IN",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IN-PrabhatNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IN-PrabhatNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-IN",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IN-PrabhatNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IE-ConnorNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-IE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IE-ConnorNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IE-ConnorNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-IE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IE-ConnorNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IE-ConnorNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-IE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IE-ConnorNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-IE-EmilyNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-IE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-IE-EmilyNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-KE-AsiliaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-KE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-KE-AsiliaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-KE-ChilembaNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-KE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-KE-ChilembaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-KE-ChilembaNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-KE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-KE-ChilembaNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-KE-ChilembaNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-KE",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-KE-ChilembaNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NZ-MitchellNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-NZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NZ-MitchellNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NZ-MitchellNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-NZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NZ-MitchellNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NZ-MitchellNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-NZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NZ-MitchellNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NZ-MollyNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-NZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NZ-MollyNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NG-AbeoNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-NG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NG-AbeoNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NG-AbeoNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-NG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NG-AbeoNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NG-AbeoNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-NG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NG-AbeoNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-NG-EzinneNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-NG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-NG-EzinneNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-PH-JamesNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-PH",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-PH-JamesNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-PH-JamesNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-PH",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-PH-JamesNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-PH-JamesNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-PH",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-PH-JamesNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-PH-RosaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-PH",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-PH-RosaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-SG-LunaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-SG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-SG-LunaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-SG-WayneNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-SG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-SG-WayneNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-SG-WayneNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-SG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-SG-WayneNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-SG-WayneNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-SG",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-SG-WayneNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-ZA-LeahNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-ZA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-ZA-LeahNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-ZA-LukeNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-ZA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-ZA-LukeNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-ZA-LukeNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-ZA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-ZA-LukeNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-ZA-LukeNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-ZA",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-ZA-LukeNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-TZ-ElimuNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-TZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-TZ-ElimuNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-TZ-ElimuNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-TZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-TZ-ElimuNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-TZ-ElimuNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-TZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-TZ-ElimuNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-TZ-ImaniNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-TZ",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-TZ-ImaniNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-LibbyNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-LibbyNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-MaisieNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-MaisieNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-MaisieNeural",
+  "pitch": "+15Hz",
+  "gender": "Female",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-MaisieNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-MaisieNeural",
+  "pitch": "+30Hz",
+  "gender": "Female",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-MaisieNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-RyanNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-RyanNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-RyanNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-RyanNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-RyanNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-RyanNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-SoniaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-SoniaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-ThomasNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-ThomasNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-ThomasNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-ThomasNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-GB-ThomasNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-GB",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Positive"
+   ]
+  },
+  "file": "en-GB-ThomasNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AvaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Expressive",
+    "Caring",
+    "Pleasant",
+    "Friendly"
+   ]
+  },
+  "file": "en-US-AvaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EmmaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Cheerful",
+    "Clear",
+    "Conversational"
+   ]
+  },
+  "file": "en-US-EmmaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AnaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Cartoon",
+    "Conversation"
+   ],
+   "VoicePersonalities": [
+    "Cute"
+   ]
+  },
+  "file": "en-US-AnaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AnaNeural",
+  "pitch": "+15Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Cartoon",
+    "Conversation"
+   ],
+   "VoicePersonalities": [
+    "Cute"
+   ]
+  },
+  "file": "en-US-AnaNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AnaNeural",
+  "pitch": "+30Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Cartoon",
+    "Conversation"
+   ],
+   "VoicePersonalities": [
+    "Cute"
+   ]
+  },
+  "file": "en-US-AnaNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewMultilingualNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewMultilingualNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewMultilingualNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewMultilingualNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AndrewMultilingualNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Warm",
+    "Confident",
+    "Authentic",
+    "Honest"
+   ]
+  },
+  "file": "en-US-AndrewMultilingualNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AriaNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Positive",
+    "Confident"
+   ]
+  },
+  "file": "en-US-AriaNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-AvaMultilingualNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Expressive",
+    "Caring",
+    "Pleasant",
+    "Friendly"
+   ]
+  },
+  "file": "en-US-AvaMultilingualNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianMultilingualNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianMultilingualNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianMultilingualNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianMultilingualNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-BrianMultilingualNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Approachable",
+    "Casual",
+    "Sincere"
+   ]
+  },
+  "file": "en-US-BrianMultilingualNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-ChristopherNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Reliable",
+    "Authority"
+   ]
+  },
+  "file": "en-US-ChristopherNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-ChristopherNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Reliable",
+    "Authority"
+   ]
+  },
+  "file": "en-US-ChristopherNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-ChristopherNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Reliable",
+    "Authority"
+   ]
+  },
+  "file": "en-US-ChristopherNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EmmaMultilingualNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "Conversation",
+    "Copilot"
+   ],
+   "VoicePersonalities": [
+    "Cheerful",
+    "Clear",
+    "Conversational"
+   ]
+  },
+  "file": "en-US-EmmaMultilingualNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EricNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-EricNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EricNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-EricNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-EricNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-EricNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-GuyNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Passion"
+   ]
+  },
+  "file": "en-US-GuyNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-GuyNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Passion"
+   ]
+  },
+  "file": "en-US-GuyNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-GuyNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Passion"
+   ]
+  },
+  "file": "en-US-GuyNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-JennyNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "General"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Considerate",
+    "Comfort"
+   ]
+  },
+  "file": "en-US-JennyNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-MichelleNeural",
+  "pitch": "+0Hz",
+  "gender": "Female",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Friendly",
+    "Pleasant"
+   ]
+  },
+  "file": "en-US-MichelleNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-RogerNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Lively"
+   ]
+  },
+  "file": "en-US-RogerNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-RogerNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Lively"
+   ]
+  },
+  "file": "en-US-RogerNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-RogerNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Lively"
+   ]
+  },
+  "file": "en-US-RogerNeural_p30.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-SteffanNeural",
+  "pitch": "+0Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-SteffanNeural.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-SteffanNeural",
+  "pitch": "+15Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-SteffanNeural_p15.mp3",
+  "ok": true
+ },
+ {
+  "voice": "en-US-SteffanNeural",
+  "pitch": "+30Hz",
+  "gender": "Male",
+  "locale": "en-US",
+  "tags": {
+   "ContentCategories": [
+    "News",
+    "Novel"
+   ],
+   "VoicePersonalities": [
+    "Rational"
+   ]
+  },
+  "file": "en-US-SteffanNeural_p30.mp3",
+  "ok": true
+ }
+]
