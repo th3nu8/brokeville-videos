@@ -1,0 +1,111 @@
+"""GitHub Actions driver for Town Story Engine renders (jobs/<name>/ -> videos/<name>.mp4).
+
+    python tse/ci.py plan   <name>             prepare clip, bake every segment, print shard matrix (GITHUB_OUTPUT)
+    python tse/ci.py render <name> <spec>      render frames for spec "seg:a-b,seg:a-b" into stage/
+    python tse/ci.py finish <name>             merge stage/ frames, grade+captions+audio+encode -> videos/<name>.mp4
+The engine checkout lives in $ENGINE (default ./engine). Settings for a job: jobs/<name>/render.json
+  {"res": "1080x1920", "samples": 24, "quality": "final", "shards": 16}
+"""
+import glob, json, os, shutil, subprocess, sys, time
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ENG = os.path.abspath(os.environ.get("ENGINE", os.path.join(REPO, "engine")))
+B = os.path.join(ENG, "bounce")
+STUB = '''import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+import plan_story  # noqa: E402
+FPS, SEGMENTS, frames_of, build = plan_story.load(os.path.dirname(os.path.abspath(__file__)))
+'''
+def cfg(name):
+    c = {"res": "1080x1920", "samples": 24, "quality": "final", "shards": 16}
+    p = os.path.join(REPO, "jobs", name, "render.json")
+    if os.path.exists(p): c.update(json.load(open(p)))
+    return c
+def clip(name):
+    d = os.path.join(B, "clips", name)
+    if not os.path.exists(os.path.join(d, "story.py")):
+        shutil.copytree(os.path.join(REPO, "jobs", name), d, dirs_exist_ok=True)
+        open(os.path.join(d, "story.py"), "w").write(STUB)
+    return d
+def nseg(d):
+    sys.path.insert(0, os.path.join(B, "tools"))
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("story", os.path.join(d, "story.py"))
+    st = importlib.util.module_from_spec(spec); spec.loader.exec_module(st)
+    return st
+def plan(name):
+    d = clip(name); st = nseg(d); c = cfg(name)
+    counts = []
+    for i in range(len(st.SEGMENTS)):
+        r = subprocess.run([sys.executable, os.path.join(B, "run.py"), os.path.join(d, "story.py"), "--fps", str(st.FPS),
+                            "--out", os.path.join(d, "segs", str(i)), "--curves"], env=dict(os.environ, SEG=str(i)),
+                           capture_output=True, text=True)
+        if r.returncode: print(r.stdout[-3000:], r.stderr[-3000:]); sys.exit("bake failed for segment %d" % i)
+        counts.append(len(json.load(open(os.path.join(d, "segs", str(i), "bake.json")))["frames"]))
+    total = sum(counts); n = max(1, min(int(c["shards"]), total // 12 or 1))
+    per = -(-total // n)
+    shards, cur, room = [], [], per
+    for i, cnt in enumerate(counts):
+        a = 1
+        while a <= cnt:
+            b = min(cnt, a + room - 1); cur.append("%d:%d-%d" % (i, a, b)); room -= b - a + 1; a = b + 1
+            if room == 0: shards.append(",".join(cur)); cur, room = [], per
+    if cur: shards.append(",".join(cur))
+    os.makedirs(os.path.join(REPO, "bakes"), exist_ok=True)
+    for i in range(len(counts)):
+        os.makedirs(os.path.join(REPO, "bakes", str(i)), exist_ok=True)
+        shutil.copy(os.path.join(d, "segs", str(i), "bake.json"), os.path.join(REPO, "bakes", str(i), "bake.json"))
+    mat = [{"i": k, "spec": s} for k, s in enumerate(shards)]
+    print("frames", total, "segments", counts, "shards", len(mat))
+    if os.environ.get("GITHUB_OUTPUT"):
+        open(os.environ["GITHUB_OUTPUT"], "a").write("shards=%s\nframes=%d\n" % (json.dumps(mat), total))
+    return mat
+def render(name, spec):
+    d = clip(name); st = nseg(d); c = cfg(name)
+    sys.path.insert(0, os.path.join(B, "tools")); import post
+    blender = os.path.join(REPO, "tse", "bin", "blender")
+    stats = []
+    for piece in spec.split(","):
+        i, rng = piece.split(":"); i = int(i)
+        sd = os.path.join(d, "segs", str(i)); bake = os.path.join(sd, "bake.json")
+        if not os.path.exists(bake):
+            shutil.copy(os.path.join(REPO, "bakes", str(i), "bake.json"), bake) if os.path.exists(os.path.join(REPO, "bakes", str(i), "bake.json")) else None
+        fdir = os.path.join(sd, "frames"); os.makedirs(fdir, exist_ok=True)
+        cmd = [blender, "-b", "--python", os.path.join(B, "render", "blender_render.py"), "--", bake, fdir,
+               "--res", c["res"], "--samples", str(c["samples"]), "--blur", "0.0", "--dof", "0", "--frames", rng]
+        if c.get("quality"): cmd += ["--quality", c["quality"]]
+        t = time.time(); r = subprocess.run(cmd, capture_output=True, text=True); dt = time.time() - t
+        if "RENDERED" not in r.stdout: print(r.stdout[-4000:], r.stderr[-4000:]); sys.exit("render failed %s" % piece)
+        a, b = map(int, rng.split("-")); stats.append({"piece": piece, "sec": round(dt, 1), "per_frame": round(dt / (b - a + 1), 2)})
+        print(stats[-1], flush=True)
+        data = json.load(open(bake))
+        post.captions(fdir, data)          # same per-segment overlay pass run.py does after rendering
+        out = os.path.join(REPO, "stage", "segs", str(i), "frames"); os.makedirs(out, exist_ok=True)
+        for f in glob.glob(os.path.join(fdir, "*.png")):
+            n = int(os.path.basename(f)[:-4])
+            if a <= n <= b: shutil.copy(f, out)
+    json.dump(stats, open(os.path.join(REPO, "stage", "stats_%s.json" % os.environ.get("SHARD", "0")), "w"))
+def finish(name):
+    d = clip(name)
+    for i in sorted(glob.glob(os.path.join(REPO, "bakes", "*"))):
+        os.makedirs(os.path.join(d, "segs", os.path.basename(i)), exist_ok=True)
+        shutil.copy(os.path.join(i, "bake.json"), os.path.join(d, "segs", os.path.basename(i), "bake.json"))
+    for f in glob.glob(os.path.join(REPO, "stage", "segs", "*", "frames", "*.png")):
+        seg = f.split(os.sep)[-3]; dst = os.path.join(d, "segs", seg, "frames"); os.makedirs(dst, exist_ok=True)
+        shutil.copy(f, dst)
+    subprocess.run([sys.executable, os.path.join(B, "tools", "story_render.py"), d, "--only-post"], check=True)
+    os.makedirs(os.path.join(REPO, "videos"), exist_ok=True)
+    shutil.copy(os.path.join(d, "out.mp4"), os.path.join(REPO, "videos", name + ".mp4"))
+    stats = []
+    for s in glob.glob(os.path.join(REPO, "stage", "stats_*.json")): stats += json.load(open(s))
+    pf = [s["per_frame"] for s in stats]
+    res = {"video": "videos/%s.mp4" % name, "shards": len(glob.glob(os.path.join(REPO, "stage", "stats_*.json"))),
+           "avg_sec_per_frame": round(sum(pf) / max(1, len(pf)), 2), "max_shard_sec": max([s["sec"] for s in stats] or [0]),
+           "settings": cfg(name), "finished": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())}
+    json.dump(res, open(os.path.join(REPO, "jobs", name, "result.json"), "w"), indent=1)
+    for p in glob.glob(os.path.join(d, "sheet*.jpg")) + glob.glob(os.path.join(d, "*sheet*.jpg")):
+        shutil.copy(p, os.path.join(REPO, "jobs", name))
+    print(res)
+if __name__ == "__main__":
+    cmd, name = sys.argv[1], sys.argv[2]
+    {"plan": lambda: plan(name), "render": lambda: render(name, sys.argv[3]), "finish": lambda: finish(name)}[cmd]()

@@ -1,0 +1,78 @@
+# Renders a Town Story Engine Roblox Short when jobs/<name>/render.json is pushed.
+# Result: videos/<name>.mp4 + jobs/<name>/result.json committed to main.
+name: Roblox render
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/*/render.json"]
+permissions:
+  contents: write
+concurrency:
+  group: roblox-render
+  cancel-in-progress: false
+env:
+  PYTHONHASHSEED: "0"
+  LP_NUM_THREADS: "4"
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      name: ${{ steps.pick.outputs.name }}
+      shards: ${{ steps.bake.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: pick
+        run: |
+          n=$(git diff --name-only HEAD~1 HEAD | grep -m1 -E '^jobs/[^/]+/render.json$' | cut -d/ -f2 || true)
+          [ -n "$n" ] || { echo "no job in this push"; exit 1; }
+          echo "name=$n" >> "$GITHUB_OUTPUT"; echo "job: $n"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: tse/BPY }
+      - run: tse/setup_runner.sh
+      - id: bake
+        run: python tse/ci.py plan "${{ steps.pick.outputs.name }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: bakes, path: bakes, retention-days: 3 }
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: tse/BPY }
+      - run: tse/setup_runner.sh
+      - uses: actions/download-artifact@v4
+        with: { name: bakes, path: bakes }
+      - run: python tse/ci.py render "${{ needs.plan.outputs.name }}" "${{ matrix.shard.spec }}"
+        env: { SHARD: "${{ matrix.shard.i }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "frames-${{ matrix.shard.i }}", path: stage, retention-days: 2 }
+  finish:
+    needs: [plan, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: tse/BPY }
+      - run: tse/setup_runner.sh
+      - uses: actions/download-artifact@v4
+        with: { name: bakes, path: bakes }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "frames-*", path: stage, merge-multiple: true }
+      - run: python tse/ci.py finish "${{ needs.plan.outputs.name }}"
+      - name: commit video
+        run: |
+          n="${{ needs.plan.outputs.name }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "videos/$n.mp4" "jobs/$n"
+          git commit -m "Render $n (Roblox Short)"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((k*5)); done

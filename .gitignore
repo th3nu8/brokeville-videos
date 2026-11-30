@@ -12,3 +12,6 @@ episodes/*/preview*.log
 episodes/*/preview_frames.txt
 episodes/*/labels/
 episodes/*/preview/
+engine/
+stage/
+bakes/
