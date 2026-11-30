@@ -17,8 +17,10 @@ Archived formats (don't make these any more): `RUNBOOK-explainers.md` (3D explai
   one-word captions, music and foley are all automatic.
 - **Narrator:** first person, **"I" = Leo** (cast `red`). Recurring friends: Mia (`mia`), Jax (`jax`). Give each video
   its own premise and at most 4 named characters.
-- **Voice:** the engine's voice program, Microsoft **edge-tts `en-US-AndrewNeural`, speed 1.1** (the guide's free
-  default). It can't be reached from this workspace, so it runs on GitHub (step 2). Same voice on every video.
+- **Voice:** a kid's voice from the engine's voice program (Microsoft edge-tts): **`en-US-AnaNeural`, pitch `-20Hz`,
+  speed 1.1**. Ana is Microsoft's US child voice, lowered 20 Hz into a boy's range (~257 Hz); it was picked on
+  2026-11-30 after measuring all 47 English edge voices and 28 Kokoro voices. edge-tts can't be reached from this
+  workspace, so it runs on GitHub (step 2). Same voice on every video.
 - **Audience:** NOT made for kids (YouTube setting), but everything is kid-safe. Cartoon peril only. No gore, no
   realistic weapons on people, no real tragedies, no real brands or creators' names inside the story. Original
   stories only. Never copy another creator's script.
@@ -61,7 +63,7 @@ pip `bpy` module. The engine's own docs are your reference. Read them before sta
 
 ```bash
 N=r<NNN>_<slug>; cd ~/bv
-echo '{"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}' > jobs/$N/voice.json
+echo '{"provider": "edge", "voice": "en-US-AnaNeural", "pitch": "-20Hz", "speed": 1.1}' > jobs/$N/voice.json
 git add jobs/$N && git commit -qm "Voice job $N" && git pull -q --rebase && git push -q
 S=$(git rev-parse HEAD)
 # poll (Actions API is blocked here, but check-runs works):
