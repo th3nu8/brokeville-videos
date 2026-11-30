@@ -9,6 +9,15 @@ TEXT = REQ["text"]; RATE = REQ.get("rate", "+10%")
 async def main():
     vs = [v for v in await edge_tts.list_voices() if v["Locale"].startswith("en-")]
     meta = []
+    if REQ.get("only"):                       # explicit [voice, pitch] pairs
+        byname = {v["ShortName"]: v for v in vs}
+        for name, p in REQ["only"]:
+            f = os.path.join(OUT, "%s_p%s.mp3" % (name, p.replace("Hz", "").replace("+", "")))
+            try: await edge_tts.Communicate(TEXT, name, rate=RATE, pitch=p).save(f); ok = os.path.getsize(f) > 2000
+            except Exception as e: print("fail", name, p, e); ok = False
+            meta.append({"voice": name, "pitch": p, "file": os.path.basename(f), "ok": ok}); print(meta[-1], flush=True)
+        json.dump(meta, open(os.path.join(REPO, "jobs", "_voices", "edge_extra.json"), "w"), indent=1)
+        return
     for v in vs:
         name = v["ShortName"]; kid = "Child" in str(v.get("VoiceTag", {})) or name.split("-")[-1].replace("Neural", "") in ("Ana", "Maisie")
         pitches = ["+0Hz"] + (REQ.get("pitches", ["+15Hz", "+30Hz"]) if (v["Gender"] == "Male" or kid) else [])
