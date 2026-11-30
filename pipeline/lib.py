@@ -226,12 +226,12 @@ def avatar(loc, rz=0.0, shirt="3a7bd5", pants="2b3a55", hair="4a2c17", skin=SKIN
         b = box((0.27 * sx, -0.6, 0.93), (0.3, 0.06, 0.08), hair or "3a2a1a", head, r=0.03); brows.append(b)
     a["eyes"] = eyes; a["pupils"] = pupils; a["brows"] = brows
     mouth = []
-    for i in range(5):
-        u = (i - 2) / 2
-        mouth.append(box((u * 0.12, -0.6, 0.36 - (1 - u * u) * 0.06), (0.08, 0.05, 0.05), "3a1414", head, r=0.02))
+    for i in range(9):
+        u = (i - 4) / 4
+        mouth.append(box((u * 0.26, -0.6, 0.36 - (1 - u * u) * 0.07), (0.1, 0.05, 0.06), "2a1010", head, r=0.025))
     a["mouth"] = mouth
     mo = sph((0, -0.6, 0.34), (0.32, 0.06, 0.2), "4a1414", head); a["mouth_open"] = mo
-    sph((0, -0.615, 0.29), (0.18, 0.03, 0.07), "e86a6a", mo); mo.scale = (0.0001,) * 3
+    sph((0, -0.615, 0.29), (0.18, 0.03, 0.07), "e86a6a", mo); mo["s0"] = tuple(mo.scale); mo.scale = (0.0001,) * 3
     if shades:
         box((0, -0.64, 0.7), (0.9, 0.06, 0.26), "111111", head, metal=0.6, rough=0.15, r=0.04)
     if hat == "crown":
@@ -252,13 +252,16 @@ def avatar(loc, rz=0.0, shirt="3a7bd5", pants="2b3a55", hair="4a2c17", skin=SKIN
 
 def set_mouth(a, kind):
     open_ = kind == "open"
-    a["mouth_open"].scale = (1, 1, 1) if open_ else (0.0001,) * 3
+    a["mouth_open"].scale = tuple(a["mouth_open"].get("s0", (1, 1, 1))) if open_ else (0.0001,) * 3
+    n = len(a["mouth"]); h = (n - 1) / 2
     for i, b in enumerate(a["mouth"]):
-        u = (i - 2) / 2
+        u = (i - h) / h
         b.hide_render = open_
-        if kind == "smile": b.location.z = 0.36 - (1 - u * u) * 0.07
-        elif kind == "sad": b.location.z = 0.26 + (1 - u * u) * 0.07
-        elif kind == "flat": b.location.z = 0.3
+        k = {"smile": -0.08, "sad": 0.08, "flat": 0.0}.get(kind)
+        if k is not None:
+            base = 0.37 if kind == "smile" else (0.26 if kind == "sad" else 0.3)
+            b.location.z = base + k * (1 - u * u)
+            b.rotation_euler = (0, math.atan(2 * k * u / 0.26 * (0.26 if n == 5 else 1)), 0)
     for i, br in enumerate(a["brows"]):
         sx = -1 if i == 0 else 1
         if kind == "sad": br.rotation_euler = (0, 0.35 * sx, 0); br.location.z = 0.95
@@ -394,7 +397,7 @@ def bush(loc, s=1.0):
         box((x * s, y * s, z * s), (a * s, a * s, a * 0.9 * s), random.choice(["3fa34d", "2f9e44", "4cb85c"]), r, r=0.25 * s)
     if random.random() < 0.5:
         for k in range(3):
-            sph((random.uniform(-0.8, 0.8) * s, -0.75 * s, random.uniform(0.6, 1.2) * s), (0.22 * s,) * 3, random.choice(["ff6b9a", "ffd34d", "ffffff"]))
+            sph((random.uniform(-0.8, 0.8) * s, -0.75 * s, random.uniform(0.6, 1.2) * s), (0.22 * s,) * 3, random.choice(["ff6b9a", "ffd34d", "ffffff"]), r)
     return r
 def lamp(loc):
     r = empty(loc)
