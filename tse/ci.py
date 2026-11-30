@@ -40,7 +40,10 @@ def plan(name):
         r = subprocess.run([sys.executable, os.path.join(B, "run.py"), os.path.join(d, "story.py"), "--fps", str(st.FPS),
                             "--out", os.path.join(d, "segs", str(i)), "--curves"], env=dict(os.environ, SEG=str(i)),
                            capture_output=True, text=True)
-        if r.returncode: print(r.stdout[-3000:], r.stderr[-3000:]); sys.exit("bake failed for segment %d" % i)
+        if r.returncode:
+            print(r.stdout[-3000:], r.stderr[-3000:])
+            print("::error title=bake failed %d::%s" % (i, (r.stderr or r.stdout)[-900:].replace("%", "%25").replace("\n", "%0A")))
+            sys.exit("bake failed for segment %d" % i)
         counts.append(len(json.load(open(os.path.join(d, "segs", str(i), "bake.json")))["frames"]))
     total = sum(counts); n = max(1, min(int(c["shards"]), total // 12 or 1))
     per = -(-total // n)
@@ -75,7 +78,10 @@ def render(name, spec):
                "--res", c["res"], "--samples", str(c["samples"]), "--blur", "0.0", "--dof", "0", "--frames", rng]
         if c.get("quality"): cmd += ["--quality", c["quality"]]
         t = time.time(); r = subprocess.run(cmd, capture_output=True, text=True); dt = time.time() - t
-        if "RENDERED" not in r.stdout: print(r.stdout[-4000:], r.stderr[-4000:]); sys.exit("render failed %s" % piece)
+        if "RENDERED" not in r.stdout:
+            print(r.stdout[-4000:], r.stderr[-4000:])
+            tail = (r.stderr.strip() or r.stdout.strip())[-900:].replace("%", "%25").replace("\r", "").replace("\n", "%0A")
+            print("::error title=render failed %s::%s" % (piece, tail)); sys.exit("render failed %s" % piece)
         a, b = map(int, rng.split("-")); stats.append({"piece": piece, "sec": round(dt, 1), "per_frame": round(dt / (b - a + 1), 2)})
         print(stats[-1], flush=True)
         data = json.load(open(bake))

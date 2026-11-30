@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
 # Prepare a GitHub runner: GL/EGL libs for Blender's EEVEE (software), ffmpeg, Python packages, pinned engine checkout.
 set -euo pipefail
-sudo apt-get update -qq
-sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libglx-mesa0 \
+retry() { for k in 1 2 3 4; do "$@" && return 0; echo "retry $k: $*"; sleep $((k * 10)); done; echo "::error title=setup failed::$*"; return 1; }
+retry sudo apt-get update -qq
+retry sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libglx-mesa0 \
   libgbm1 libvulkan1 mesa-vulkan-drivers libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 >/dev/null
-pip install -q "bpy==$(cat tse/BPY)" numpy scipy pillow opencv-python-headless soundfile
+retry pip install -q "bpy==$(cat tse/BPY)" numpy scipy pillow opencv-python-headless soundfile
 SHA=$(cat tse/ENGINE_SHA)
 if [ ! -d engine/.git ]; then
   git init -q engine && git -C engine remote add origin https://github.com/CocajolaOffical/town-story-engine.git
 fi
-git -C engine fetch -q --depth 1 origin "$SHA" && git -C engine checkout -q FETCH_HEAD
+retry git -C engine fetch -q --depth 1 origin "$SHA"; git -C engine checkout -q FETCH_HEAD
 python - <<PY
 import json
 json.dump({"voice": {"provider": "kokoro", "speed": 1.1, "kokoro_voice": "am_puck"},
