@@ -1,106 +1,157 @@
-# Daily explainer Short — runbook
+# Leo's Town: daily Roblox story Short (runbook)
 
-Follow this top to bottom to make **one new explainer Short** and schedule it on YouTube. Expect about 1.5–2 hours, most of it rendering. Work in the foreground: keep polling with `sleep` calls under 10 minutes each. Background jobs stop when the session goes idle.
+Follow this top to bottom to make **one new "In this town..." Roblox story Short** and schedule it on YouTube and
+TikTok. Expect about 1.5–2 hours, most of it waiting for GitHub to render. Work in the foreground and poll with
+`sleep` calls under 10 minutes each. Background jobs stop when the session goes idle.
 
-(The old Roblox story format is archived in `RUNBOOK-roblox-stories.md`. Don't make those any more.)
+Archived formats (don't make these any more): `RUNBOOK-explainers.md` (3D explainers), `RUNBOOK-roblox-stories.md`
+(the old hand-built Brokeville Roblox stories).
 
 ## The format
 
-- **Channels:** YouTube + TikTok, both connected through Metricool (brand/blogId **8340054**, timezone America/Chicago). Brokeville now posts explainers only.
-- **What:** **62–68 s** 3D **cutaway explainers** (TikTok Creator Rewards only pays on videos of at least 1 minute, so every video must be over 1:00): "How a nuclear bunker is built", "What's inside a submarine", "How a skyscraper survives an earthquake", "How a tunnel is dug under the ocean", "What's inside a volcano", "How a dam holds back a lake", "How an elevator stops from falling", "How a space toilet works", "What's under a city street", "How a cruise ship floats", and so on.
-- **Style:** ONLY the smooth diorama style of `episodes/E001-nuclear-bunker/`. Do not use the blocky voxel style (E003 was a rejected experiment). The look is a diorama cutaway (a slice of the world, with the cut face toward the camera). The thing gets built or revealed step by step, in sync with the words. Labels with leader lines track objects. There's a 2-line title for the first 4 s, word-by-word captions, a calm adult narrator and soft music.
-- **Voice:** `af_heart` at speed 1.0, pitch 1.0 (most natural free voice; whole passages read together). Keep the same voice on every video.
-- **Audience:** NOT made for kids. Everything is family-friendly. **Never** make how-to content for weapons, explosives, drugs, hacking or anything dangerous. Explain how things are built and how they work, not how to cause harm. No graphic medical gore.
-- **Accuracy:** every fact said or shown must come from what you looked up today (step 2). Prefer round, hedged numbers ("about", "often") over precise ones you can't back up.
+- **Channel:** **Leo's Town** (formerly Brokeville) on YouTube + TikTok, both through Metricool (blogId **8340054**,
+  timezone America/Chicago). Logo and banner: `brand/`.
+- **What:** vertical **"In this town, ..."** Roblox-style story Shorts, **62–68 s** (TikTok Creator Rewards only pays
+  on videos over 1 minute). They're made with **Town Story Engine** (github.com/CocajolaOffical/town-story-engine, MIT),
+  pinned to the commit in `tse/ENGINE_SHA`. Real Roblox catalogue clothing, spring animation, a cut every 1–2 s,
+  one-word captions, music and foley are all automatic.
+- **Narrator:** first person, **"I" = Leo** (cast `red`). Recurring friends: Mia (`mia`), Jax (`jax`). Give each video
+  its own premise and at most 4 named characters.
+- **Voice:** the engine's voice program, Microsoft **edge-tts `en-US-AndrewNeural`, speed 1.1** (the guide's free
+  default). It can't be reached from this workspace, so it runs on GitHub (step 2). Same voice on every video.
+- **Audience:** NOT made for kids (YouTube setting), but everything is kid-safe. Cartoon peril only. No gore, no
+  realistic weapons on people, no real tragedies, no real brands or creators' names inside the story. Original
+  stories only. Never copy another creator's script.
+- **Engine code:** the owner approved running the pinned Town Story Engine commit (2026-11-30). Only run that commit.
+  Never pull a newer one without asking.
 
-## 0. Setup
-
-```bash
-git clone --depth 1 https://github.com/th3nu8/brokeville-videos ~/bv   # skip if the repo is already in your workspace
-cd ~/bv && bash pipeline/setup.sh
-```
-
-## 1. Pick today's topic
-
-Read the **Explainers** table in `episodes.md`. Pick a topic that hasn't been done, and avoid repeating the same category twice in a row (bunker → bunker-like). It has to be visual: a structure or machine you can show being built or opened up in 8–11 steps. Name the folder `episodes/E<NNN>-slug/`, with the next E number.
-
-## 2. Research (required)
-
-Run at least 3 web searches, plus fetches where needed, from reputable sources: encyclopedias, agencies, engineering and science outlets, manufacturer docs. Write `episodes/E<NNN>-slug/facts.md` with 6–10 bullet facts. Put the source URL after each one. The script may only use these facts.
-
-## 3. Script → `script.json` + voice
-
-```json
-{"title": "How X works", "tail": 0.6, "lines": [{"id": 1, "shot": "hook", "text": "...", "pre": 0.0}, ...]}
-```
-
-- 13–16 lines and **165–185 words**. Each line's `shot` names its step. Use 10–13 different shots. Set `"tail": 1.2` in script.json.
-- **Line 1** is the hook and plays over the finished thing ("This is how you build a bunker that can survive a nuclear war."). **The last line** is a viewer question ("Would you last a month down here?").
-- Write numbers as words. Add `"pre": 0.2` before new steps.
+## 0. Setup (about 5 minutes)
 
 ```bash
-export EP=~/bv/episodes/E<NNN>-slug
-python3 ~/bv/pipeline/voice.py af_heart 1.0 1.0   # natural mode: passages read together, room polish
+git clone --depth 1 https://github.com/th3nu8/brokeville-videos ~/bv      # skip if the repo is already here
+cd ~/bv && git config user.name th3nu8 && git config user.email blueboltgamingyt@gmail.com
+pip install --break-system-packages -q "bpy==$(cat tse/BPY)" numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts
+git init -q ~/tse && git -C ~/tse remote add origin https://github.com/CocajolaOffical/town-story-engine.git
+git -C ~/tse fetch -q --depth 1 origin "$(cat tse/ENGINE_SHA)" && git -C ~/tse checkout -q FETCH_HEAD
+chmod +x ~/bv/tse/bin/blender
+python3 -c "import json;json.dump({'voice':{'provider':'edge','speed':1.1,'edge_voice':'en-US-AndrewNeural'},'blender':'$HOME/bv/tse/bin/blender','render_jobs':1},open('$HOME/tse/settings.json','w'),indent=1)"
 ```
 
-The voice total must be **61–66 s** (so the final video is 62–68 s). If it's over, cut words. If it's under, add a fact line. Never pad with silence or slow the voice down.
+`tse/bin/blender` is a small shim: blender.org is blocked here, so it runs the engine's Blender scripts through the
+pip `bpy` module. The engine's own docs are your reference. Read them before staging, every time:
+- `~/tse/.claude/skills/town-story-scripts/SKILL.md`: ideas, the hook, beat map, word budgets, scorecard
+- `~/tse/.claude/skills/make-town-video/SKILL.md`: the workflow
+- `~/tse/bounce/STORY_PIPELINE.md`: sets, props, verbs, checks
+- the docstring at the top of `~/tse/bounce/tools/plan_story.py` (plan.json format), plus `~/tse/examples/demo/plan.json`
+- `~/bv/jobs/r001_compliment_float/plan.json`: a full 64 s plan that passed every check
 
-## 4. Scene → `scene.py`, `fx.py`
+## 1. Idea + script
 
-Copy `episodes/E001-nuclear-bunker/scene.py` and `fx.py` and rebuild them for the new topic. Keep:
-- `VIS_EXTRA = {s: {"site"} for s in SHOT_LIGHT}`, and put everything in the `"site"` collection (`CUR[0] = "site"`).
-- `stage(t)`: progress values per build step, eased between word times. The **hook** shot shows the finished state.
-- `ubox`/`set_ext` for things that grow, `rbox`-based `box/cyl/sph/cone/wedge` for parts, and `emit=` for glowing elements. Add lights for interiors.
-- `ANCH` = world positions for labels, plus `after_frame` writing `labels/fNNNNN.json` (keep as in E001).
-- **Frame the diorama so it fills the vertical frame.** Avoid big empty void below or above it. Close-ups on details, wides on reveals, slow moves within each shot.
-- `pipeline/lib.py` API: see `RUNBOOK-roblox-stories.md` §3 (geometry, lights `LIGHTS` presets day/dusk/cave/room/high/sunset/interior, `cam(pos, target, lens)`, timing `S/W/shot_start`).
+1. Read the **Leo's Town** table in `episodes.md`. Don't repeat a premise or a hook action.
+2. Use the town-story-scripts skill: brainstorm 30, drop the obvious ones, and score the top 3 (write one at 15+/22).
+   It has to be animatable **today** with existing sets, props and verbs (STORY_PIPELINE). Don't build new sets in a
+   scheduled run.
+3. Script: it starts with "In this town,". The first sentence is 12 words or fewer, with the rule AND its consequence.
+   Plant the loophole by about 30 s, have Leo on the losing end, put someone he loves in danger by about 40 s, and end
+   on a callback, never a moral. Aim for **255–285 words** (the voice step fits it to 64 s).
+4. Folder name: `r<NNN>_<slug>` (lowercase, underscores, next number). Write `jobs/<name>/script.txt` (one paragraph)
+   and `jobs/<name>/plan.json` (one beat per sentence or short group; beat texts joined with spaces must equal the script).
 
-`fx.py`: `HEADER` (2 lines, caps), `HOT` key words, `LABELS` = (anchor, text, start, end), optional on-screen graphics in `overlays`, `moods()` (mystery/happy/eerie), `sfx(cue)`, and `punches()` on key moments.
-
-**Preview** one frame per shot (the midpoint of each shot) and **look at every image with the Read tool**:
+## 2. Voice on GitHub (staging needs its word timings) (about 2 minutes)
 
 ```bash
-ONLY=<frame list> python3 $EP/scene.py 0 -1 432 768 $EP/preview 4
+N=r<NNN>_<slug>; cd ~/bv
+echo '{"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}' > jobs/$N/voice.json
+git add jobs/$N && git commit -qm "Voice job $N" && git pull -q --rebase && git push -q
+S=$(git rev-parse HEAD)
+# poll (Actions API is blocked here, but check-runs works):
+gh api repos/th3nu8/brokeville-videos/commits/$S/check-runs --jq '.check_runs[] | [.name,.status,.conclusion] | @tsv'
+git pull -q --rebase; cat jobs/$N/voice_done.json      # "provider" must be "edge"
 ```
 
-Fix these before going on:
-- the camera inside geometry
-- the key object off-screen or hidden
-- empty or black frames
-- a lot of empty space
-
-## 5. Render, audio, final
+The workflow `.github/workflows/roblox-voice.yml` runs the engine's `audio_tools/make_voice.py` and commits
+`jobs/$N/audio/vo_raw.mp3`. Then tighten and time it here:
 
 ```bash
-cd $EP && nohup python3 ~/bv/pipeline/render.py 2 4 > $EP/render.log 2>&1 &
-# poll: sleep 590; ls $EP/render | wc -l ; cat $EP/render.log   (until "ALLDONE ... missing 0", ~1–1.3 h for 65 s)
-python3 ~/bv/pipeline/audio.py && python3 ~/bv/pipeline/compose.py
-ffprobe -v error -show_entries format=duration -of csv=p=0 $EP/final.mp4   # must be 62–68 (never under 61.5)
+D=~/tse/bounce/clips/$N; mkdir -p $D/audio; cp ~/bv/jobs/$N/{script.txt,plan.json} $D/; cp ~/bv/jobs/$N/audio/vo_raw.* $D/audio/
+python3 - <<EOF
+import re; s=open('$HOME/tse/make_video.py').read(); open('$D/story.py','w').write(re.search(r"STUB = '''(.*?)'''", s, re.S).group(1))
+EOF
+cd ~/tse && python3 make_video.py voice $N --target 64
 ```
 
-Extract 8–10 frames across `final.mp4` and look at them. Check labels, the title, captions and the ending.
+It prints `raw … tidy … final 64.0s`. If `tidy` is under 60 s, add a sentence; if it's over 72 s, cut words. After a
+script change, re-record: update `script.txt` and `plan.json`, delete `jobs/$N/audio/vo_raw.*`, change any byte in
+`voice.json`, and push again.
 
-## 6. Upload + schedule
+## 3. Stage, check, preview
 
 ```bash
-cd ~/bv && git pull --rebase -q && cp $EP/final.mp4 videos/E<NNN>-slug.mp4
-git add videos/E<NNN>-slug.mp4 episodes/E<NNN>-slug/{script.json,scene.py,fx.py,facts.md,voice/timeline.json}
-git commit -m "Explainer E<NNN>: <title>" && git -c push.negotiate=true push origin main
-curl -sI https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/E<NNN>-slug.mp4 | head -1   # expect 200
+cd ~/tse && python3 make_video.py check $N        # repeat until "0 problem(s)"
 ```
 
-Then call Metricool `createScheduledPost` with blogId `8340054`:
+Fix every problem in `$D/plan.json` (BACK: turn people toward the camera, yaw 0 faces it, or add explicit `shots`
+with `az`; BLOCK/INSIDE: move people apart or move the camera; CLIP: fewer extras `life` or a wider crowd `gap`/`row`;
+PICTURE: stage the named thing). Keep `~/bv/jobs/$N/plan.json` in sync with `$D/plan.json`.
+
+**Preview one frame per beat** at low res (about 5 minutes) and **look at the sheets with the Read tool**:
+
+```bash
+cp $D/plan.json $D/timings.json ~/bv/jobs/$N/; cd ~/bv
+echo '{"res":"270x480","samples":2,"quality":"preview","chunk":1,"shards":1}' > /tmp/prev_render.json
+cp jobs/$N/render.json /tmp/keep_render.json 2>/dev/null; cp /tmp/prev_render.json jobs/$N/render.json
+PYTHONHASHSEED=0 ENGINE=$HOME/tse python3 tse/ci.py plan $N
+SPEC=$(python3 -c "import json,glob;print(','.join('%s:%d-%d'%(p.split('/')[1],n,n) for p in sorted(glob.glob('bakes/*/bake.json'),key=lambda p:int(p.split('/')[1])) for n in [max(1,len(json.load(open(p))['frames'])*2//3)]))")
+rm -rf stage; PYTHONHASHSEED=0 ENGINE=$HOME/tse python3 tse/ci.py render $N "$SPEC"
+python3 tse/preview_sheet.py      # prints /tmp/prev0.jpg, /tmp/prev1.jpg ... -> Read every one
+rm -rf stage bakes
+```
+
+Check every beat: the place the line names, the named object or action visible, faces visible, the hook moving,
+nobody tiny or cut off, and no camera inside a wall. Fix, re-check, and re-preview the beats you changed.
+
+## 4. Render on GitHub (about 45–55 minutes)
+
+```bash
+cd ~/bv && cp $D/plan.json $D/timings.json jobs/$N/ && cp $D/audio/vo.wav jobs/$N/audio/
+echo '{"res": "720x1280", "samples": 12, "quality": "final", "shards": 16, "out": "1080x1920", "chunk": 6}' > jobs/$N/render.json
+git add jobs/$N && git commit -qm "Render $N" && git pull -q --rebase && git push -q
+S=$(git rev-parse HEAD)   # poll check-runs as in step 2 until "finish completed success"
+```
+
+`.github/workflows/roblox-render.yml` bakes the beats, renders 16 shards in parallel (EEVEE, software GL), adds the
+grade, captions, foley and music, upscales to 1080x1920, and commits `videos/$N.mp4`, `jobs/$N/result.json` and
+contact sheets `jobs/$N/sheet_*.jpg`. If a job fails, read its log:
+`git fetch -q origin ci-logs:refs/remotes/origin/ci-logs && git show origin/ci-logs:logs/<sha7>/render-<i>.log | tail -60`.
+Transient failures: change any byte in `render.json` and push again. Never push more than one render job at a time.
+
+## 5. Check the video
+
+```bash
+cd ~/bv && git pull -q --rebase
+ffprobe -v error -show_entries stream=width,height -show_entries format=duration -of compact videos/$N.mp4   # 1080x1920, 62–68 s, has audio
+```
+
+Read `jobs/$N/sheet_*.jpg` and extract 8–10 frames across the video. Look at them. Never post a broken video, one
+under 61.5 s or over 70 s, or one with a frozen or black stretch.
+
+## 6. Post (one Metricool post to both networks)
+
+First call `getScheduledPosts` for today. **If a Leo's Town Roblox post is already scheduled for today, don't post
+again.** Log the video as spare instead.
+
+`createScheduledPost`, blogId `8340054`:
 - **date:** today **17:00 America/Chicago**. If that's already past, use now + 15 minutes.
-- **media:** the raw.githubusercontent URL.
-- **providers:** `[{"network":"youtube"}, {"network":"tiktok"}]` (one post goes to both; TikTok account "Brokeville Animation").
-- **text:** 1–2 sentence hook, plus the viewer question, plus `#shorts #howitsmade #engineering #science #explained` (adjust the hashtags to the topic).
-- **youtubeData:** `{"title": "<How X works / is built> 🤯 #shorts (≤100 chars)", "type": "short", "privacy": "public", "madeForKids": false, "category": "EDUCATION", "isAiGeneratedContent": false, "tags": [...]}`.
-- **tiktokData:** `{"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<same title without #shorts>", "disableComment": false, "disableDuet": false, "disableStitch": false, "autoAddMusic": false, "isAigc": true, "commercialContentThirdParty": false, "commercialContentOwnBrand": false}`. `isAigc` is true because the narration is a synthetic voice.
+- **media:** `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/$N.mp4` (check it returns 200 with `curl -sI`).
+- **providers:** `[{"network":"youtube"}, {"network":"tiktok"}]`.
+- **text:** the first sentence of the script, plus a one-line tease, plus `#roblox #robloxstory #shorts #inthistown #leostown`.
+- **youtubeData:** `{"title": "<2–5 word title, at most one word in CAPS> 😱 #roblox #shorts" (≤100 chars), "type": "short", "privacy": "public", "madeForKids": false, "category": "ENTERTAINMENT", "isAiGeneratedContent": false, "tags": ["roblox", "roblox story", "in this town", "leos town", ...]}`.
+- **tiktokData:** `{"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<same title> #roblox", "disableComment": false, "disableDuet": false, "disableStitch": false, "autoAddMusic": false, "isAigc": true, "commercialContentThirdParty": false, "commercialContentOwnBrand": false}`.
 
-If Metricool refuses (for example the free plan's 20-posts-per-month limit), still push the video and report the exact error.
+If Metricool refuses (for example the free plan's 20 posts a month), keep the video and report the exact error.
 
 ## 7. Log it
 
-Add a row to the **Explainers** table in `episodes.md` (E number, date, title, topic category, video path, Metricool post id). Then commit, pull with rebase, and push. Finish with a short message to the owner: the title, the post time and the Metricool planner link.
-
-**Never post a broken video, one under 61.5 s or over 70 s, or one with facts you couldn't source.** If something fails that you can't fix, stop and report what happened.
+Add a row to the **Leo's Town** table in `episodes.md`: number, date, title, premise (one line), hook action, video
+path, Metricool post id. Commit, pull with rebase, push. Finish with a short message to the owner: the title, the
+post time, the planner link, and a note that you can't hear the audio (the voice and music weren't listened to).
