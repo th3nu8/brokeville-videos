@@ -3,6 +3,7 @@
 | # | Date | Title | Premise | Hook action | Video | Metricool post |
 |---|------|-------|---------|-------------|-------|----------------|
 | r001 | 2026-11-30 | Don't Compliment MIA | every compliment makes you float a foot; insults bring you down | Jax sprints and lifts off the sidewalk on a compliment | videos/r001_compliment_float.mp4 | 448282863 (17:00 America/Chicago) |
+| r002 | 2026-12-01 | Don't Get Picked LAST | whoever gets picked last turns into a pigeon; at sunset pigeons fly south forever; a pigeon turns back only if someone picks it first (Leo picks Mia UP) | a kid leaps begging to be picked and poofs into a pigeon mid-jump | videos/r002_picked_last.mp4 | 449937645 (17:00 America/Chicago) |
 
 # Brokeville episode log
 
