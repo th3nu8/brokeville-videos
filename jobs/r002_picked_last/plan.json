@@ -443,7 +443,7 @@
    ]
   },
   {
-   "text": "Every time, my mom walks over and picks me up.",
+   "text": "Every time, Mom walks over and picks me up.",
    "set": "driveway",
    "place": {
     "mom": [
@@ -476,13 +476,13 @@
      "who": "leo",
      "do": "unturkey",
      "id": "pm",
-     "at": "w6"
+     "at": "w5"
     },
     {
      "who": "mom",
      "do": "scoop",
      "target": "leo",
-     "at": "w7"
+     "at": "w6"
     }
    ],
    "turkeys": [
@@ -506,7 +506,7 @@
    ]
   },
   {
-   "text": "But at school, my best friend Mia always picks me first. Every single time.",
+   "text": "But at school, my best friend Mia always picks me first.",
    "set": "school_front",
    "place": {
     "mia": [
@@ -541,7 +541,7 @@
      "who": "mia",
      "do": "high_five",
      "to": "leo",
-     "at": "w12"
+     "at": "w10"
     }
    ],
    "life": [
@@ -1083,7 +1083,7 @@
    ]
   },
   {
-   "text": "The sun was going down fast. Twenty pigeons were lined up at the playground, ready to go.",
+   "text": "The sun was going down. Twenty pigeons lined up at the playground.",
    "set": "playground",
    "place": {
     "leo": [
@@ -1097,7 +1097,7 @@
      "who": "leo",
      "do": "face",
      "face": "worried",
-     "at": "w6"
+     "at": "w5"
     }
    ],
    "look": "dusk",
@@ -1228,7 +1228,7 @@
      "size": "medium",
      "height": "chest",
      "az": 160,
-     "at": "w12"
+     "at": "w9"
     }
    ]
   },
