@@ -87,6 +87,30 @@
    "life": [
     3,
     1
+   ],
+   "shots": [
+    {
+     "on": "kid",
+     "size": "medium",
+     "height": "ground",
+     "az": -40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "at": "w4"
+    },
+    {
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": -70,
+     "at": "w7"
+    }
    ]
   },
   {
@@ -96,12 +120,12 @@
     "jax": [
      -2.5,
      0.5,
-     30
+     -30
     ],
     "kid2": [
      2.5,
      0.5,
-     -30
+     30
     ]
    },
    "do": [
@@ -130,6 +154,22 @@
    "life": [
     3,
     1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "kid2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w1"
+    }
    ]
   },
   {
@@ -169,7 +209,7 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
    "shots": [
     {
@@ -305,12 +345,12 @@
     "mia": [
      -3,
      0.5,
-     40
+     -40
     ],
     "kid3": [
      2.5,
      0.5,
-     -30
+     30
     ]
    },
    "do": [
@@ -347,7 +387,7 @@
      "at": [
       2.5,
       0.5,
-      -30
+      30
      ],
      "style": "pigeon",
      "scale": 0.75,
@@ -359,6 +399,26 @@
    "life": [
     2,
     1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 2.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
    ]
   },
   {
@@ -503,6 +563,34 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w3",
+     "follow": true
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "at": "w6"
+    }
    ]
   },
   {
@@ -512,12 +600,12 @@
     "mia": [
      -2,
      1.0,
-     40
+     -40
     ],
     "leo": [
      2,
      1.0,
-     -40
+     40
     ]
    },
    "do": [
@@ -547,6 +635,22 @@
    "life": [
     3,
     1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w9"
+    }
    ]
   },
   {
@@ -589,17 +693,17 @@
     "jax": [
      -4,
      1.0,
-     30
+     -30
     ],
     "leo": [
-     1,
+     1.5,
      2.5,
-     180
+     30
     ],
     "mia": [
      5,
      0.5,
-     -40
+     40
     ]
    },
    "do": [
@@ -607,7 +711,7 @@
      "who": "jax",
      "do": "point",
      "xy": [
-      1,
+      1.5,
       2.5
      ],
      "at": "w1"
@@ -616,8 +720,8 @@
      "who": "leo",
      "do": "walk",
      "to": [
-      -4,
-      -2.5
+      -1.0,
+      2.8
      ],
      "at": "w3"
     },
@@ -633,9 +737,9 @@
      "leader": "jax",
      "n": 8,
      "cols": 4,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.5,
+     "gap": 4.5,
+     "back": 3.5,
+     "row": 4.2,
      "appear": "w1",
      "appear_step": 0.05
     }
@@ -741,12 +845,12 @@
     {
      "id": "f0",
      "at": [
-      -8.0,
+      -5.0,
       -1.0,
-      90
+      -90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -761,12 +865,12 @@
     {
      "id": "f1",
      "at": [
-      -4.8,
-      1.5,
+      -3.0,
+      1.0,
       90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -781,12 +885,12 @@
     {
      "id": "f2",
      "at": [
-      -1.5999999999999996,
       -1.0,
-      90
+      -1.0,
+      -90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -801,12 +905,12 @@
     {
      "id": "f3",
      "at": [
-      1.6000000000000014,
-      1.5,
+      1.0,
+      1.0,
       90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -821,12 +925,12 @@
     {
      "id": "f4",
      "at": [
-      4.800000000000001,
+      3.0,
       -1.0,
-      90
+      -90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -841,12 +945,12 @@
     {
      "id": "f5",
      "at": [
-      8.0,
-      1.5,
+      5.0,
+      1.0,
       90
      ],
      "style": "pigeon",
-     "scale": 0.6,
+     "scale": 0.75,
      "z_keys": [
       [
        "w13",
@@ -881,6 +985,17 @@
      "height": "ground",
      "az": 0,
      "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w8"
     }
    ]
   },
@@ -931,6 +1046,26 @@
    "life": [
     2,
     1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 2,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
    ]
   },
   {
@@ -977,14 +1112,14 @@
    "set": "school_hall",
    "place": {
     "leo": [
-     -2.2,
+     -3,
      0.5,
-     50
+     -30
     ],
     "teacher": [
-     2.2,
+     3,
      0.5,
-     -50
+     30
     ]
    },
    "do": [
@@ -1016,6 +1151,22 @@
    "life": [
     3,
     0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
    ]
   },
   {
@@ -1087,9 +1238,9 @@
    "set": "playground",
    "place": {
     "leo": [
-     0,
-     6,
-     180
+     -6,
+     5,
+     -20
     ]
    },
    "do": [
@@ -1227,7 +1378,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 160,
+     "az": 15,
      "at": "w9"
     }
    ]
@@ -1237,9 +1388,9 @@
    "set": "playground",
    "place": {
     "leo": [
-     0,
-     6,
-     180
+     -6,
+     5,
+     -20
     ]
    },
    "do": [
@@ -1354,7 +1505,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 160,
+     "az": 15,
      "at": 0
     },
     {
@@ -1414,14 +1565,14 @@
    "set": "driveway",
    "place": {
     "mom": [
-     -1.8,
+     -3,
      2,
-     60
+     -30
     ],
     "leo": [
-     1.8,
+     3,
      2,
-     -60
+     30
     ]
    },
    "do": [
@@ -1447,6 +1598,22 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "at": "w6"
+    }
    ]
   },
   {
@@ -1555,9 +1722,9 @@
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
+     "size": "wide",
      "height": "ground",
-     "az": 0,
+     "az": 45,
      "at": 0
     }
    ]
@@ -1573,7 +1740,7 @@
     ],
     "mia": [
      0,
-     0.5,
+     3.5,
      0
     ]
    },
@@ -1621,6 +1788,14 @@
     0,
     0
    ],
+   "contacts": [
+    [
+     "leo",
+     "mia",
+     0,
+     "end"
+    ]
+   ],
    "shots": [
     {
      "on": "leo",
@@ -1636,19 +1811,19 @@
    "set": "playground",
    "place": {
     "jax": [
-     -3,
+     -3.5,
      1,
-     40
+     -40
     ],
     "leo": [
      2.5,
      1,
-     -40
+     30
     ],
     "mia": [
-     4.5,
+     6,
      0,
-     -30
+     30
     ]
    },
    "do": [
