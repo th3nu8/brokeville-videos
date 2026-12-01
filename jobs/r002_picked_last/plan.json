@@ -1,0 +1,1824 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "teacher": "teacher",
+  "kid": "theo",
+  "kid2": "zoe",
+  "kid3": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, whoever gets picked last turns into a pigeon.",
+   "set": "park",
+   "place": {
+    "kid": [
+     -5,
+     1.0,
+     -90
+    ],
+    "jax": [
+     5,
+     0.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "jump",
+     "dx": 3.5,
+     "height": 2.2,
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -4,
+      0.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "kid",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "kid",
+     "do": "turkey",
+     "id": "p1",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p1",
+     "at": "kid",
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Kickball, dodgeball, even group projects.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -2.5,
+     0.5,
+     30
+    ],
+    "kid2": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      2.5,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "kid2",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Last name called? Poof. Feathers.",
+   "set": "school_hall",
+   "place": {
+    "kid2": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid2",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "kid2",
+     "do": "turkey",
+     "id": "p2",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p2",
+     "at": "kid2",
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid2",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Our principal got picked last in second grade. He still runs the school.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     3.5,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "wave",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pp",
+     "at": [
+      -7,
+      0.8,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.85,
+     "walk": [
+      [
+       "w0",
+       1,
+       0.8
+      ]
+     ],
+     "speed": 2.5,
+     "pecks": [
+      "w11"
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "The cafeteria has a special table just for pigeons.",
+   "set": "cafeteria",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "c1",
+     "at": [
+      -2.5,
+      0.5,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "c2",
+     "at": [
+      0,
+      0.0,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "c3",
+     "at": [
+      2.5,
+      0.5,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "The only way back? Somebody has to pick you first.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -3,
+     0.5,
+     40
+    ],
+    "kid3": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kid3",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      2.5,
+      0.5
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "kid3",
+     "do": "unturkey",
+     "id": "p3",
+     "at": "w8"
+    },
+    {
+     "who": "kid3",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p3",
+     "at": [
+      2.5,
+      0.5,
+      -30
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I'm Leo, the slowest kid in town.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -4,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      2,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    5,
+    1
+   ]
+  },
+  {
+   "text": "I've been a pigeon thirty times.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "pl",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": "leo",
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Every time, my mom walks over and picks me up.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -7,
+     2,
+     -90
+    ],
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      -2.4,
+      2
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "unturkey",
+     "id": "pm",
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "scoop",
+     "target": "leo",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pm",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But at school, my best friend Mia always picks me first. Every single time.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -2,
+     1.0,
+     40
+    ],
+    "leo": [
+     2,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      2,
+      1.0
+     ],
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "high_five",
+     "to": "leo",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Then Jax got to be captain of both teams.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hips",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He picked everybody. Even me. Everybody except Mia.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -4,
+     1.0,
+     30
+    ],
+    "leo": [
+     1,
+     2.5,
+     180
+    ],
+    "mia": [
+     5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      1,
+      2.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      -4,
+      -2.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 8,
+     "cols": 4,
+     "gap": 2.4,
+     "back": 3.0,
+     "row": 2.5,
+     "appear": "w1",
+     "appear_step": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Poof. My best friend was a pigeon.",
+   "set": "park",
+   "place": {
+    "mia": [
+     2,
+     0.5,
+     -20
+    ],
+    "leo": [
+     -3,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "turkey",
+     "id": "pmia",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pmia",
+     "at": "mia",
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": 0.5,
+      "yaw": -20
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "And today was the first day of winter. At sunset, every pigeon in town flies south. Forever.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "f0",
+     "at": [
+      -8.0,
+      -1.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       16
+      ]
+     ]
+    },
+    {
+     "id": "f1",
+     "at": [
+      -4.8,
+      1.5,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       19
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "at": [
+      -1.5999999999999996,
+      -1.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       22
+      ]
+     ]
+    },
+    {
+     "id": "f3",
+     "at": [
+      1.6000000000000014,
+      1.5,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       16
+      ]
+     ]
+    },
+    {
+     "id": "f4",
+     "at": [
+      4.800000000000001,
+      -1.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       19
+      ]
+     ]
+    },
+    {
+     "id": "f5",
+     "at": [
+      8.0,
+      1.5,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w13",
+       0
+      ],
+      [
+       "w16",
+       22
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w14",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I yelled, I pick Mia! Nothing happened.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      2,
+      0.5
+     ],
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pmia",
+     "at": [
+      2,
+      0.5,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Jax laughed. Only captains can pick, Leo.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I begged the teacher to pick her. Teachers aren't allowed to pick favorites.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.2,
+     0.5,
+     50
+    ],
+    "teacher": [
+     2.2,
+     0.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "turn": 25,
+     "at": "w8"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ]
+  },
+  {
+   "text": "I even asked the principal. He just pecked my shoe.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -1.5,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": 25,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pp",
+     "at": [
+      1.2,
+      1.6,
+      120
+     ],
+     "style": "pigeon",
+     "scale": 0.85,
+     "pecks": [
+      "w7"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.2,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "The sun was going down fast. Twenty pigeons were lined up at the playground, ready to go.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "q0",
+     "at": [
+      -9.0,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "q1",
+     "at": [
+      -6.4,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w7"
+     ]
+    },
+    {
+     "id": "q2",
+     "at": [
+      -3.8,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w8"
+     ]
+    },
+    {
+     "id": "q3",
+     "at": [
+      -1.1999999999999993,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w9"
+     ]
+    },
+    {
+     "id": "q4",
+     "at": [
+      1.4000000000000004,
+      -1.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w10"
+     ]
+    },
+    {
+     "id": "q5",
+     "at": [
+      4.0,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "q6",
+     "at": [
+      6.600000000000001,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w7"
+     ]
+    },
+    {
+     "id": "q7",
+     "at": [
+      9.2,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "Which one was Mia? One of them was looking right at me.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": 30,
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -30,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "q0",
+     "at": [
+      -9.0,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q1",
+     "at": [
+      -6.4,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q2",
+     "at": [
+      -3.8,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q3",
+     "at": [
+      -1.1999999999999993,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q4",
+     "at": [
+      1.4000000000000004,
+      -1.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q5",
+     "at": [
+      4.0,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q6",
+     "at": [
+      6.600000000000001,
+      -1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    },
+    {
+     "id": "q7",
+     "at": [
+      9.2,
+      0.10000000000000009,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.4,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered how Mom does it.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She never picks me first. She picks me up.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -1.8,
+     2,
+     60
+    ],
+    "leo": [
+     1.8,
+     2,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "scoop",
+     "target": "leo",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So the slowest kid in town ran faster than ever.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -12,
+     3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      2,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 60,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I jumped and grabbed her before she took off.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3,
+     1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "jump",
+     "dx": 2.2,
+     "height": 2.0,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "pmia",
+     "at": [
+      1.6,
+      1.5,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z_keys": [
+      [
+       "w5",
+       0
+      ],
+      [
+       "w8",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof. Mia was back in my arms.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     2,
+     0
+    ],
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "unturkey",
+     "id": "pmia",
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "scoop",
+     "target": "mia",
+     "face": "joy",
+     "at": 0.15
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "pmia",
+     "at": [
+      0,
+      3.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "z": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax yelled, that doesn't count! But the rule only says picked.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     -3,
+     1,
+     40
+    ],
+    "leo": [
+     2.5,
+     1,
+     -40
+    ],
+    "mia": [
+     4.5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      2.5,
+      1
+     ],
+     "face": "furious",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And Jax was the only kid nobody picked. Poof.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "id": "pj",
+     "at": "w8"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": "jax",
+     "style": "pigeon",
+     "scale": 0.75
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Enjoy the beach, Jax.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -2.5,
+     2,
+     20
+    ],
+    "mia": [
+     2.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "side": "l",
+     "at": "w1"
+    }
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "pj",
+     "at": [
+      0,
+      -2,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w3",
+       9
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
