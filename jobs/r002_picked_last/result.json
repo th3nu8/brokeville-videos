@@ -1,0 +1,15 @@
+{
+ "video": "videos/r002_picked_last.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 27.69,
+ "max_shard_sec": 2062.2,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-01 19:17:11 UTC"
+}
