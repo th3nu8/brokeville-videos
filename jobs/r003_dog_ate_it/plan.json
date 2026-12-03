@@ -1,0 +1,1938 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "teacher": "teacher",
+  "principal": "principal",
+  "kid": "theo",
+  "kid2": "zoe",
+  "kid3": "kai",
+  "kid4": "nora",
+  "kid5": "ben",
+  "kid6": "tess",
+  "kid7": "milo"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, forget your homework and the floor swallows you.",
+   "set": "school_hall",
+   "place": {
+    "kid": [
+     -9,
+     0.5,
+     -90
+    ],
+    "teacher": [
+     4,
+     0.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "run",
+     "to": [
+      -1.5,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "xy": [
+      -1.5,
+      0.5
+     ],
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "kid",
+     "do": "sink",
+     "to": 2.2,
+     "slam": true,
+     "at": "w8"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "terror",
+     "at": "w8"
+    },
+    {
+     "who": "kid",
+     "do": "sink",
+     "to": 3.4,
+     "at": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid",
+     "size": "medium",
+     "height": "ground",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "kid",
+     "size": "close",
+     "height": "ground",
+     "az": 20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Every excuse sinks you one more foot.",
+   "set": "school_hall",
+   "place": {
+    "kid2": [
+     0,
+     0.5,
+     0,
+     0.8
+    ]
+   },
+   "do": [
+    {
+     "who": "kid2",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kid2",
+     "do": "sink",
+     "to": 2.0,
+     "slam": true,
+     "at": "w2"
+    },
+    {
+     "who": "kid2",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid2",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I left it on the bus? Knees.",
+   "set": "school_front",
+   "place": {
+    "kid3": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid3",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "kid3",
+     "do": "sink",
+     "to": 1.4,
+     "slam": true,
+     "at": "w6"
+    },
+    {
+     "who": "kid3",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "bus": "w3",
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid3",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My printer broke? Belly.",
+   "set": "school_hall",
+   "place": {
+    "kid4": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "kid4",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kid4",
+     "do": "sink",
+     "to": 2.7,
+     "slam": true,
+     "at": "w3"
+    },
+    {
+     "who": "kid4",
+     "do": "face",
+     "face": "sob",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid4",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Our principal forgot his once. He still gives speeches waist-deep.",
+   "set": "school_front",
+   "place": {
+    "principal": [
+     0,
+     1.0,
+     0,
+     2.7
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      0,
+      10
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "happy",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "principal",
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Kids carry backup homework in their socks.",
+   "set": "school_hall",
+   "place": {
+    "kid5": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid5",
+     "do": "hold",
+     "item": "homework",
+     "at": "w2"
+    },
+    {
+     "who": "kid5",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "kid5",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid5",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "If your head goes under, you live in the basement forever.",
+   "set": "school_hall",
+   "place": {
+    "kid6": [
+     0,
+     0.5,
+     0,
+     3.6
+    ]
+   },
+   "do": [
+    {
+     "who": "kid6",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kid6",
+     "do": "sink",
+     "to": 7.0,
+     "dur": 0.6,
+     "at": "w4"
+    },
+    {
+     "who": "kid6",
+     "do": "hide",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "kid6",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The floor believes exactly one excuse. The dog ate it. But only if it's true.",
+   "set": "school_hall",
+   "place": {
+    "kid7": [
+     -1.5,
+     0.5,
+     -40,
+     2.4
+    ]
+   },
+   "do": [
+    {
+     "who": "kid7",
+     "do": "hold",
+     "item": "homework",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "kid7",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kid7",
+     "do": "pop",
+     "at": "w10"
+    },
+    {
+     "who": "kid7",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d7",
+     "at": [
+      2.2,
+      1.0,
+      80
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kid7",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w6"
+    },
+    {
+     "on": "kid7",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and my dog Biscuit eats everything. Shoes. The remote. A whole pizza.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.5,
+     0.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w13"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      0.6,
+      0.6,
+      -60
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w8"
+     ],
+     "walk": [
+      [
+       "w9",
+       -2.2,
+       -1.2
+      ],
+      [
+       "w11",
+       -2.6,
+       1.6
+      ]
+     ],
+     "speed": 6
+    }
+   ],
+   "props": [
+    {
+     "prop": "remote_floor",
+     "name": "remote",
+     "pos": [
+      -3.4,
+      -1.4,
+      0.1
+     ],
+     "yaw": 20
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      -3.8,
+      2.4,
+      0.1
+     ],
+     "yaw": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 0.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w8"
+    },
+    {
+     "on": "prop:remote",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w9"
+    },
+    {
+     "on": "prop:pizza",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "Everything except homework. He sniffs it and sneezes.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     1.5,
+     0.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      -1.0,
+      1.4,
+      -110
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w4"
+     ],
+     "z_keys": [
+      [
+       "w7",
+       0
+      ],
+      [
+       "w7+0.08",
+       0.55
+      ],
+      [
+       "w7+0.3",
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -0.2,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "He follows me to school every day.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -5,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      3,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      -8.5,
+      2.2,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.15,
+       0.2,
+       2.2
+      ]
+     ],
+     "speed": 4.5
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "So I'm usually knee-deep by first period.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0,
+     1.4
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    4,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia has never forgotten her homework. Not once. She does extra pages for fun.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     1.5,
+     0.5,
+     -15
+    ],
+    "leo": [
+     -2.5,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w11"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w15"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w9"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "at": "w13"
+    }
+   ]
+  },
+  {
+   "text": "Then Jax snatched it right out of her hands.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     -1.6,
+     0.5,
+     -40
+    ],
+    "jax": [
+     1.8,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "give",
+     "to": "jax",
+     "item": "homework",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "No homework. Mia started sinking.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 1.2,
+     "slam": true,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She tried every excuse. Belly. Shoulders. Chin.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.6,
+     "slam": true,
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 3.5,
+     "slam": true,
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 4.0,
+     "slam": true,
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Jax just laughed and waved her paper over his head. The bell was one minute away.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     2.5,
+     0.5,
+     30
+    ],
+    "mia": [
+     -2.5,
+     0.5,
+     -20,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "I begged him to hand it back. He ran down the hall.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     -50
+    ],
+    "jax": [
+     2.0,
+     0.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "teary",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      22,
+      0.5
+     ],
+     "at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": "w7",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I told Biscuit to fetch. Biscuit just yawned and sneezed.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      20,
+      0.5
+     ],
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      1.2,
+      1.6,
+      30
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w7"
+     ],
+     "z_keys": [
+      [
+       "w9",
+       0
+      ],
+      [
+       "w9+0.08",
+       0.55
+      ],
+      [
+       "w9+0.3",
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w9",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.2,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mia was down to her nose. Ten seconds left.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 4.4,
+     "slam": true,
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "That's when I smelled it.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": -15,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax had pizza for breakfast.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "on": "chair3",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "on": "dining_table",
+     "x": 2.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "His greasy fingers were all over her homework.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Biscuit's ears went up. He launched down the hallway.",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      -6,
+      1.0,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "z_keys": [
+      [
+       "w2",
+       0
+      ],
+      [
+       "w2+0.1",
+       0.6
+      ],
+      [
+       "w2+0.35",
+       0
+      ]
+     ],
+     "walk": [
+      [
+       "w5",
+       18,
+       1.0
+      ]
+     ],
+     "speed": 16
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -6,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 4,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Jax ran. Biscuit was faster. Chomp. Gulp.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -3,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "homework",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      8,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      -11,
+      1.8,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.1,
+       6.0,
+       1.9
+      ]
+     ],
+     "speed": 12,
+     "pecks": [
+      "w5"
+     ],
+     "z_keys": [
+      [
+       "w5-0.25",
+       0
+      ],
+      [
+       "w5-0.05",
+       1.2
+      ],
+      [
+       "w5+0.2",
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The dog ate it. And it was true.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     -2,
+     0.5,
+     20,
+     4.4
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      2.2,
+      1.6,
+      70
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2.2,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Mia popped out of the floor like toast.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     1,
+     0.5,
+     0,
+     4.4
+    ],
+    "leo": [
+     -3.5,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then the teacher turned to Jax. Where's your homework?",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3,
+     0.5,
+     0
+    ],
+    "jax": [
+     -3,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "turn",
+     "yaw": 60,
+     "at": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "xy": [
+      -3,
+      0.5
+     ],
+     "face": "angry",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Jax looked at Biscuit. Biscuit sneezed.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": -25,
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "biscuit",
+     "at": [
+      1.6,
+      1.8,
+      60
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "z_keys": [
+      [
+       "w5",
+       0
+      ],
+      [
+       "w5+0.08",
+       0.55
+      ],
+      [
+       "w5+0.3",
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.6,
+      "y": 1.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Jax said, I left it on the bus? Knees.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 1.4,
+     "slam": true,
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "bus": "w4",
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
