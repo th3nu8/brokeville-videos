@@ -1,0 +1,1968 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "principal": "principal",
+  "teacher": "teacher",
+  "doctor": "doctor",
+  "ben": "ben",
+  "kai": "kai",
+  "zoe": "zoe",
+  "theo": "theo",
+  "nora": "nora"
+ },
+ "beats": [
+  {
+   "text": "In this town, fake being sick and you turn into a bug.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     0,
+     1.0,
+     10
+    ],
+    "mom": [
+     -4.5,
+     -1.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": 0,
+     "to": 3,
+     "dur": 0.2
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0.05,
+     "h": 5.0,
+     "dur": 0.55
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      1.0
+     ],
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w10",
+     "h": 8.0,
+     "dur": 0.6
+    }
+   ],
+   "bugs": {
+    "ben": 2
+   },
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3"
+    },
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "One fake cough? Green spots.",
+   "set": "doctor_office",
+   "place": {
+    "kai": [
+     -0.5,
+     0.5,
+     15
+    ],
+    "doctor": [
+     3.2,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "sus"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "bug",
+     "at": "w3",
+     "to": 1,
+     "dur": 0.6
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Two fake days? Antennae.",
+   "set": "bedroom",
+   "place": {
+    "kai": [
+     0.5,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "bug",
+     "at": "w3",
+     "to": 2
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "bugs": {
+    "kai": 1
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Three, and you grow wings and fly away forever.",
+   "set": "park",
+   "place": {
+    "kai": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "bug",
+     "at": "w3",
+     "to": 3
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w6",
+     "h": 14.0,
+     "dur": 1.6
+    }
+   ],
+   "bugs": {
+    "kai": 2
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "ground",
+     "az": -10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Our principal faked the flu once. He still has antennae.",
+   "set": "school_front",
+   "place": {
+    "principal": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hips",
+     "face": "smug"
+    }
+   ],
+   "bugs": {
+    "principal": 2
+   },
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Moms check for spots every single morning.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     1.6,
+     0.8,
+     -45
+    ],
+    "zoe": [
+     -1.6,
+     0.8,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w1",
+     "nod": 15
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1.6,
+      0.8
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "spots": "Mom is looking for spots; this kid has none"
+   },
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "But spots can't stick to a kid who's really sick. Real germs scare them right off.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0.5,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w1",
+     "to": 1,
+     "dur": 0.8
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "cure",
+     "at": "w12"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w14",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I catch every cold in town.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -5,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "face": "pain"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I sneeze so much, kids call me Bug Boy.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.0,
+     0.5,
+     30
+    ],
+    "theo": [
+     2.5,
+     0.5,
+     -35
+    ],
+    "nora": [
+     4.5,
+     -1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w1+0.3",
+     "dist": 1.5,
+     "dur": 0.5
+    },
+    {
+     "who": "theo",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -2.0,
+      0.5
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -2.0,
+      0.5
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "not_shown": {
+    "bug": "Bug Boy is Leo's nickname; he has no spots"
+   },
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia has never faked anything.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     1.5,
+     0.5,
+     -30
+    ],
+    "leo": [
+     -1.5,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "high_five",
+     "at": "w3",
+     "to": "leo"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then came the big spelling test.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     1.2,
+     0.0,
+     -20
+    ],
+    "mia": [
+     -2.0,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Jax had faked sick all week.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Spots, antennae, and today, tiny wings.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 0.4
+    },
+    {
+     "who": "jax",
+     "do": "bug",
+     "at": "w1",
+     "to": 2
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "bug",
+     "at": "w5",
+     "to": 3
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "But Jax knew a trick. Hug someone, and your spots crawl onto them.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     2.5,
+     1.5,
+     -25
+    ],
+    "mia": [
+     -4.0,
+     -0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -4.0,
+      -0.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w9",
+     "face": "happy"
+    }
+   ],
+   "bugs": {
+    "jax": 3
+   },
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "hug": "Jax explains the trick here; he does the hug in the next line"
+   },
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "He ran up and hugged Mia.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     -7,
+     1.0,
+     -90
+    ],
+    "mia": [
+     1.4,
+     1.0,
+     80
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      -1.0,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "hug",
+     "at": "w4",
+     "to": "mia",
+     "face": "smug"
+    }
+   ],
+   "bugs": {
+    "jax": 3
+   },
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Her arms went green. Antennae popped out of her head. Wings.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     1.0,
+     1.0,
+     -10
+    ],
+    "jax": [
+     -3.0,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 0.9
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "cure",
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "bug",
+     "at": "w4",
+     "to": 2
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "bug",
+     "at": "w10",
+     "to": 3
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "jax": 3
+   },
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Her feet left the ground.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w1",
+     "h": 3.0,
+     "dur": 0.8
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "look": "day",
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax laughed and waved bye-bye.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     2.0,
+     1.5,
+     -20
+    ],
+    "mia": [
+     -3.0,
+     -3.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 4.0
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody would go near her. One touch, and you're next.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     0,
+     -3.0,
+     0
+    ],
+    "theo": [
+     -3.5,
+     2.0,
+     20
+    ],
+    "zoe": [
+     3.5,
+     2.0,
+     -20
+    ],
+    "nora": [
+     0.5,
+     3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "backwards",
+     "at": "w1",
+     "dist": 3.0,
+     "dur": 1.2
+    },
+    {
+     "who": "zoe",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 3.0,
+     "dur": 1.2
+    },
+    {
+     "who": "nora",
+     "do": "backwards",
+     "at": "w3",
+     "dist": 2.5,
+     "dur": 1.2
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 4.5
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The teacher jumped for her shoes and missed.",
+   "set": "playground",
+   "place": {
+    "teacher": [
+     1.5,
+     2.0,
+     -15
+    ],
+    "mia": [
+     -0.5,
+     -1.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "jump",
+     "at": "w2",
+     "height": 2.5
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "face": "shock"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 6.5
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia started crying.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 6.5
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She floated past the slide, the swings, the trees.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     -11.0,
+     -4.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": 0.1,
+     "h": 16.0,
+     "dur": 3.0
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 6.0
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "slide": "the playground set's own slide is behind her",
+    "swings": "the playground set's swing set"
+   },
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 22,
+      "y": -6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": -10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "One more minute and she'd be gone forever.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ],
+    "mia": [
+     2.0,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.0,
+      -6.0
+     ],
+     "face": "teary"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 14.0
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Then I sneezed. The biggest sneeze of my life.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": "w2-0.15"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 60,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered. Spots can't stick to a sick kid. And I was the sickest kid in town.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ],
+    "mia": [
+     4.0,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w13",
+     "pose": "flex_r",
+     "face": "smug"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 10.0
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "I ran, jumped as high as I could, and hugged her.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -7.0,
+     1.0,
+     -90
+    ],
+    "mia": [
+     1.2,
+     1.0,
+     80
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.6,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w2",
+     "height": 3.0
+    },
+    {
+     "who": "mia",
+     "do": "land",
+     "at": "w7",
+     "dur": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "hug",
+     "at": "w9",
+     "to": "mia",
+     "face": "happy"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "flying": {
+    "mia": 3.5
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "The spots crawled onto me. Then they slid right off.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.0,
+     1.0,
+     30
+    ],
+    "mia": [
+     1.2,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "cure",
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w1",
+     "to": 1,
+     "dur": 0.8
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "cure",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "bugs": {
+    "mia": 3
+   },
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Mia hugged me back. Achoo.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.0,
+     1.0,
+     30
+    ],
+    "mia": [
+     1.2,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": 0,
+     "to": "leo",
+     "face": "joy",
+     "until": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4-0.2",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Now every faker in town lines up to hug Bug Boy.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     3.5,
+     1.0,
+     60
+    ],
+    "kai": [
+     -0.5,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hug",
+     "at": "w8",
+     "to": "leo",
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "cure",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "bugs": {
+    "kai": 2
+   },
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "kai",
+     "n": 10,
+     "cols": 1,
+     "back": 2.6,
+     "row": 2.3,
+     "gap": 2.2
+    }
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Jax faked a cough to cut the line. Green spots.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -4.0,
+     1.5,
+     -60
+    ],
+    "leo": [
+     4.0,
+     1.0,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w1",
+     "pose": "cover",
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      0.8,
+      1.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "bug",
+     "at": "w8",
+     "to": 1,
+     "dur": 0.5
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  }
+ ]
+}
