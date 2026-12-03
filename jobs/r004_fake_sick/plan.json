@@ -52,8 +52,10 @@
     },
     {
      "who": "mom",
-     "do": "shock",
-     "at": "w3"
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head",
+     "face": "shock"
     },
     {
      "who": "mom",
@@ -179,22 +181,17 @@
    "set": "bedroom",
    "place": {
     "kai": [
-     0.5,
-     0.5,
-     10
+     -2.4,
+     -0.5,
+     15
     ]
    },
    "do": [
     {
      "who": "kai",
-     "do": "sit",
+     "do": "pose",
      "at": 0,
-     "on": "bed"
-    },
-    {
-     "who": "kai",
-     "do": "face",
-     "at": 0,
+     "pose": "hands_on_face",
      "face": "sus"
     },
     {
@@ -342,12 +339,12 @@
    "set": "driveway",
    "place": {
     "mom": [
-     1.6,
+     2.3,
      0.8,
      -45
     ],
     "zoe": [
-     -1.6,
+     -2.3,
      0.8,
      45
     ]
@@ -364,7 +361,7 @@
      "do": "point",
      "at": "w3",
      "xy": [
-      -1.6,
+      -2.3,
       0.8
      ],
      "face": "sus"
@@ -406,18 +403,12 @@
    "set": "bedroom",
    "place": {
     "leo": [
-     0.5,
-     0.5,
+     -2.4,
+     -0.5,
      10
     ]
    },
    "do": [
-    {
-     "who": "leo",
-     "do": "sit",
-     "at": 0,
-     "on": "bed"
-    },
     {
      "who": "leo",
      "do": "face",
@@ -535,8 +526,8 @@
      -35
     ],
     "nora": [
-     4.5,
-     -1.0,
+     5.8,
+     -1.8,
      -40
     ]
    },
@@ -598,10 +589,13 @@
      "at": 0
     },
     {
-     "on": "theo",
+     "on": [
+      "theo",
+      "nora"
+     ],
      "size": "medium",
      "height": "chest",
-     "az": -20,
+     "az": -25,
      "at": "w5"
     }
    ]
@@ -611,14 +605,14 @@
    "set": "school_hall",
    "place": {
     "mia": [
-     1.5,
+     1.9,
      0.5,
-     -30
+     -15
     ],
     "leo": [
-     -1.5,
+     -2.3,
      0.5,
-     30
+     20
     ]
    },
    "do": [
@@ -630,9 +624,9 @@
     },
     {
      "who": "mia",
-     "do": "high_five",
+     "do": "wave",
      "at": "w3",
-     "to": "leo"
+     "face": "joy"
     },
     {
      "who": "leo",
@@ -691,8 +685,8 @@
     }
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -900,7 +894,7 @@
     {
      "who": "jax",
      "do": "run",
-     "at": "w1",
+     "at": 0,
      "to": [
       -1.0,
       1.0
@@ -928,6 +922,9 @@
    ],
    "bugs": {
     "jax": 3
+   },
+   "flying": {
+    "jax": 0.35
    },
    "look": "day",
    "life": [
@@ -1142,23 +1139,18 @@
    "place": {
     "mia": [
      0,
-     -3.0,
+     -1.0,
      0
     ],
     "theo": [
      -3.5,
-     2.0,
-     20
+     1.5,
+     -55
     ],
     "zoe": [
      3.5,
-     2.0,
-     -20
-    ],
-    "nora": [
-     0.5,
-     3.0,
-     0
+     1.5,
+     55
     ]
    },
    "do": [
@@ -1177,13 +1169,6 @@
      "dur": 1.2
     },
     {
-     "who": "nora",
-     "do": "backwards",
-     "at": "w3",
-     "dist": 2.5,
-     "dur": 1.2
-    },
-    {
      "who": "theo",
      "do": "face",
      "at": "w1",
@@ -1196,7 +1181,7 @@
      "face": "worried"
     },
     {
-     "who": "nora",
+     "who": "zoe",
      "do": "face",
      "at": "w6",
      "face": "scream"
@@ -1228,10 +1213,10 @@
      "at": 0
     },
     {
-     "on": "nora",
+     "on": "zoe",
      "size": "medium",
      "height": "chest",
-     "az": 10,
+     "az": 0,
      "at": "w5"
     }
    ]
@@ -1254,9 +1239,21 @@
    "do": [
     {
      "who": "teacher",
-     "do": "jump",
-     "at": "w2",
-     "height": 2.5
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "fly",
+     "at": "w2+0.05",
+     "h": 2.2,
+     "dur": 0.25
+    },
+    {
+     "who": "teacher",
+     "do": "land",
+     "at": "w2+0.45",
+     "dur": 0.3
     },
     {
      "who": "teacher",
@@ -1381,22 +1378,11 @@
      "at": 0
     },
     {
-     "on": {
-      "x": 22,
-      "y": -6,
-      "yaw": 0
-     },
-     "size": "wide",
-     "height": "ground",
-     "az": 0,
-     "at": "w5"
-    },
-    {
      "on": "mia",
      "size": "wide",
      "height": "ground",
-     "az": -10,
-     "at": "w7"
+     "az": -35,
+     "at": "w5"
     }
    ]
   },
@@ -1481,8 +1467,10 @@
     },
     {
      "who": "leo",
-     "do": "fall_back",
-     "at": "w2-0.15"
+     "do": "backwards",
+     "at": "w2-0.1",
+     "dist": 2.5,
+     "dur": 0.45
     },
     {
      "who": "leo",
@@ -1513,9 +1501,9 @@
     },
     {
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
-     "az": 60,
+     "az": -20,
      "at": "w3"
     }
    ]
@@ -1630,9 +1618,21 @@
     },
     {
      "who": "leo",
-     "do": "jump",
-     "at": "w2",
-     "height": 3.0
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2+0.05",
+     "h": 2.8,
+     "dur": 0.25
+    },
+    {
+     "who": "leo",
+     "do": "land",
+     "at": "w2+0.55",
+     "dur": 0.3
     },
     {
      "who": "mia",
@@ -1652,7 +1652,8 @@
     "mia": 3
    },
    "flying": {
-    "mia": 3.5
+    "mia": 3.5,
+    "leo": 0.35
    },
    "look": "day",
    "life": [
@@ -1664,7 +1665,7 @@
      "on": "leo",
      "size": "medium",
      "height": "ground",
-     "az": 25,
+     "az": 60,
      "at": 0,
      "follow": true
     },
@@ -1682,12 +1683,12 @@
    "set": "playground",
    "place": {
     "leo": [
-     -1.0,
+     -1.6,
      1.0,
      30
     ],
     "mia": [
-     1.2,
+     1.7,
      1.0,
      -30
     ]
@@ -1759,12 +1760,12 @@
    "set": "playground",
    "place": {
     "leo": [
-     -1.0,
+     -1.7,
      1.0,
      30
     ],
     "mia": [
-     1.2,
+     1.7,
      1.0,
      -30
     ]
@@ -1777,6 +1778,12 @@
      "to": "leo",
      "face": "joy",
      "until": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
     },
     {
      "who": "leo",
@@ -1816,7 +1823,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 15,
+     "az": 0,
      "at": "w4"
     }
    ]
@@ -1900,8 +1907,8 @@
      -60
     ],
     "leo": [
-     4.0,
-     1.0,
+     5.5,
+     0.0,
      50
     ]
    },
@@ -1943,9 +1950,12 @@
     }
    ],
    "life": [
-    2,
+    0,
     0
    ],
+   "flying": {
+    "jax": 0.15
+   },
    "shots": [
     {
      "on": "jax",
@@ -1959,7 +1969,7 @@
      "on": "jax",
      "size": "close",
      "height": "chest",
-     "az": 10,
+     "az": -60,
      "at": "w8"
     }
    ]
