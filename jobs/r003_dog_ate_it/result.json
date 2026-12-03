@@ -1,8 +1,8 @@
 {
  "video": "videos/r003_dog_ate_it.mp4",
  "shards": 16,
- "avg_sec_per_frame": 35.64,
- "max_shard_sec": 3762.1,
+ "avg_sec_per_frame": 34.82,
+ "max_shard_sec": 3656.5,
  "settings": {
   "res": "720x1280",
   "samples": 12,
@@ -11,5 +11,5 @@
   "out": "1080x1920",
   "chunk": 6
  },
- "finished": "2026-12-03 02:42:14 UTC"
+ "finished": "2026-12-03 04:25:45 UTC"
 }
