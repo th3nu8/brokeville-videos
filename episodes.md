@@ -4,6 +4,7 @@
 |---|------|-------|---------|-------------|-------|----------------|
 | r001 | 2026-11-30 | Don't Compliment MIA | every compliment makes you float a foot; insults bring you down | Jax sprints and lifts off the sidewalk on a compliment | videos/r001_compliment_float.mp4 | 448282863 (17:00 America/Chicago) |
 | r002 | 2026-12-01 | Don't Get Picked LAST | whoever gets picked last turns into a pigeon; at sunset pigeons fly south forever; a pigeon turns back only if someone picks it first (Leo picks Mia UP) | a kid leaps begging to be picked and poofs into a pigeon mid-jump | videos/r002_picked_last.mp4 | 449937645 (17:00 America/Chicago) |
+| r003 | 2026-12-02 | The Dog ATE It | forget your homework and the floor swallows you (each excuse sinks you a foot; head under = basement forever); the floor believes only "the dog ate it", if true. Leo's dog Biscuit eats everything except homework; Jax steals Mia's homework, Biscuit smells pizza grease on it and eats it, Mia pops out; Jax sinks to his knees | a kid sprinting down the hallway slams waist-deep into the floor | videos/r003_dog_ate_it.mp4 | 451996365 (22:43 America/Chicago; 17:00 had passed) |
 
 # Brokeville episode log
 
