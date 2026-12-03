@@ -21,13 +21,13 @@
    "place": {
     "kid": [
      -9,
-     0.5,
+     1.0,
      -90
     ],
     "teacher": [
-     4,
-     0.0,
-     70
+     -11,
+     -3.5,
+     -60
     ]
    },
    "do": [
@@ -36,7 +36,7 @@
      "do": "run",
      "to": [
       -1.5,
-      0.5
+      1.0
      ],
      "at": 0
     },
@@ -48,10 +48,17 @@
     },
     {
      "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "arm": "down",
+     "at": 0
+    },
+    {
+     "who": "teacher",
      "do": "point",
      "xy": [
       -1.5,
-      0.5
+      1.0
      ],
      "face": "angry",
      "at": "w3"
@@ -85,8 +92,8 @@
     ]
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -296,7 +303,7 @@
     },
     {
      "on": "principal",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "az": 30,
      "at": "w5"
@@ -333,8 +340,8 @@
     }
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -370,11 +377,6 @@
      "to": 7.0,
      "dur": 0.6,
      "at": "w4"
-    },
-    {
-     "who": "kid6",
-     "do": "hide",
-     "at": "w9"
     }
    ],
    "life": [
@@ -392,7 +394,7 @@
     {
      "on": "kid6",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 0,
      "at": 0
     }
@@ -452,8 +454,11 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
+   "not_shown": {
+    "ate": "the dog eats it: Biscuit's bite at the paper and the homework leaves the kid's hand"
+   },
    "shots": [
     {
      "on": "kid7",
@@ -515,25 +520,27 @@
     {
      "id": "biscuit",
      "at": [
-      0.6,
-      0.6,
+      0.0,
+      1.5,
       -60
      ],
      "style": "dog",
      "scale": 0.8,
      "pecks": [
-      "w8"
+      "w8",
+      "w10",
+      "w13"
      ],
      "walk": [
       [
        "w9",
-       -2.2,
-       -1.2
+       -1.0,
+       0.0
       ],
       [
        "w11",
-       -2.6,
-       1.6
+       -1.2,
+       2.2
       ]
      ],
      "speed": 6
@@ -544,8 +551,8 @@
      "prop": "remote_floor",
      "name": "remote",
      "pos": [
-      -3.4,
-      -1.4,
+      -2.3,
+      -0.4,
       0.1
      ],
      "yaw": 20
@@ -554,8 +561,8 @@
      "prop": "pizza_box_open",
      "name": "pizza",
      "pos": [
-      -3.8,
-      2.4,
+      -2.6,
+      2.6,
       0.1
      ],
      "yaw": -10
@@ -587,15 +594,18 @@
     {
      "on": "prop:remote",
      "size": "medium",
-     "height": "ground",
-     "az": 20,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
      "at": "w9"
     },
     {
-     "on": "prop:pizza",
+     "on": {
+      "x": -2.0,
+      "y": 2.4,
+      "yaw": 0
+     },
      "size": "medium",
-     "height": "ground",
-     "az": 10,
      "at": "w11"
     }
    ]
@@ -903,23 +913,25 @@
     }
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": -15,
+     "az": -50,
+     "pose_at": "w2",
      "at": 0
     },
     {
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 15,
-     "at": "w5"
+     "az": 50,
+     "pose_at": "w3",
+     "at": "w4"
     }
    ]
   },
@@ -952,6 +964,9 @@
     3,
     1
    ],
+   "not_shown": {
+    "homework": "the line says she has NO homework: her hands are empty"
+   },
    "shots": [
     {
      "on": "mia",
@@ -992,14 +1007,12 @@
      "who": "mia",
      "do": "sink",
      "to": 3.5,
-     "slam": true,
      "at": "w5"
     },
     {
      "who": "mia",
      "do": "sink",
      "to": 4.0,
-     "slam": true,
      "at": "w6"
     },
     {
@@ -1023,8 +1036,8 @@
     },
     {
      "on": "mia",
-     "size": "close",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "az": 15,
      "at": "w5"
     }
@@ -1061,11 +1074,9 @@
     },
     {
      "who": "jax",
-     "do": "pose",
-     "pose": "both_arms_up",
+     "do": "wave",
      "face": "joy",
-     "at": "w3",
-     "keep": true
+     "at": "w3"
     },
     {
      "who": "mia",
@@ -1142,7 +1153,7 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
    "shots": [
     {
@@ -1154,10 +1165,11 @@
     },
     {
      "on": "jax",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": -20,
+     "az": 25,
      "at": "w7",
+     "pose_at": "w8+0.4",
      "follow": true
     }
    ]
@@ -1273,7 +1285,6 @@
      "who": "mia",
      "do": "sink",
      "to": 4.4,
-     "slam": true,
      "at": "w5"
     },
     {
@@ -1285,7 +1296,7 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
    "shots": [
     {
@@ -1347,17 +1358,11 @@
    "place": {
     "jax": [
      0,
-     -10,
+     -1.0,
      0
     ]
    },
    "do": [
-    {
-     "who": "jax",
-     "do": "sit",
-     "on": "chair3",
-     "at": 0
-    },
     {
      "who": "jax",
      "do": "eat",
@@ -1374,7 +1379,6 @@
    "props": [
     {
      "prop": "pizza_box_open",
-     "name": "pizza",
      "on": "dining_table",
      "x": 2.5
     }
@@ -1668,6 +1672,9 @@
     2,
     0
    ],
+   "not_shown": {
+    "ate": "Biscuit just ate it in the beat before; here he licks the floor (peck)"
+   },
    "shots": [
     {
      "on": {
@@ -1731,11 +1738,20 @@
    ],
    "shots": [
     {
+     "on": {
+      "x": 1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "at": 0
+    },
+    {
      "on": "mia",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 10,
-     "at": 0
+     "at": "w2"
     }
    ]
   },
@@ -1755,6 +1771,13 @@
     ]
    },
    "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "arm": "down",
+     "at": 0
+    },
     {
      "who": "teacher",
      "do": "turn",
