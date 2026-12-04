@@ -1,15 +1,16 @@
 {
  "video": "videos/r005_naughty_list.mp4",
  "shards": 16,
- "avg_sec_per_frame": 24.41,
- "max_shard_sec": 2221.3,
+ "avg_sec_per_frame": 24.23,
+ "max_shard_sec": 3065.6,
  "settings": {
   "res": "720x1280",
   "samples": 12,
   "quality": "final",
   "shards": 16,
   "out": "1080x1920",
-  "chunk": 6
+  "chunk": 6,
+  "take": 2
  },
- "finished": "2026-12-04 19:04:28 UTC"
+ "finished": "2026-12-04 20:39:56 UTC"
 }
