@@ -2073,9 +2073,9 @@
    "set": "north_pole",
    "place": {
     "pip": [
-     2.2,
+     0,
      0.5,
-     -15
+     0
     ]
    },
    "do": [
@@ -2083,8 +2083,8 @@
      "who": "pip",
      "do": "point",
      "xy": [
-      -2.5,
-      0.5
+      0,
+      6
      ],
      "at": "w4",
      "face": "angry"
@@ -2101,21 +2101,15 @@
    "signs": [
     {
      "text": "NO LEO",
-     "pos": [
-      -2.4,
-      0.5,
-      6.4
-     ],
+     "over": "pip",
+     "z": 8.4,
      "show": "w4",
      "color": "#ef4444"
     },
     {
      "text": "NO MIA",
-     "pos": [
-      -2.4,
-      0.5,
-      4.6
-     ],
+     "over": "pip",
+     "z": 6.8,
      "show": "w11",
      "color": "#ef4444"
     }
@@ -2133,25 +2127,17 @@
      "at": 0
     },
     {
-     "on": {
-      "x": -2.4,
-      "y": 0.5,
-      "yaw": 0
-     },
-     "size": "medium",
+     "on": "pip",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": "w4"
     },
     {
-     "on": {
-      "x": -0.1,
-      "y": 0.5,
-      "yaw": 0
-     },
-     "size": "medium",
+     "on": "pip",
+     "size": "wide",
      "height": "chest",
-     "az": 0,
+     "az": -12,
      "at": "w9"
     }
    ]
