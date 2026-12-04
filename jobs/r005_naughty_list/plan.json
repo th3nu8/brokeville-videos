@@ -53,6 +53,16 @@
     },
     {
      "who": "zoe",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
      "do": "drop",
      "at": "w9",
      "time": 0.6,
@@ -158,10 +168,14 @@
      "at": 0
     },
     {
-     "on": "kai",
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
      "size": "wide",
      "height": "ground",
-     "az": 10,
+     "az": 0,
      "at": "w7"
     }
    ]
@@ -201,6 +215,18 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": [
+      "jax",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
    ]
   },
   {
@@ -226,6 +252,26 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w0+0.5"
+    }
    ]
   },
   {
@@ -590,6 +636,19 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
    ]
   },
   {
@@ -668,6 +727,26 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "prop:plates"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "at": "w2"
+    }
    ]
   },
   {
@@ -1043,11 +1122,8 @@
    "signs": [
     {
      "text": "MIA",
-     "pos": [
-      -2.6,
-      1.2,
-      6.0
-     ],
+     "over": "pip",
+     "z": 6.6,
      "show": "w4"
     }
    ],
@@ -1065,7 +1141,7 @@
     },
     {
      "on": "pip",
-     "size": "close",
+     "size": "wide",
      "height": "chest",
      "az": -15,
      "at": "w5"
@@ -1549,7 +1625,7 @@
     },
     {
      "on": "mia",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "az": 15,
      "at": "w5"
@@ -1700,14 +1776,14 @@
    "set": "north_pole",
    "place": {
     "leo": [
-     -1.8,
-     1.0,
-     60
+     -1.0,
+     -1.0,
+     -34
     ],
     "mia": [
-     1.8,
      1.0,
-     -60
+     2.0,
+     146
     ]
    },
    "do": [
@@ -1734,15 +1810,8 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 60,
+     "az": -40,
      "at": 0
-    },
-    {
-     "on": "mia",
-     "size": "medium",
-     "height": "chest",
-     "az": -60,
-     "at": "w3"
     }
    ]
   },
@@ -2075,22 +2144,15 @@
      "at": "w4"
     },
     {
-     "on": "pip",
-     "size": "close",
-     "height": "chest",
-     "az": 10,
-     "at": "w9"
-    },
-    {
      "on": {
-      "x": -2.4,
+      "x": -0.1,
       "y": 0.5,
       "yaw": 0
      },
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w11"
+     "at": "w9"
     }
    ]
   }
