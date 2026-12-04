@@ -1,0 +1,1830 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "pip": "pip",
+  "holly": "holly",
+  "mom": "mom",
+  "theo": "theo",
+  "zoe": "zoe",
+  "kai": "kai",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, naughty kids get shipped to the North Pole forever.",
+   "set": "north_pole",
+   "place": {
+    "theo": [
+     0,
+     1.5,
+     0
+    ],
+    "pip": [
+     -5.5,
+     -1.0,
+     35
+    ],
+    "zoe": [
+     5.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "drop",
+     "at": 0.6,
+     "time": 0.6,
+     "height": 9.0,
+     "face": "scream"
+    },
+    {
+     "who": "pip",
+     "do": "point",
+     "xy": [
+      0,
+      1.5
+     ],
+     "at": "w4",
+     "face": "evil"
+    },
+    {
+     "who": "zoe",
+     "do": "drop",
+     "at": "w9",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "get_up",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "One bad move, and you fall out of the sky into the snow.",
+   "set": "north_pole",
+   "place": {
+    "kai": [
+     0,
+     1.0,
+     0
+    ],
+    "holly": [
+     -5,
+     -1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "drop",
+     "at": "w12",
+     "time": 0.8,
+     "height": 10.0,
+     "face": "terror"
+    },
+    {
+     "who": "holly",
+     "do": "shock",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "holly",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Jax ate one cookie before dinner.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 2.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Boom. North Pole.",
+   "set": "north_pole",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "drop",
+     "at": "w0+0.45",
+     "time": 0.45,
+     "height": 7.0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A kid on my street broke a lamp.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -2.5,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "fall",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      3.0,
+      1.0,
+      0.0
+     ],
+     "hide": "w5"
+    },
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      3.2,
+      1.0,
+      0.05
+     ],
+     "show": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Gone by lunch.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "vanish",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Up there, you wrap presents all day for the Head Elf, Pip.",
+   "set": "north_pole",
+   "place": {
+    "theo": [
+     -3.5,
+     1.0,
+     10
+    ],
+    "kai": [
+     0,
+     1.5,
+     0
+    ],
+    "jax": [
+     3.5,
+     1.0,
+     -10
+    ],
+    "pip": [
+     6.5,
+     -2.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0.2
+    },
+    {
+     "who": "jax",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0.1
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": "w8",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -3.5,
+      3.0,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#e0242c"
+    },
+    {
+     "pos": [
+      0,
+      3.5,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#1f9d55"
+    },
+    {
+     "pos": [
+      3.5,
+      3.0,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#2563eb"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Pip never smiles.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "angry",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Weird fact. If you're naughty at the North Pole,",
+   "set": "north_pole",
+   "place": {
+    "zoe": [
+     -2.0,
+     1.0,
+     30
+    ],
+    "pip": [
+     2.5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "they kick you back home.",
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "drop",
+     "at": "w3",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "dizzy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo, the clumsiest kid in town.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -4.0,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      -0.5,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "I trip, something breaks, and whoosh.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -3.0,
+     0.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "vanish",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plates",
+     "pos": [
+      3.0,
+      -0.5,
+      0.05
+     ],
+     "show": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I've been shipped up there eleven times.",
+   "set": "north_pole",
+   "place": {
+    "leo": [
+     0,
+     1.5,
+     0
+    ],
+    "pip": [
+     -5.0,
+     -1.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w2",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "dizzy"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "facepalm",
+     "face": "angry",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "over": "leo",
+     "show": "w4",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And kicked out eleven times.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w1",
+     "time": 0.5,
+     "height": 8.0,
+     "face": "dizzy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "over": "leo",
+     "show": "w2",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My best friend Mia is the opposite. She has never been naughty. Not once.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     1.5,
+     0.5,
+     -20
+    ],
+    "leo": [
+     -2.2,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      1.5,
+      0.5
+     ],
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "She says sorry to doors.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0.5,
+     -4.6,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 22,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "talk",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Pip got greedy.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w1"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "evil",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia is the fastest wrapper in town.",
+   "set": "bedroom",
+   "place": {
+    "mia": [
+     0,
+     0.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      1.6,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#e0242c"
+    },
+    {
+     "pos": [
+      -1.6,
+      1.2,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#1f9d55"
+    },
+    {
+     "pos": [
+      1.6,
+      1.2,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So Pip wrote her name on the list himself.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "draw",
+     "at": "w1",
+     "until": "w8"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "evil",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA",
+     "pos": [
+      -2.6,
+      1.2,
+      6.0
+     ],
+     "show": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "That night, she was gone.",
+   "set": "bedroom",
+   "place": {
+    "mia": [
+     -6.0,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "vanish",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "At midnight on Christmas Eve, anyone still up there becomes an elf forever.",
+   "set": "north_pole",
+   "place": {
+    "mia": [
+     0,
+     1.5,
+     0
+    ],
+    "holly": [
+     -5.0,
+     -1.0,
+     30
+    ],
+    "pip": [
+     5.0,
+     -1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "drop",
+     "at": "w1",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "get_up",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": "w6"
+    },
+    {
+     "who": "holly",
+     "do": "wave",
+     "at": "w10"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "evil",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Mia didn't know how to be naughty.",
+   "set": "north_pole",
+   "place": {
+    "mia": [
+     0,
+     1.0,
+     0
+    ],
+    "pip": [
+     5.0,
+     -1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sob",
+     "at": "w4"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      2.6,
+      0.0
+     ],
+     "size": [
+      1.2,
+      1.2,
+      1.0
+     ],
+     "color": "#e0242c"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I did the naughtiest thing ever.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "scrub",
+     "at": "w1",
+     "until": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "evil",
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I ate the whole cookie jar.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Whoosh. I crashed into the snow right next to her.",
+   "set": "north_pole",
+   "place": {
+    "leo": [
+     -2.6,
+     1.5,
+     15
+    ],
+    "mia": [
+     2.8,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w2",
+     "time": 0.6,
+     "height": 10.0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Pip pointed at me and groaned. Not you again.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     2.5,
+     0.5,
+     -35
+    ],
+    "leo": [
+     -2.5,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "point",
+     "xy": [
+      -2.5,
+      1.0
+     ],
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "facepalm",
+     "face": "angry",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mia tried to be bad. She stomped in a puddle.",
+   "set": "north_pole",
+   "place": {
+    "mia": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      0,
+      1.5,
+      0.02
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Then she said sorry to the puddle. Pip just laughed.",
+   "set": "north_pole",
+   "place": {
+    "mia": [
+     0,
+     1.5,
+     0
+    ],
+    "pip": [
+     4.5,
+     -1.0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "look",
+     "nod": 25,
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "hips",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      0,
+      1.5,
+      0.02
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized, Mia didn't need to be good. She needed a bad influence. Me.",
+   "set": "north_pole",
+   "place": {
+    "leo": [
+     -1.5,
+     1.0,
+     20
+    ],
+    "mia": [
+     3.0,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "grin",
+     "at": "w14"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w13"
+    }
+   ]
+  },
+  {
+   "text": "I handed her my marker.",
+   "set": "north_pole",
+   "place": {
+    "leo": [
+     -1.8,
+     1.0,
+     60
+    ],
+    "mia": [
+     1.8,
+     1.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "give",
+     "to": "mia",
+     "item": "marker",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She walked up to Pip and drew all over his face.",
+   "set": "north_pole",
+   "place": {
+    "mia": [
+     -4.0,
+     1.0,
+     -70
+    ],
+    "pip": [
+     1.5,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -0.6,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "draw",
+     "on": "pip",
+     "at": "w6",
+     "until": "w10+0.4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "evil",
+     "at": "w6"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Pip turned bright red. Out! Both of you!",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "point",
+     "xy": [
+      -6,
+      6
+     ],
+     "at": "w4",
+     "face": "furious"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "furious",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "We fell out of the sky, right into my yard.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.8,
+     1.0,
+     10
+    ],
+    "mia": [
+     2.8,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "at": "w3",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "drop",
+     "at": "w5",
+     "time": 0.6,
+     "height": 9.0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom gasped.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     -4.0,
+     2.0,
+     30
+    ],
+    "mia": [
+     4.0,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now there's a new sign at the North Pole. No Leo. No Mia. Forever.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "point",
+     "xy": [
+      -2.5,
+      0.5
+     ],
+     "at": "w4",
+     "face": "angry"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w13",
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO LEO",
+     "pos": [
+      -2.4,
+      0.5,
+      6.4
+     ],
+     "show": "w4",
+     "color": "#ef4444"
+    },
+    {
+     "text": "NO MIA",
+     "pos": [
+      -2.4,
+      0.5,
+      4.6
+     ],
+     "show": "w11",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -2.4,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  }
+ ]
+}
