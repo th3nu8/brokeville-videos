@@ -75,6 +75,44 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0.7
+    },
+    {
+     "on": {
+      "x": 5.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w7"
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": "w9+0.1"
+    }
    ]
   },
   {
@@ -191,13 +229,13 @@
    ]
   },
   {
-   "text": "A kid on my street broke a lamp.",
+   "text": "A kid broke a lamp.",
    "set": "driveway",
    "place": {
     "ben": [
-     -2.5,
-     1.0,
-     -90
+     -0.5,
+     1.5,
+     15
     ]
    },
    "do": [
@@ -209,9 +247,14 @@
     },
     {
      "who": "ben",
-     "do": "fall",
-     "at": "w5",
-     "face": "shock"
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
     }
    ],
    "props": [
@@ -219,21 +262,34 @@
      "prop": "lamp",
      "name": "lamp",
      "pos": [
-      3.0,
-      1.0,
+      2.4,
+      -1.8,
       0.0
      ],
-     "hide": "w5"
+     "hide": "w2"
     },
     {
      "prop": "lamp_broken",
      "name": "lamp",
      "pos": [
-      3.2,
-      1.0,
+      2.4,
+      -1.8,
       0.05
      ],
-     "show": "w5"
+     "show": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "ben",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "at": 0
     }
    ],
    "life": [
@@ -394,6 +450,13 @@
      "at": 0
     },
     {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    },
+    {
      "on": "pip",
      "size": "medium",
      "height": "chest",
@@ -480,6 +543,22 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
    ]
   },
   {
@@ -547,8 +626,8 @@
     }
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ]
   },
   {
@@ -627,13 +706,33 @@
     {
      "text": "11",
      "over": "leo",
-     "show": "w4",
+     "show": "w5",
      "z": 6.6
     }
    ],
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w2+0.1"
+    }
    ]
   },
   {
@@ -666,13 +765,33 @@
     {
      "text": "11",
      "over": "leo",
-     "show": "w2",
+     "show": "w3",
      "z": 6.6
     }
    ],
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w1+0.1"
+    }
    ]
   },
   {
@@ -680,12 +799,12 @@
    "set": "school_hall",
    "place": {
     "mia": [
-     1.5,
+     2.0,
      0.5,
      -20
     ],
     "leo": [
-     -2.2,
+     -2.8,
      0.5,
      25
     ]
@@ -701,7 +820,7 @@
      "who": "leo",
      "do": "point",
      "xy": [
-      1.5,
+      2.0,
       0.5
      ],
      "at": "w1",
@@ -750,8 +869,8 @@
    "place": {
     "mia": [
      0.5,
-     -4.6,
-     160
+     -4.0,
+     -60
     ]
    },
    "do": [
@@ -784,7 +903,7 @@
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 140,
+     "az": 0,
      "at": 0
     }
    ]
@@ -828,7 +947,7 @@
    ]
   },
   {
-   "text": "Mia is the fastest wrapper in town.",
+   "text": "Mia is the fastest wrapper.",
    "set": "bedroom",
    "place": {
     "mia": [
@@ -898,7 +1017,7 @@
    ]
   },
   {
-   "text": "So Pip wrote her name on the list himself.",
+   "text": "So Pip wrote her name on the list.",
    "set": "north_pole",
    "place": {
     "pip": [
@@ -912,7 +1031,7 @@
      "who": "pip",
      "do": "draw",
      "at": "w1",
-     "until": "w8"
+     "until": "w7+0.3"
     },
     {
      "who": "pip",
@@ -943,6 +1062,13 @@
      "height": "chest",
      "az": 20,
      "at": 0
+    },
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
     }
    ]
   },
@@ -975,7 +1101,7 @@
    ]
   },
   {
-   "text": "At midnight on Christmas Eve, anyone still up there becomes an elf forever.",
+   "text": "On Christmas Eve, anyone still up there becomes an elf forever.",
    "set": "north_pole",
    "place": {
     "mia": [
@@ -1006,29 +1132,63 @@
     {
      "who": "mia",
      "do": "get_up",
-     "at": "w4"
+     "at": "w3"
     },
     {
      "who": "mia",
      "do": "face",
      "face": "cry",
-     "at": "w6"
+     "at": "w4"
     },
     {
      "who": "holly",
      "do": "wave",
-     "at": "w10"
+     "at": "w8"
     },
     {
      "who": "pip",
      "do": "face",
      "face": "evil",
-     "at": "w9"
+     "at": "w7"
     }
    ],
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w1+0.1"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "pip",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
    ]
   },
   {
@@ -1178,10 +1338,22 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
    ]
   },
   {
-   "text": "Whoosh. I crashed into the snow right next to her.",
+   "text": "Whoosh. I crashed into the snow next to her.",
    "set": "north_pole",
    "place": {
     "leo": [
@@ -1212,13 +1384,13 @@
     {
      "who": "leo",
      "do": "get_up",
-     "at": "w6"
+     "at": "w5"
     },
     {
      "who": "mia",
      "do": "face",
      "face": "joy",
-     "at": "w8"
+     "at": "w7"
     }
    ],
    "sfx": [
@@ -1231,6 +1403,29 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
    ]
   },
   {
@@ -1488,6 +1683,13 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
+     "az": -15,
+     "at": "w9"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
      "az": 15,
      "at": "w13"
     }
@@ -1526,6 +1728,22 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w3"
+    }
    ]
   },
   {
@@ -1533,14 +1751,14 @@
    "set": "north_pole",
    "place": {
     "mia": [
-     -4.0,
-     1.0,
-     -70
+     -3.5,
+     -2.0,
+     -53
     ],
     "pip": [
      1.5,
      0.5,
-     60
+     80
     ]
    },
    "do": [
@@ -1548,8 +1766,8 @@
      "who": "mia",
      "do": "walk",
      "to": [
-      -0.6,
-      1.0
+      -0.8,
+      0.3
      ],
      "at": 0
     },
@@ -1582,7 +1800,8 @@
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": 0,
+     "world_az": true,
      "at": 0,
      "follow": true
     },
@@ -1590,7 +1809,7 @@
      "on": "pip",
      "size": "close",
      "height": "chest",
-     "az": 30,
+     "az": -30,
      "at": "w6"
     }
    ]
@@ -1659,7 +1878,7 @@
    ]
   },
   {
-   "text": "We fell out of the sky, right into my yard.",
+   "text": "We fell out of the sky into my yard.",
    "set": "driveway",
    "place": {
     "leo": [
@@ -1694,6 +1913,37 @@
    "life": [
     0,
     0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "at": "w5+0.1"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w7"
+    }
    ]
   },
   {
@@ -1822,7 +2072,25 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "pip",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
      "at": "w9"
+    },
+    {
+     "on": {
+      "x": -2.4,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w11"
     }
    ]
   }
