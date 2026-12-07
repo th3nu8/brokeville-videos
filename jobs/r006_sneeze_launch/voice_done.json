@@ -1,0 +1,15 @@
+{
+ "requested": {
+  "provider": "edge",
+  "voice": "en-US-AndrewNeural",
+  "speed": 1.1,
+  "take": 2
+ },
+ "provider": "edge",
+ "voice": "en-US-AndrewNeural",
+ "log": "voice made with edge (en-US-AndrewNeural) -> /home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/r006_sneeze_launch/audio/vo_raw.mp3\n",
+ "files": [
+  "vo_raw.mp3"
+ ],
+ "finished": "2026-12-07 18:05:45 UTC"
+}
