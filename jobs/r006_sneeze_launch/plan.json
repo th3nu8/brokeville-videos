@@ -1748,14 +1748,14 @@
      "who": "leo",
      "do": "backwards",
      "at": 0,
-     "dist": 14.0,
+     "dist": 9.0,
      "dur": 2.4
     },
     {
      "who": "mia",
      "do": "backwards",
      "at": 0,
-     "dist": 14.0,
+     "dist": 9.0,
      "dur": 2.4
     },
     {
@@ -1809,8 +1809,19 @@
      "size": "wide",
      "height": "chest",
      "az": 0,
-     "at": 0,
-     "follow": true
+     "world_az": true,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "world_az": true,
+     "at": "w5"
     }
    ]
   },
