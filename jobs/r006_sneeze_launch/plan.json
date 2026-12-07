@@ -74,8 +74,8 @@
     ]
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -240,8 +240,8 @@
     ]
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -560,8 +560,18 @@
     ]
    ],
    "life": [
-    3,
-    1
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    }
    ]
   },
   {
@@ -686,14 +696,14 @@
    "set": "park",
    "place": {
     "mia": [
-     1.5,
+     2.3,
      1.0,
-     -25
+     -20
     ],
     "leo": [
-     -2.0,
+     -2.6,
      1.0,
-     25
+     20
     ]
    },
    "do": [
@@ -714,6 +724,25 @@
    "life": [
     2,
     1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
    ]
   },
   {
@@ -752,6 +781,22 @@
    "life": [
     2,
     1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
    ]
   },
   {
@@ -872,10 +917,7 @@
      "follow": true
     },
     {
-     "on": [
-      "jax",
-      "prop:pizza_box_open"
-     ],
+     "on": "jax",
      "size": "medium",
      "height": "chest",
      "az": 0,
@@ -890,12 +932,12 @@
     "jax": [
      -1.8,
      1.0,
-     40
+     -40
     ],
     "mia": [
      1.8,
      1.0,
-     -40
+     40
     ]
    },
    "do": [
@@ -935,14 +977,16 @@
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": -40,
+     "az": 50,
+     "pose_at": "w1",
      "at": 0
     },
     {
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 30,
+     "az": -50,
+     "pose_at": "w6",
      "at": "w5"
     }
    ]
@@ -1176,21 +1220,22 @@
    "place": {
     "jax": [
      -6,
-     -3.0,
+     -2.2,
      0
     ]
    },
    "do": [
     {
      "who": "jax",
-     "do": "sit",
+     "do": "face",
      "at": 0,
-     "on": "bench2"
+     "face": "joy"
     },
     {
      "who": "jax",
-     "do": "face",
-     "at": 0,
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
      "face": "joy"
     },
     {
@@ -1200,8 +1245,8 @@
     }
    ],
    "life": [
-    2,
-    1
+    0,
+    0
    ],
    "shots": [
     {
@@ -1527,23 +1572,22 @@
    "set": "baseplate",
    "place": {
     "leo": [
-     -2.6,
+     -1.2,
      0.0,
-     70
+     -90
     ],
     "mia": [
-     1.4,
+     1.2,
      0.0,
-     -70
+     90
     ]
    },
    "do": [
     {
      "who": "leo",
-     "do": "backwards",
+     "do": "face",
      "at": 0,
-     "dist": -1.4,
-     "dur": 0.4
+     "face": "scream"
     },
     {
      "who": "leo",
@@ -1569,13 +1613,10 @@
    ],
    "shots": [
     {
-     "on": [
-      "leo",
-      "mia"
-     ],
+     "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 35,
      "at": 0
     }
    ]
@@ -1680,13 +1721,13 @@
    "set": "baseplate",
    "place": {
     "leo": [
-     -1.2,
-     0.0,
-     60
+     1.5,
+     -1.3,
+     -60
     ],
     "mia": [
-     1.2,
-     0.0,
+     -1.5,
+     1.3,
      -60
     ]
    },
@@ -1714,7 +1755,7 @@
      "who": "mia",
      "do": "backwards",
      "at": 0,
-     "dist": -14.0,
+     "dist": 14.0,
      "dur": 2.4
     },
     {
@@ -1778,17 +1819,17 @@
    "set": "park",
    "place": {
     "leo": [
-     -2.5,
+     -3.4,
      1.0,
      20
     ],
     "mia": [
-     0.5,
+     0.6,
      1.0,
      0
     ],
     "jax": [
-     4.0,
+     4.8,
      1.0,
      -40
     ]
@@ -1832,7 +1873,7 @@
       "mia"
      ],
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 0,
      "at": 0
     },
@@ -1896,17 +1937,17 @@
    "set": "park",
    "place": {
     "jax": [
-     2.0,
-     -1.5,
+     -1.0,
+     -2.0,
      70
     ],
     "leo": [
-     -4.0,
+     -5.2,
      2.0,
      25
     ],
     "mia": [
-     -1.5,
+     -1.4,
      2.5,
      15
     ]
@@ -1992,7 +2033,8 @@
      "size": "medium",
      "height": "chest",
      "az": 30,
-     "at": 0
+     "at": 0,
+     "follow": true
     },
     {
      "on": [
