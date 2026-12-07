@@ -1,0 +1,2010 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "teacher": "teacher",
+  "grandma": "grandma",
+  "fogg": "fogg",
+  "theo": "theo",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, every sneeze launches you ten feet backward.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     7,
+     1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": 0,
+     "dx": -9.5,
+     "height": 3.0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4+0.15",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w5",
+     "dx": -9.5,
+     "height": 3.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ],
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "at": "w5",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Sneeze three times in a row, and you fly out of town forever.",
+   "set": "park",
+   "place": {
+    "theo": [
+     8,
+     1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": 0,
+     "dx": -4.0,
+     "height": 2.0
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": "w3",
+     "dx": -4.0,
+     "height": 2.2
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "at": "w7",
+     "h": 18.0,
+     "dur": 1.4
+    },
+    {
+     "who": "theo",
+     "do": "backwards",
+     "at": "w7",
+     "dist": 12.0,
+     "dur": 1.6
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ],
+    [
+     "rise",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "at": "w7",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My teacher sneezed down the whole hallway.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     9,
+     0.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "jump",
+     "at": "w2",
+     "dx": -10.0,
+     "height": 3.0
+    },
+    {
+     "who": "teacher",
+     "do": "jump",
+     "at": "w5",
+     "dx": -10.0,
+     "height": 3.0
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ],
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Grandma sneezed across the dinner table.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     5,
+     -1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "jump",
+     "at": "w1",
+     "dx": -9.5,
+     "height": 2.6
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Our mailman sneezes his way down the whole street. So pepper is banned.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     10,
+     1.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "fogg",
+     "do": "jump",
+     "at": "w2",
+     "dx": -7.0,
+     "height": 2.4
+    },
+    {
+     "who": "fogg",
+     "do": "jump",
+     "at": "w5",
+     "dx": -7.0,
+     "height": 2.4
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w9",
+     "face": "sad"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ],
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm allergic to everything. Grass.",
+   "set": "park",
+   "place": {
+    "leo": [
+     2,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w7",
+     "dx": -5.0,
+     "height": 2.2
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Dust. My own pillow.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     4,
+     0.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": 0,
+     "dx": -3.5,
+     "height": 1.8
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w3",
+     "dx": -3.5,
+     "height": 1.8
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ],
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I sneeze forty times a day.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     6,
+     0.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w1",
+     "dx": -5.0,
+     "height": 2.0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w4",
+     "dx": -5.0,
+     "height": 2.0
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ],
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "So I know a secret nobody else knows.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "If you sneeze while you're still in the air, you fly the other way.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -4,
+     0.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2",
+     "h": 5.0,
+     "dur": 0.4
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 7.0,
+     "dur": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w9",
+     "dist": -9.0,
+     "dur": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "land",
+     "at": "w12"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.5
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia thinks that's awesome.",
+   "set": "park",
+   "place": {
+    "mia": [
+     1.5,
+     1.0,
+     -25
+    ],
+    "leo": [
+     -2.0,
+     1.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Jax thinks I'm a joke.",
+   "set": "park",
+   "place": {
+    "jax": [
+     1.5,
+     1.0,
+     -30
+    ],
+    "leo": [
+     -2.5,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.5,
+      1.0
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Every morning he yells, bless you, loser, before I even sneeze.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     2.0,
+     1.0,
+     -35
+    ],
+    "leo": [
+     -2.0,
+     1.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.0,
+      1.0
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Then on Friday, Jax brought a pizza covered in pepper.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -8,
+     1.0,
+     -90
+    ],
+    "mia": [
+     4,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box_open"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "jax",
+      "prop:pizza_box_open"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "He gave Mia a slice. She took one big bite.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -1.8,
+     1.0,
+     40
+    ],
+    "mia": [
+     1.8,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "give",
+     "at": "w1",
+     "to": "mia",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w6",
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Achoo. Ten feet.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -5,
+     1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": 0,
+     "dx": 9.5,
+     "height": 3.0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "dizzy"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Achoo. Twenty feet.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -9,
+     1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": 0,
+     "dx": 16.0,
+     "height": 4.5
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 25,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Achoo. She shot over the swings,",
+   "set": "playground",
+   "place": {
+    "mia": [
+     -4,
+     1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": 0,
+     "h": 12.0,
+     "dur": 0.8
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "at": 0,
+     "dist": 12.0,
+     "dur": 1.6
+    }
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swing",
+     "pos": [
+      6,
+      -6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "over the houses, and kept going.",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     -6,
+     0.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": 0,
+     "h": 20.0,
+     "dur": 1.8
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "at": 0,
+     "dist": 12.0,
+     "dur": 2.0
+    }
+   ],
+   "flying": {
+    "mia": 13.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Jax laughed so hard he fell off the bench.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -6,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sit",
+     "at": 0,
+     "on": "bench2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia was almost out of town, and nobody could reach her.",
+   "set": "baseplate",
+   "place": {
+    "mia": [
+     0,
+     -4.0,
+     0
+    ],
+    "leo": [
+     -3.0,
+     3.0,
+     20
+    ],
+    "zoe": [
+     3.0,
+     3.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "nod": -35
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": 0,
+     "nod": -35
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    }
+   ],
+   "flying": {
+    "mia": 14.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered my secret.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I grabbed the pizza and ate the whole slice.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w1",
+     "item": "pizza_slice",
+     "until": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      2.2,
+      0.0,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:pizza"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Achoo. Achoo. Achoo. I blasted off after her.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -8,
+     1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": 0,
+     "dist": 2.5,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w1",
+     "dist": 2.5,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2",
+     "h": 14.0,
+     "dur": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 14.0,
+     "dur": 1.6
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ],
+    [
+     "rise",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": "w2",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Over the school. Over the roofs.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -12,
+     0.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": 0,
+     "dist": 22.0,
+     "dur": 2.0
+    }
+   ],
+   "flying": {
+    "leo": 12.0
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I caught her right at the edge of town.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -2.6,
+     0.0,
+     70
+    ],
+    "mia": [
+     1.4,
+     0.0,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": 0,
+     "dist": -1.4,
+     "dur": 0.4
+    },
+    {
+     "who": "leo",
+     "do": "hug",
+     "at": "w1",
+     "to": "mia",
+     "until": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "flying": {
+    "leo": 10.0,
+    "mia": 10.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She screamed, Leo, we're never coming back!",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -1.2,
+     0.0,
+     60
+    ],
+    "mia": [
+     1.2,
+     0.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "flying": {
+    "leo": 10.0,
+    "mia": 10.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I just said, wait for it.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -1.2,
+     0.0,
+     60
+    ],
+    "mia": [
+     1.2,
+     0.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "face": "pain"
+    }
+   ],
+   "flying": {
+    "leo": 10.0,
+    "mia": 10.0
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Achoo. One sneeze in the air, and we flew the other way.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -1.2,
+     0.0,
+     60
+    ],
+    "mia": [
+     1.2,
+     0.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "at": 0,
+     "dist": 14.0,
+     "dur": 2.4
+    },
+    {
+     "who": "mia",
+     "do": "backwards",
+     "at": 0,
+     "dist": -14.0,
+     "dur": 2.4
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w8",
+     "h": 7.0,
+     "dur": 0.8
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "at": "w8",
+     "h": 7.0,
+     "dur": 0.8
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "grin"
+    }
+   ],
+   "flying": {
+    "leo": 10.0,
+    "mia": 10.0
+   },
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "We landed right back in the park, next to Jax.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.5,
+     1.0,
+     20
+    ],
+    "mia": [
+     0.5,
+     1.0,
+     0
+    ],
+    "jax": [
+     4.0,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "land",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "land",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "flying": {
+    "leo": 4.0,
+    "mia": 4.0
+   },
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "He was so mad, he grabbed the last slice and took a bite.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "furious"
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": "w5",
+     "item": "pizza_slice",
+     "until": "w12"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Achoo. Achoo. Achoo. Bye, Jax.",
+   "set": "park",
+   "place": {
+    "jax": [
+     2.0,
+     -1.5,
+     70
+    ],
+    "leo": [
+     -4.0,
+     2.0,
+     25
+    ],
+    "mia": [
+     -1.5,
+     2.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "backwards",
+     "at": 0,
+     "dist": 2.5,
+     "dur": 0.3
+    },
+    {
+     "who": "jax",
+     "do": "backwards",
+     "at": "w1",
+     "dist": 2.5,
+     "dur": 0.3
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w2",
+     "h": 16.0,
+     "dur": 1.0
+    },
+    {
+     "who": "jax",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 12.0,
+     "dur": 1.4
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ],
+    [
+     "rise",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  }
+ ]
+}
