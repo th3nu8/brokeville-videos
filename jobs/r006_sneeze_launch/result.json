@@ -1,15 +1,16 @@
 {
  "video": "videos/r006_sneeze_launch.mp4",
  "shards": 16,
- "avg_sec_per_frame": 22.37,
- "max_shard_sec": 2078.1,
+ "avg_sec_per_frame": 21.67,
+ "max_shard_sec": 1940.1,
  "settings": {
   "res": "720x1280",
   "samples": 12,
   "quality": "final",
   "shards": 16,
   "out": "1080x1920",
-  "chunk": 6
+  "chunk": 6,
+  "take": 2
  },
- "finished": "2026-12-07 19:51:46 UTC"
+ "finished": "2026-12-07 21:16:15 UTC"
 }
