@@ -315,7 +315,7 @@
    ]
   },
   {
-   "text": "Our mailman sneezes his way down the whole street. So pepper is banned.",
+   "text": "Our mailman sneezes down the whole street. So pepper is banned.",
    "set": "school_front",
    "place": {
     "fogg": [
@@ -354,7 +354,7 @@
     {
      "who": "fogg",
      "do": "face",
-     "at": "w9",
+     "at": "w7",
      "face": "sad"
     }
    ],
@@ -388,12 +388,12 @@
      "size": "close",
      "height": "chest",
      "az": -20,
-     "at": "w9"
+     "at": "w8"
     }
    ]
   },
   {
-   "text": "I'm Leo, and I'm allergic to everything. Grass.",
+   "text": "I'm Leo, and I'm allergic to everything, grass,",
    "set": "park",
    "place": {
     "leo": [
@@ -448,7 +448,7 @@
    ]
   },
   {
-   "text": "Dust. My own pillow.",
+   "text": "dust, my own pillow.",
    "set": "bedroom",
    "place": {
     "leo": [
@@ -565,7 +565,7 @@
    ]
   },
   {
-   "text": "So I know a secret nobody else knows.",
+   "text": "So I know a secret nobody knows.",
    "set": "bedroom",
    "place": {
     "leo": [
@@ -948,7 +948,7 @@
    ]
   },
   {
-   "text": "Achoo. Ten feet.",
+   "text": "Achoo, ten feet.",
    "set": "park",
    "place": {
     "mia": [
@@ -1001,7 +1001,7 @@
    ]
   },
   {
-   "text": "Achoo. Twenty feet.",
+   "text": "Achoo, twenty feet.",
    "set": "park",
    "place": {
     "mia": [
@@ -1054,7 +1054,7 @@
    ]
   },
   {
-   "text": "Achoo. She shot over the swings,",
+   "text": "Achoo! She shot over the swings,",
    "set": "playground",
    "place": {
     "mia": [
@@ -1389,7 +1389,7 @@
    ]
   },
   {
-   "text": "Achoo. Achoo. Achoo. I blasted off after her.",
+   "text": "Achoo, achoo, achoo! I blasted off after her.",
    "set": "park",
    "place": {
     "leo": [
@@ -1480,7 +1480,7 @@
    ]
   },
   {
-   "text": "Over the school. Over the roofs.",
+   "text": "Over the school, over the roofs.",
    "set": "school_front",
    "place": {
     "leo": [
@@ -1523,7 +1523,7 @@
    ]
   },
   {
-   "text": "I caught her right at the edge of town.",
+   "text": "I caught her at the edge of town.",
    "set": "baseplate",
    "place": {
     "leo": [
@@ -1550,7 +1550,7 @@
      "do": "hug",
      "at": "w1",
      "to": "mia",
-     "until": "w8"
+     "until": "w7"
     },
     {
      "who": "mia",
@@ -1676,7 +1676,7 @@
    ]
   },
   {
-   "text": "Achoo. One sneeze in the air, and we flew the other way.",
+   "text": "Achoo, one sneeze in the air, and we flew the other way.",
    "set": "baseplate",
    "place": {
     "leo": [
@@ -1846,7 +1846,7 @@
    ]
   },
   {
-   "text": "He was so mad, he grabbed the last slice and took a bite.",
+   "text": "He was so mad, he grabbed the last slice and ate it.",
    "set": "park",
    "place": {
     "jax": [
@@ -1892,7 +1892,7 @@
    ]
   },
   {
-   "text": "Achoo. Achoo. Achoo. Bye, Jax.",
+   "text": "Achoo, achoo, achoo! Bye, Jax.",
    "set": "park",
    "place": {
     "jax": [
