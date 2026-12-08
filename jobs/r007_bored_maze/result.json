@@ -1,15 +1,16 @@
 {
  "video": "videos/r007_bored_maze.mp4",
  "shards": 16,
- "avg_sec_per_frame": 26.43,
- "max_shard_sec": 2430.5,
+ "avg_sec_per_frame": 22.3,
+ "max_shard_sec": 1818.8,
  "settings": {
   "res": "720x1280",
   "samples": 12,
   "quality": "final",
   "shards": 16,
   "out": "1080x1920",
-  "chunk": 6
+  "chunk": 6,
+  "rev": 2
  },
- "finished": "2026-12-08 19:10:24 UTC"
+ "finished": "2026-12-08 20:20:46 UTC"
 }
