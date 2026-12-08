@@ -1,0 +1,2958 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "theo": "theo",
+  "teacher": "teacher",
+  "grandma": "grandma",
+  "mom": "mom",
+  "dad": "dad",
+  "zoe": "zoe",
+  "ben": "ben",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, say I'm bored, and the maze eats you.",
+   "set": "maze_gate",
+   "place": {
+    "theo": [
+     0,
+     0.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "fall",
+     "at": 0.1,
+     "face": "scream"
+    },
+    {
+     "who": "theo",
+     "do": "slide",
+     "at": 0.15000000000000002,
+     "dist": 19.0,
+     "dur": 1.0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0.7,
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w7",
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w9+0.15",
+       -3.6,
+       -15.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w7",
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w9+0.15",
+       3.6,
+       -15.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.7
+    ],
+    [
+     "thud",
+     "w9+0.15",
+     1.0
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": 180,
+     "world_az": true,
+     "at": 0,
+     "follow": true,
+     "move": "push",
+     "amount": 0.45
+    },
+    {
+     "on": "prop:gate",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "at": "w7-0.1",
+     "kick": "w9+0.15"
+    }
+   ]
+  },
+  {
+   "text": "It wraps around our whole town,",
+   "set": "maze_aerial",
+   "frames": [
+    {
+     "name": "maze_ring",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      470,
+      470,
+      36
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:maze_ring",
+     "size": "wide",
+     "height": "top",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "and nobody ever comes back out.",
+   "set": "maze_hall",
+   "place": {
+    "theo": [
+     1.5,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.5,
+      12
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w3",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My teacher said it in the middle of her own lesson. Gone.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     2,
+     0.5,
+     90
+    ],
+    "zoe": [
+     -4.5,
+     3.0,
+     150
+    ],
+    "ben": [
+     -7.5,
+     2.5,
+     170
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "teacher",
+     "do": "fall",
+     "at": "w10+0.1",
+     "face": "scream"
+    },
+    {
+     "who": "teacher",
+     "do": "slide",
+     "at": "w10+0.15",
+     "dist": 22.0,
+     "dur": 0.9
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w10+0.3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w10+0.3",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": [
+      "teacher",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 40,
+     "at": "w6"
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w10+0.5"
+    }
+   ]
+  },
+  {
+   "text": "Grandma said it at dinner. Gone.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     -10,
+     0
+    ],
+    "mom": [
+     -4,
+     -10,
+     0
+    ],
+    "dad": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2"
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "grandma",
+     "do": "vanish",
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5+0.1",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w5+0.1",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The maze is guarded by a stone giant called the Gatekeeper.",
+   "set": "maze_hall",
+   "place": {
+    "theo": [
+     2.5,
+     4,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -34,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "walk": [
+      [
+       0,
+       0,
+       -12
+      ]
+     ],
+     "speed": 7.0,
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.7
+    ],
+    [
+     "thud",
+     1.0,
+     0.7
+    ],
+    [
+     "thud",
+     1.8,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, the most boring kid in town.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -3.4,
+     0.0,
+     20
+    ],
+    "ben": [
+     3.4,
+     0.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "zoe",
+      "leo",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "I know four hundred facts about cereal.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 0,
+     "y": -5.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "400 FACTS",
+     "over": "leo",
+     "show": "w2",
+     "z": 7.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:cereal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "When I start one, kids run for their lives.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ],
+    "zoe": [
+     -3.5,
+     2.0,
+     30
+    ],
+    "ben": [
+     3.5,
+     2.0,
+     -30
+    ],
+    "kai": [
+     6.5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "point",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      -18,
+      6
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      16,
+      7
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": "w5+0.1",
+     "to": [
+      20,
+      3
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "zoe",
+      "leo",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Only my best friend Mia listens.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -7.6,
+     -4.6,
+     0
+    ],
+    "mia": [
+     -4.4,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "bench2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "point",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Here's one fact everybody forgets.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The rule works on anyone who says it. Even giants.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     -5,
+     2,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -30,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      -30
+     ],
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Then on Saturday at breakfast, I told Mia my best fact ever.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2,
+     -10,
+     0
+    ],
+    "mia": [
+     2,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "bowl",
+     "on": "dining_table",
+     "x": -2,
+     "y": -5.0
+    },
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 2,
+     "y": -5.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "point",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia",
+      "prop:cereal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Cereal fact number four hundred.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2,
+     -10,
+     0
+    ],
+    "mia": [
+     2,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": -2,
+     "y": -5.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 400",
+     "over": "leo",
+     "show": "w2",
+     "z": 7.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:cereal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She smiled, yawned, and said, I'm so bored.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2,
+     -10,
+     0
+    ],
+    "mia": [
+     2,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 2,
+     "y": -5.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w1",
+     "pose": "cover",
+     "face": "sleep"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "The maze ate her.",
+   "set": "maze_gate",
+   "place": {
+    "mia": [
+     0,
+     0.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "fall",
+     "at": 0.05,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "slide",
+     "at": 0.1,
+     "dist": 19.0,
+     "dur": 1.0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.65,
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w1",
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w3+0.1",
+       -3.6,
+       -15.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w1",
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w3+0.1",
+       3.6,
+       -15.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.7
+    ],
+    [
+     "thud",
+     "w3+0.1",
+     1.0
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 180,
+     "world_az": true,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It was my fault.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -2,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 2,
+     "y": -5.0
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I said it too. I'm bored.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The maze ate me right behind her.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     0,
+     0.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": 0.1,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "slide",
+     "at": 0.15000000000000002,
+     "dist": 19.0,
+     "dur": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.7,
+     "face": "terror"
+    }
+   ],
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w3",
+       -10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w5+0.1",
+       -3.6,
+       -15.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      10.6,
+      -15.5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w3",
+       10.6,
+       -15.5,
+       0
+      ],
+      [
+       "w5+0.1",
+       3.6,
+       -15.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.7
+    ],
+    [
+     "thud",
+     "w5+0.1",
+     1.0
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 180,
+     "world_az": true,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "prop:gate",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "at": "w3",
+     "kick": "w5+0.1"
+    }
+   ]
+  },
+  {
+   "text": "Inside, it was dark, and the walls kept moving.",
+   "set": "maze_hall",
+   "place": {
+    "leo": [
+     2,
+     6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_slab",
+     "name": "walls",
+     "pos": [
+      -20,
+      -6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -20,
+       -6,
+       0
+      ],
+      [
+       "w5",
+       -20,
+       -6,
+       0
+      ],
+      [
+       "w8",
+       -6,
+       -6,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.6
+    ],
+    [
+     "thud",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I found Mia at a dead end, crying under a tiny door.",
+   "set": "maze_deadend",
+   "place": {
+    "mia": [
+     3.0,
+     -6.5,
+     -15
+    ],
+    "leo": [
+     -3,
+     8,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.5,
+      -4.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w6",
+     "yaw": -60
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Then the ground shook.",
+   "set": "maze_deadend",
+   "place": {
+    "mia": [
+     2.0,
+     -5.0,
+     0
+    ],
+    "leo": [
+     -2.0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ],
+    [
+     "thud",
+     "w3+0.2",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "punch": "w2"
+    }
+   ]
+  },
+  {
+   "text": "The Gatekeeper stomped around the corner and sniffed us.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.0,
+     6,
+     0
+    ],
+    "leo": [
+     -2.0,
+     6.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      -18,
+      -30,
+      90
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "walk": [
+      [
+       0,
+       0,
+       -30
+      ],
+      [
+       "w4",
+       0,
+       -9
+      ]
+     ],
+     "speed": 8.0,
+     "pecks": [
+      "w7",
+      "w8"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.8
+    ],
+    [
+     "thud",
+     0.8,
+     0.8
+    ],
+    [
+     "thud",
+     1.4,
+     0.8
+    ],
+    [
+     "thud",
+     2.0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -8,
+      "y": -24
+     },
+     "size": "wide",
+     "height": "ground",
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mia screamed.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.0,
+     6,
+     0
+    ],
+    "leo": [
+     -2.0,
+     6.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized, being boring is my superpower.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.0,
+     6,
+     0
+    ],
+    "leo": [
+     -2.0,
+     6.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "flex_r",
+     "face": "smug"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "I looked him in the eye and started.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.5,
+     6,
+     0
+    ],
+    "leo": [
+     -1.5,
+     5.0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      12.8,
+      8.0,
+      23.7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "nod": -30
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "point",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Fact one. Fact fifty. Fact two hundred.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.5,
+     6,
+     0
+    ],
+    "leo": [
+     -1.5,
+     5.0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      12.8,
+      8.0,
+      23.7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point",
+     "face": "talk"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 1",
+     "over": "leo",
+     "show": 0,
+     "hide": "w2",
+     "z": 7.8
+    },
+    {
+     "text": "FACT 50",
+     "over": "leo",
+     "show": "w2",
+     "hide": "w4",
+     "z": 7.8
+    },
+    {
+     "text": "FACT 200",
+     "over": "leo",
+     "show": "w4",
+     "z": 7.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w2"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "His head started drooping.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.5,
+     6,
+     0
+    ],
+    "leo": [
+     -1.5,
+     5.0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "pecks": [
+      "w1",
+      "w2+0.2",
+      "w3+0.2"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      12.8,
+      8.0,
+      23.7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "At fact three hundred ninety-nine, the giant yawned and said, I'm bored.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.5,
+     6,
+     0
+    ],
+    "leo": [
+     -1.5,
+     5.0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "pecks": [
+      "w7",
+      "w10"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      12.8,
+      8.0,
+      23.7
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 399",
+     "over": "leo",
+     "show": 0,
+     "hide": "w5",
+     "z": 7.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "The walls slammed shut, and the maze ate its own Gatekeeper.",
+   "set": "maze_hall",
+   "place": {
+    "mia": [
+     2.5,
+     6,
+     0
+    ],
+    "leo": [
+     -1.5,
+     5.0,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0,
+      -9,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 3.2,
+     "z_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       "w6",
+       0
+      ],
+      [
+       "w10",
+       -26
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "size": [
+      12.8,
+      8.0,
+      23.7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "maze_slab",
+     "name": "walls",
+     "pos": [
+      -18,
+      -1.0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -18,
+       -1.0,
+       0
+      ],
+      [
+       "w1",
+       -18,
+       -1.0,
+       0
+      ],
+      [
+       "w3",
+       -8,
+       -1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "maze_slab",
+     "name": "wall",
+     "pos": [
+      18,
+      -1.0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       18,
+       -1.0,
+       0
+      ],
+      [
+       "w1",
+       18,
+       -1.0,
+       0
+      ],
+      [
+       "w3",
+       8,
+       -1.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.7
+    ],
+    [
+     "thud",
+     "w3",
+     1.0
+    ],
+    [
+     "thud",
+     "w9",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "kick": "w3"
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "The tiny door creaked open,",
+   "set": "maze_deadend",
+   "place": {
+    "mia": [
+     2.6,
+     -3.5,
+     0
+    ],
+    "leo": [
+     -2.6,
+     -3.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -10.2,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -1.8,
+       -10.2,
+       0
+      ],
+      [
+       "w2",
+       -1.8,
+       -10.2,
+       0
+      ],
+      [
+       "w3+0.3",
+       -1.8,
+       -10.2,
+       -100
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:door",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "and Mia and I walked out.",
+   "set": "maze_exit",
+   "place": {
+    "mia": [
+     1.5,
+     -4,
+     0
+    ],
+    "leo": [
+     -1.5,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.5,
+      3
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.5,
+      3
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Now I guard the gate.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -3.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      3.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nobody in town says they're bored anymore.",
+   "set": "maze_gate",
+   "place": {
+    "zoe": [
+     -2.0,
+     2,
+     30
+    ],
+    "ben": [
+     2.0,
+     2,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -3.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      3.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "zoe",
+     "do": "high_five",
+     "at": "w3",
+     "to": "ben",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "They're too scared I'll tell them fact number one.",
+   "set": "maze_gate",
+   "place": {
+    "leo": [
+     0,
+     -4,
+     0
+    ],
+    "zoe": [
+     -3.5,
+     -1,
+     20
+    ],
+    "ben": [
+     3.5,
+     -1,
+     -20
+    ],
+    "kai": [
+     6,
+     -2,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "maze_door",
+     "name": "gate",
+     "pos": [
+      -3.6,
+      -15.5,
+      0
+     ]
+    },
+    {
+     "prop": "maze_door",
+     "name": "gate door",
+     "pos": [
+      3.6,
+      -15.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": "w6",
+     "to": [
+      -20,
+      10
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": "w6",
+     "to": [
+      18,
+      11
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": "w6+0.1",
+     "to": [
+      22,
+      6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FACT 1",
+     "over": "leo",
+     "show": "w7",
+     "z": 7.8
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "zoe",
+      "leo",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  }
+ ]
+}
