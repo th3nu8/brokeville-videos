@@ -2632,10 +2632,14 @@
    ],
    "shots": [
     {
-     "on": "prop:door",
-     "size": "medium",
-     "height": "ground",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
      "az": 0,
+     "world_az": true,
      "at": 0
     },
     {
@@ -2646,6 +2650,7 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
+     "world_az": true,
      "at": "w3"
     }
    ]
