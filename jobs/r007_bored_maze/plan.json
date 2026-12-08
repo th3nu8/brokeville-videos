@@ -17,9 +17,9 @@
    "set": "maze_gate",
    "place": {
     "theo": [
-     0,
-     0.0,
-     180
+     -2.5,
+     2.0,
+     0
     ]
    },
    "do": [
@@ -27,25 +27,30 @@
      "who": "theo",
      "do": "face",
      "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "fall_back",
+     "at": 0.1
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0.30000000000000004,
      "face": "scream"
     },
     {
      "who": "theo",
-     "do": "fall",
-     "at": 0.1,
-     "face": "scream"
-    },
-    {
-     "who": "theo",
-     "do": "slide",
-     "at": 0.15000000000000002,
-     "dist": 19.0,
+     "do": "backwards",
+     "at": 0.4,
+     "dist": 21.0,
      "dur": 1.0
     },
     {
      "who": "theo",
      "do": "face",
-     "at": 0.7,
+     "at": 0.9,
      "face": "terror"
     }
    ],
@@ -129,8 +134,8 @@
     {
      "on": "theo",
      "size": "medium",
-     "height": "ground",
-     "az": 180,
+     "height": "chest",
+     "az": 50,
      "world_az": true,
      "at": 0,
      "follow": true,
@@ -138,12 +143,15 @@
      "amount": 0.45
     },
     {
-     "on": "prop:gate",
+     "on": {
+      "x": 3,
+      "y": -9
+     },
      "size": "wide",
-     "height": "chest",
+     "height": "ground",
      "az": 0,
      "world_az": true,
-     "at": "w7-0.1",
+     "at": "w5",
      "kick": "w9+0.15"
     }
    ]
@@ -232,19 +240,19 @@
    "set": "school_hall",
    "place": {
     "teacher": [
-     2,
+     -2,
      0.5,
-     90
+     20
     ],
     "zoe": [
-     -4.5,
+     4.5,
      3.0,
-     150
+     -20
     ],
     "ben": [
-     -7.5,
+     8.5,
      2.5,
-     170
+     10
     ]
    },
    "do": [
@@ -257,16 +265,8 @@
     },
     {
      "who": "teacher",
-     "do": "fall",
-     "at": "w10+0.1",
-     "face": "scream"
-    },
-    {
-     "who": "teacher",
-     "do": "slide",
-     "at": "w10+0.15",
-     "dist": 22.0,
-     "dur": 0.9
+     "do": "vanish",
+     "at": "w10+0.05"
     },
     {
      "who": "zoe",
@@ -279,13 +279,6 @@
      "at": "w10+0.3",
      "face": "shock"
     }
-   ],
-   "sfx": [
-    [
-     "whoosh",
-     "w10",
-     0.6
-    ]
    ],
    "life": [
     0,
@@ -305,8 +298,9 @@
       "zoe"
      ],
      "size": "wide",
-     "height": "ground",
-     "az": 40,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
      "at": "w6"
     },
     {
@@ -328,12 +322,12 @@
      0
     ],
     "mom": [
-     -4,
+     -8,
      -10,
      0
     ],
     "dad": [
-     4,
+     8,
      -10,
      0
     ]
@@ -349,13 +343,13 @@
      "who": "mom",
      "do": "sit",
      "at": 0,
-     "on": "chair2"
+     "on": "chair1"
     },
     {
      "who": "dad",
      "do": "sit",
      "at": 0,
-     "on": "chair4"
+     "on": "chair5"
     },
     {
      "who": "grandma",
@@ -500,12 +494,12 @@
      0
     ],
     "zoe": [
-     -3.4,
+     -4.6,
      0.0,
      20
     ],
     "ben": [
-     3.4,
+     4.6,
      0.0,
      -20
     ]
@@ -600,7 +594,7 @@
      "text": "400 FACTS",
      "over": "leo",
      "show": "w2",
-     "z": 7.8
+     "z": 8.8
     }
    ],
    "life": [
@@ -630,18 +624,18 @@
      0
     ],
     "zoe": [
-     -3.5,
+     -4.6,
      2.0,
      30
     ],
     "ben": [
-     3.5,
-     2.0,
+     4.6,
+     2.5,
      -30
     ],
     "kai": [
-     6.5,
-     0.5,
+     9.0,
+     0.0,
      -40
     ]
    },
@@ -676,8 +670,8 @@
      "do": "run",
      "at": "w5",
      "to": [
-      -18,
-      6
+      -12,
+      -14
      ]
     },
     {
@@ -685,8 +679,8 @@
      "do": "run",
      "at": "w5",
      "to": [
-      16,
-      7
+      10,
+      -15
      ]
     },
     {
@@ -695,7 +689,7 @@
      "at": "w5+0.1",
      "to": [
       20,
-      3
+      -12
      ]
     },
     {
@@ -707,7 +701,7 @@
    ],
    "life": [
     0,
-    1
+    0
    ],
    "shots": [
     {
@@ -718,11 +712,7 @@
      "at": 0
     },
     {
-     "on": [
-      "zoe",
-      "leo",
-      "ben"
-     ],
+     "on": "leo",
      "size": "wide",
      "height": "ground",
      "az": 0,
@@ -735,23 +725,17 @@
    "set": "park",
    "place": {
     "leo": [
-     -7.6,
-     -4.6,
-     0
+     -2.4,
+     1.0,
+     25
     ],
     "mia": [
-     -4.4,
-     -4.6,
-     0
+     2.4,
+     1.0,
+     -25
     ]
    },
    "do": [
-    {
-     "who": "leo",
-     "do": "sit",
-     "at": 0,
-     "on": "bench2"
-    },
     {
      "who": "mia",
      "do": "face",
@@ -929,12 +913,12 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     -2,
+     -4,
      -10,
      0
     ],
     "mia": [
-     2,
+     4,
      -10,
      0
     ]
@@ -944,14 +928,14 @@
      "prop": "cereal_bowl",
      "name": "bowl",
      "on": "dining_table",
-     "x": -2,
+     "x": -5.5,
      "y": -5.0
     },
     {
      "prop": "cereal_bowl",
      "name": "cereal",
      "on": "dining_table",
-     "x": 2,
+     "x": 5.5,
      "y": -5.0
     }
    ],
@@ -960,7 +944,7 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "mia",
@@ -1012,12 +996,12 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     -2,
+     -4,
      -10,
      0
     ],
     "mia": [
-     2,
+     4,
      -10,
      0
     ]
@@ -1027,7 +1011,7 @@
      "prop": "cereal_bowl",
      "name": "cereal",
      "on": "dining_table",
-     "x": -2,
+     "x": -5.5,
      "y": -5.0
     }
    ],
@@ -1036,7 +1020,7 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "mia",
@@ -1057,7 +1041,7 @@
      "text": "FACT 400",
      "over": "leo",
      "show": "w2",
-     "z": 7.8
+     "z": 8.8
     }
    ],
    "life": [
@@ -1082,12 +1066,12 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     -2,
+     -4,
      -10,
      0
     ],
     "mia": [
-     2,
+     4,
      -10,
      0
     ]
@@ -1097,7 +1081,7 @@
      "prop": "cereal_bowl",
      "name": "cereal",
      "on": "dining_table",
-     "x": 2,
+     "x": 6.2,
      "y": -5.0
     }
    ],
@@ -1106,7 +1090,7 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "mia",
@@ -1148,14 +1132,14 @@
    "shots": [
     {
      "on": "mia",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0
     },
     {
      "on": "leo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": "w7"
@@ -1164,12 +1148,15 @@
   },
   {
    "text": "The maze ate her.",
+   "not_shown": {
+    "ate": "the maze eats her: she is dragged in and the gate slams"
+   },
    "set": "maze_gate",
    "place": {
     "mia": [
-     0,
-     0.0,
-     180
+     -2.5,
+     2.0,
+     0
     ]
    },
    "do": [
@@ -1177,25 +1164,30 @@
      "who": "mia",
      "do": "face",
      "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "fall_back",
+     "at": 0.0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.2,
      "face": "scream"
     },
     {
      "who": "mia",
-     "do": "fall",
-     "at": 0.05,
-     "face": "scream"
-    },
-    {
-     "who": "mia",
-     "do": "slide",
-     "at": 0.1,
-     "dist": 19.0,
+     "do": "backwards",
+     "at": 0.3,
+     "dist": 21.0,
      "dur": 1.0
     },
     {
      "who": "mia",
      "do": "face",
-     "at": 0.65,
+     "at": 0.8,
      "face": "terror"
     }
    ],
@@ -1222,7 +1214,7 @@
        0
       ],
       [
-       "w3+0.1",
+       "w3",
        -3.6,
        -15.5,
        0
@@ -1251,7 +1243,7 @@
        0
       ],
       [
-       "w3+0.1",
+       "w3",
        3.6,
        -15.5,
        0
@@ -1267,7 +1259,7 @@
     ],
     [
      "thud",
-     "w3+0.1",
+     "w3",
      1.0
     ]
    ],
@@ -1278,9 +1270,9 @@
    "shots": [
     {
      "on": "mia",
-     "size": "medium",
-     "height": "ground",
-     "az": 180,
+     "size": "wide",
+     "height": "chest",
+     "az": -50,
      "world_az": true,
      "at": 0,
      "follow": true
@@ -1292,7 +1284,7 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     -2,
+     -4,
      -10,
      0
     ]
@@ -1302,7 +1294,7 @@
      "prop": "cereal_bowl",
      "name": "cereal",
      "on": "dining_table",
-     "x": 2,
+     "x": -5.5,
      "y": -5.0
     }
    ],
@@ -1311,7 +1303,7 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "leo",
@@ -1402,12 +1394,15 @@
   },
   {
    "text": "The maze ate me right behind her.",
+   "not_shown": {
+    "ate": "the maze eats Leo: dragged in, the gate slams"
+   },
    "set": "maze_gate",
    "place": {
     "leo": [
-     0,
-     0.0,
-     180
+     -2.5,
+     2.0,
+     0
     ]
    },
    "do": [
@@ -1415,25 +1410,30 @@
      "who": "leo",
      "do": "face",
      "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.30000000000000004,
      "face": "scream"
     },
     {
      "who": "leo",
-     "do": "fall",
-     "at": 0.1,
-     "face": "scream"
-    },
-    {
-     "who": "leo",
-     "do": "slide",
-     "at": 0.15000000000000002,
-     "dist": 19.0,
+     "do": "backwards",
+     "at": 0.4,
+     "dist": 21.0,
      "dur": 1.0
     },
     {
      "who": "leo",
      "do": "face",
-     "at": 0.7,
+     "at": 0.9,
      "face": "terror"
     }
    ],
@@ -1517,16 +1517,19 @@
     {
      "on": "leo",
      "size": "medium",
-     "height": "ground",
-     "az": 180,
+     "height": "chest",
+     "az": 50,
      "world_az": true,
      "at": 0,
      "follow": true
     },
     {
-     "on": "prop:gate",
+     "on": {
+      "x": 3,
+      "y": -9
+     },
      "size": "wide",
-     "height": "chest",
+     "height": "ground",
      "az": 0,
      "world_az": true,
      "at": "w3",
@@ -1539,37 +1542,37 @@
    "set": "maze_hall",
    "place": {
     "leo": [
-     2,
-     6,
+     1,
+     -1,
      0
     ]
    },
    "props": [
     {
      "prop": "maze_slab",
-     "name": "walls",
+     "name": "slab",
      "pos": [
       -20,
-      -6,
+      -16,
       0
      ],
      "path": [
       [
        0,
        -20,
-       -6,
+       -16,
        0
       ],
       [
-       "w5",
+       "w4",
        -20,
-       -6,
+       -16,
        0
       ],
       [
-       "w8",
-       -6,
-       -6,
+       "w7",
+       -4,
+       -16,
        0
       ]
      ]
@@ -1588,7 +1591,7 @@
      "at": 0,
      "to": [
       0,
-      3
+      5
      ]
     },
     {
@@ -1619,14 +1622,16 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "follow": true
     },
     {
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "az": 0,
-     "at": "w5"
+     "world_az": true,
+     "at": "w4"
     }
    ]
   },
@@ -2145,20 +2150,20 @@
      "over": "leo",
      "show": 0,
      "hide": "w2",
-     "z": 7.8
+     "z": 8.8
     },
     {
      "text": "FACT 50",
      "over": "leo",
      "show": "w2",
      "hide": "w4",
-     "z": 7.8
+     "z": 8.8
     },
     {
      "text": "FACT 200",
      "over": "leo",
      "show": "w4",
-     "z": 7.8
+     "z": 8.8
     }
    ],
    "life": [
@@ -2331,7 +2336,7 @@
      "over": "leo",
      "show": 0,
      "hide": "w5",
-     "z": 7.8
+     "z": 8.8
     }
    ],
    "life": [
@@ -2368,6 +2373,9 @@
   {
    "text": "The walls slammed shut, and the maze ate its own Gatekeeper.",
    "set": "maze_hall",
+   "not_shown": {
+    "ate": "the maze eats the giant: walls slam and he sinks into the ground"
+   },
    "place": {
     "mia": [
      2.5,
@@ -2647,12 +2655,12 @@
    "set": "maze_exit",
    "place": {
     "mia": [
-     1.5,
+     2.3,
      -4,
      0
     ],
     "leo": [
-     -1.5,
+     -2.3,
      -4,
      0
     ]
@@ -2663,7 +2671,7 @@
      "do": "walk",
      "at": 0,
      "to": [
-      1.5,
+      2.3,
       3
      ]
     },
@@ -2672,7 +2680,7 @@
      "do": "walk",
      "at": 0,
      "to": [
-      -1.5,
+      -2.3,
       3
      ]
     },
@@ -2754,7 +2762,7 @@
    "shots": [
     {
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "height": "ground",
      "az": 0,
      "at": 0
@@ -2766,14 +2774,14 @@
    "set": "maze_gate",
    "place": {
     "zoe": [
-     -2.0,
+     -2.4,
      2,
-     30
+     15
     ],
     "ben": [
-     2.0,
+     2.4,
      2,
-     -30
+     -15
     ]
    },
    "props": [
@@ -2799,9 +2807,20 @@
    "do": [
     {
      "who": "zoe",
-     "do": "high_five",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
      "at": "w3",
-     "to": "ben",
      "face": "joy"
     }
    ],
@@ -2832,18 +2851,18 @@
      0
     ],
     "zoe": [
-     -3.5,
+     -4.6,
      -1,
      20
     ],
     "ben": [
-     3.5,
+     4.6,
      -1,
      -20
     ],
     "kai": [
-     6,
-     -2,
+     9,
+     -3,
      -30
     ]
    },
@@ -2916,8 +2935,8 @@
      "do": "run",
      "at": "w6+0.1",
      "to": [
-      22,
-      6
+      26,
+      2
      ]
     }
    ],
@@ -2926,7 +2945,7 @@
      "text": "FACT 1",
      "over": "leo",
      "show": "w7",
-     "z": 7.8
+     "z": 8.8
     }
    ],
    "life": [
@@ -2942,11 +2961,7 @@
      "at": 0
     },
     {
-     "on": [
-      "zoe",
-      "leo",
-      "ben"
-     ],
+     "on": "leo",
      "size": "wide",
      "height": "ground",
      "az": 0,
