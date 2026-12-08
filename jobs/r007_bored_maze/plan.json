@@ -1643,11 +1643,6 @@
      3.0,
      -6.5,
      -15
-    ],
-    "leo": [
-     -3,
-     8,
-     180
     ]
    },
    "do": [
@@ -1656,27 +1651,6 @@
      "do": "face",
      "at": 0,
      "face": "cry"
-    },
-    {
-     "who": "leo",
-     "do": "run",
-     "at": 0,
-     "to": [
-      -2.5,
-      -4.5
-     ]
-    },
-    {
-     "who": "leo",
-     "do": "turn",
-     "at": "w6",
-     "yaw": -60
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": "w6",
-     "face": "worried"
     }
    ],
    "life": [
@@ -1685,12 +1659,12 @@
    ],
    "shots": [
     {
-     "on": "leo",
-     "size": "medium",
+     "on": "mia",
+     "size": "wide",
      "height": "chest",
      "az": 0,
-     "at": 0,
-     "follow": true
+     "world_az": true,
+     "at": 0
     },
     {
      "on": "mia",
