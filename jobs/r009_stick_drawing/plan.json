@@ -402,7 +402,7 @@
    ]
   },
   {
-   "text": "To turn back, someone has to draw you as a person.",
+   "text": "To turn back someone has to draw you as a person.",
    "set": "school_hall",
    "place": {
     "theo": [
@@ -488,7 +488,7 @@
    ]
   },
   {
-   "text": "But nobody can draw people. Hands are way too hard.",
+   "text": "But nobody can draw people. Hands are too hard.",
    "set": "school_hall",
    "place": {
     "theo": [
@@ -1091,7 +1091,7 @@
    ]
   },
   {
-   "text": "That beetle at the start? He laughed at Jax's haircut.",
+   "text": "That beetle? He laughed at Jax's haircut.",
    "set": "school_hall",
    "place": {
     "jax": [
@@ -1110,13 +1110,13 @@
     {
      "who": "jax",
      "do": "face",
-     "at": "w6",
+     "at": "w3",
      "face": "grin"
     },
     {
      "who": "jax",
      "do": "pose",
-     "at": "w8",
+     "at": "w5",
      "pose": "arms_crossed",
      "face": "angry"
     }
@@ -1132,7 +1132,7 @@
      "style": "beetle",
      "scale": 0.8,
      "pecks": [
-      "w2"
+      "w1"
      ]
     }
    ],
@@ -1157,12 +1157,12 @@
      "size": "close",
      "height": "chest",
      "az": -10,
-     "at": "w6"
+     "at": "w3"
     }
    ]
   },
   {
-   "text": "At recess, Jax tripped, and Mia laughed.",
+   "text": "At recess Jax tripped and Mia laughed.",
    "set": "playground",
    "place": {
     "jax": [
@@ -1237,7 +1237,7 @@
    ]
   },
   {
-   "text": "He got up, grinned, and drew a ladybug on her arm. Poof. My best friend was a ladybug.",
+   "text": "He got up, grinned and drew a ladybug on her arm. Poof. My best friend was a ladybug.",
    "set": "playground",
    "place": {
     "jax": [
@@ -1555,7 +1555,7 @@
    ]
   },
   {
-   "text": "It looked hungry. It hopped toward Mia. Peck. Peck.",
+   "text": "It looked hungry and hopped toward Mia. Peck. Peck.",
    "set": "playground",
    "place": {},
    "do": [],
@@ -1773,7 +1773,7 @@
    ]
   },
   {
-   "text": "That's when I realized something. A stick person is still a person.",
+   "text": "Then I realized something. A stick person is still a person.",
    "set": "playground",
    "place": {
     "leo": [
@@ -1799,13 +1799,13 @@
     {
      "who": "leo",
      "do": "face",
-     "at": "w3",
+     "at": "w2",
      "face": "shock"
     },
     {
      "who": "leo",
      "do": "face",
-     "at": "w8",
+     "at": "w7",
      "face": "grin"
     }
    ],
@@ -1827,14 +1827,14 @@
      "size": "close",
      "height": "chest",
      "az": 0,
-     "at": "w3"
+     "at": "w2"
     },
     {
      "on": "leo",
      "size": "xclose",
      "height": "chest",
      "az": -10,
-     "at": "w8"
+     "at": "w7"
     }
    ]
   },
@@ -2045,7 +2045,7 @@
    ]
   },
   {
-   "text": "Poof. Mia was back, and she hugged me so hard I fell over.",
+   "text": "Poof. Mia was back and she hugged me so hard I fell over.",
    "set": "playground",
    "place": {
     "leo": [
