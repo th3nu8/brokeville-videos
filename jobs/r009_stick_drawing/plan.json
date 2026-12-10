@@ -17,9 +17,9 @@
    "set": "school_hall",
    "place": {
     "jax": [
-     -5.5,
-     0.5,
-     -70
+     -5.8,
+     -1.8,
+     -65
     ],
     "kai": [
      1.2,
@@ -33,8 +33,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      -1.4,
-      0.5
+      -2.1,
+      0.2
      ]
     },
     {
@@ -54,7 +54,7 @@
      "do": "draw",
      "at": "w3",
      "on": "kai",
-     "until": "w7+0.2"
+     "until": "w6+0.3"
     },
     {
      "who": "kai",
@@ -70,6 +70,13 @@
     },
     {
      "who": "jax",
+     "do": "backwards",
+     "at": "w7",
+     "dist": 1.6,
+     "dur": 0.4
+    },
+    {
+     "who": "jax",
      "do": "face",
      "at": "w9",
      "face": "grin"
@@ -80,15 +87,15 @@
      "id": "bk",
      "at": "kai",
      "style": "beetle",
-     "scale": 0.8,
+     "scale": 0.7,
      "walk": [
       [
-       "w8+0.25",
-       7.0,
-       2.5
+       "w8+0.05",
+       3.6,
+       1.6
       ]
      ],
-     "speed": 7
+     "speed": 4
     }
    ],
    "sfx": [
@@ -112,9 +119,10 @@
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": -35,
+     "az": 0,
      "at": 0,
-     "follow": true
+     "follow": true,
+     "world_az": true
     },
     {
      "on": "kai",
@@ -125,8 +133,8 @@
     },
     {
      "on": {
-      "x": 3.0,
-      "y": 1.5,
+      "x": 2.4,
+      "y": 1.1,
       "yaw": 0
      },
      "size": "medium",
@@ -285,7 +293,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "lunchlady",
@@ -390,7 +399,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "ben",
@@ -448,8 +458,8 @@
     {
      "id": "bk",
      "at": [
-      1.4,
-      1.6,
+      2.8,
+      1.8,
       -60
      ],
      "style": "beetle",
@@ -465,10 +475,7 @@
    ],
    "shots": [
     {
-     "on": [
-      "theo",
-      "prop:marker"
-     ],
+     "on": "theo",
      "size": "medium",
      "height": "chest",
      "az": 20,
@@ -476,11 +483,11 @@
     },
     {
      "on": {
-      "x": 1.4,
-      "y": 1.6,
+      "x": 0.7,
+      "y": 1.2,
       "yaw": 0
      },
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": "w5"
@@ -518,12 +525,15 @@
      "face": "cry"
     }
    ],
+   "not_shown": {
+    "hands": "hands as a body part that is hard to draw, nothing is handed over"
+   },
    "turkeys": [
     {
      "id": "bk",
      "at": [
-      1.4,
-      1.6,
+      2.8,
+      1.8,
       -60
      ],
      "style": "beetle",
@@ -803,7 +813,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "leo",
@@ -875,7 +886,8 @@
      "size": "medium",
      "height": "chest",
      "az": -20,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "leo",
@@ -947,7 +959,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w4"
+     "at": "w4",
+     "world_az": true
     }
    ]
   },
@@ -1004,10 +1017,7 @@
      "follow": true
     },
     {
-     "on": [
-      "jax",
-      "prop:marker"
-     ],
+     "on": "jax",
      "size": "close",
      "height": "chest",
      "az": 0,
@@ -1086,7 +1096,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w2"
+     "at": "w2",
+     "world_az": true
     }
    ]
   },
@@ -1167,13 +1178,13 @@
    "place": {
     "jax": [
      -7.0,
-     1.5,
-     -90
+     -1.2,
+     -60
     ],
     "mia": [
      4.5,
-     -3.0,
-     -20
+     -1.0,
+     -30
     ]
    },
    "do": [
@@ -1182,7 +1193,7 @@
      "do": "run",
      "at": 0,
      "to": [
-      -2.0,
+      -2.2,
       1.5
      ]
     },
@@ -1215,17 +1226,18 @@
    ],
    "look": "day",
    "life": [
-    2,
-    1
+    0,
+    0
    ],
    "shots": [
     {
      "on": "jax",
      "size": "wide",
-     "height": "ground",
-     "az": 30,
+     "height": "chest",
+     "az": 0,
      "at": 0,
-     "follow": true
+     "follow": true,
+     "world_az": true
     },
     {
      "on": "mia",
@@ -1343,7 +1355,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w5"
+     "at": "w5",
+     "world_az": true
     },
     {
      "on": {
@@ -1466,7 +1479,8 @@
      "size": "wide",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "zoe",
@@ -1747,10 +1761,7 @@
    ],
    "shots": [
     {
-     "on": [
-      "leo",
-      "prop:marker"
-     ],
+     "on": "leo",
      "size": "medium",
      "height": "chest",
      "az": 15,
@@ -1783,12 +1794,6 @@
     ]
    },
    "do": [
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": 0,
-     "item": "marker"
-    },
     {
      "who": "leo",
      "do": "pose",
@@ -1831,7 +1836,7 @@
     },
     {
      "on": "leo",
-     "size": "xclose",
+     "size": "close",
      "height": "chest",
      "az": -10,
      "at": "w7"
@@ -1843,9 +1848,9 @@
    "set": "playground",
    "place": {
     "leo": [
-     -6.5,
-     -10.5,
-     -90
+     -4.0,
+     -13.0,
+     -30
     ]
    },
    "do": [
@@ -1855,7 +1860,7 @@
      "at": 0,
      "to": [
       -0.5,
-      -10.5
+      -7.5
      ]
     },
     {
@@ -1873,16 +1878,16 @@
      "who": "leo",
      "do": "slide",
      "at": "w6+0.1",
-     "dist": 1.2
+     "dist": 0.8
     }
    ],
    "turkeys": [
     {
      "id": "pg",
      "at": [
-      9.5,
-      -8.5,
-      120
+      8.5,
+      -1.5,
+      110
      ],
      "style": "pigeon",
      "scale": 1.5,
@@ -1892,8 +1897,8 @@
      "walk": [
       [
        0.2,
-       8.0,
-       -9.0
+       6.0,
+       -0.5
       ]
      ],
      "speed": 2.0
@@ -1901,8 +1906,8 @@
     {
      "id": "lm",
      "at": [
-      -1.5,
-      -6.0,
+      -3.5,
+      -2.5,
       30
      ],
      "style": "ladybug",
@@ -1925,25 +1930,27 @@
     {
      "on": "leo",
      "size": "wide",
-     "height": "ground",
-     "az": 25,
+     "height": "chest",
+     "az": 0,
      "at": 0,
-     "follow": true
+     "follow": true,
+     "world_az": true
     },
     {
      "on": "leo",
-     "size": "medium",
-     "height": "ground",
-     "az": 70,
-     "at": "w5"
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true
     },
     {
      "on": {
-      "x": 8.0,
-      "y": -9.0,
+      "x": 4.5,
+      "y": -1.5,
       "yaw": 0
      },
-     "size": "medium",
+     "size": "wide",
      "height": "ground",
      "az": 0,
      "at": "w9"
@@ -1990,8 +1997,8 @@
     {
      "id": "lm",
      "at": [
-      0.6,
-      1.8,
+      1.5,
+      2.3,
       -40
      ],
      "style": "ladybug",
@@ -2026,8 +2033,8 @@
     },
     {
      "on": {
-      "x": 0.6,
-      "y": 1.8,
+      "x": 1.5,
+      "y": 2.3,
       "yaw": 0
      },
      "size": "medium",
@@ -2153,7 +2160,8 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w4"
+     "at": "w4",
+     "world_az": true
     },
     {
      "on": "leo",
@@ -2397,14 +2405,12 @@
    ],
    "shots": [
     {
-     "on": [
-      "leo",
-      "lunchlady"
-     ],
+     "on": "lunchlady",
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "jax",
