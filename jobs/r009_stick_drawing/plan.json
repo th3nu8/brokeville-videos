@@ -1,0 +1,2430 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "kai": "kai",
+  "zoe": "zoe",
+  "ben": "ben",
+  "theo": "theo",
+  "nora": "nora",
+  "teacher": "teacher",
+  "lunchlady": "lunchlady"
+ },
+ "beats": [
+  {
+   "text": "In this town, draw on someone and they become your drawing.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -5.5,
+     0.5,
+     -70
+    ],
+    "kai": [
+     1.2,
+     0.5,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.4,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "draw",
+     "at": "w3",
+     "on": "kai",
+     "until": "w7+0.2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w8",
+     "id": "bk"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w9",
+     "face": "grin"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bk",
+     "at": "kai",
+     "style": "beetle",
+     "scale": 0.8,
+     "walk": [
+      [
+       "w8+0.25",
+       7.0,
+       2.5
+      ]
+     ],
+     "speed": 7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w4"
+    },
+    {
+     "on": {
+      "x": 3.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "And marker never washes off.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bk",
+     "at": [
+      2.6,
+      1.8,
+      -40
+     ],
+     "style": "beetle",
+     "scale": 0.8,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.6,
+      "y": 1.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "My teacher drew a turkey on the lunch lady. Gobble.",
+   "set": "cafeteria",
+   "place": {
+    "teacher": [
+     -1.8,
+     0.5,
+     -60
+    ],
+    "lunchlady": [
+     1.8,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "draw",
+     "at": "w2",
+     "on": "lunchlady",
+     "until": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "lunchlady",
+     "do": "turkey",
+     "at": "w8+0.1",
+     "id": "tl"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tl",
+     "at": "lunchlady",
+     "style": "turkey",
+     "scale": 1.0,
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8+0.1",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "teacher",
+      "lunchlady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "lunchlady",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    },
+    {
+     "on": {
+      "x": 1.8,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Kids draw wings on each other to fly to school.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -1.8,
+     1.0,
+     -55
+    ],
+    "ben": [
+     1.6,
+     1.0,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "draw",
+     "at": "w1",
+     "on": "ben",
+     "until": "w4+0.2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w2",
+     "to": 1,
+     "dur": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w3",
+     "to": 2
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w4",
+     "to": 3
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w6",
+     "h": 7.0,
+     "dur": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "bus": "w7",
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "To turn back, someone has to draw you as a person.",
+   "set": "school_hall",
+   "place": {
+    "theo": [
+     -1.4,
+     0.5,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "until": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w1",
+     "nod": 25
+    },
+    {
+     "who": "theo",
+     "do": "draw",
+     "at": "w5",
+     "until": "w10+0.3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bk",
+     "at": [
+      1.4,
+      1.6,
+      -60
+     ],
+     "style": "beetle",
+     "scale": 0.8,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "theo",
+      "prop:marker"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.4,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "But nobody can draw people. Hands are way too hard.",
+   "set": "school_hall",
+   "place": {
+    "theo": [
+     -1.4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "draw",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "cry"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bk",
+     "at": [
+      1.4,
+      1.6,
+      -60
+     ],
+     "style": "beetle",
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, the worst artist in town.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w2",
+     "item": "marker"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Everything I draw comes out as a stick person.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": "w1",
+     "until": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "I tried a dragon. Stick person. A rocket? Stick person.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -1.0,
+     0.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": "w1",
+     "until": "w3+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": "w6",
+     "until": "w7+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "facepalm",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "When I draw on people, nothing happens. They're already people.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -1.8,
+     1.0,
+     -55
+    ],
+    "mia": [
+     1.8,
+     1.0,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": "w2",
+     "on": "mia",
+     "until": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Kids call me Stickman.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.2,
+     0.5,
+     30
+    ],
+    "theo": [
+     2.4,
+     0.5,
+     -35
+    ],
+    "nora": [
+     5.6,
+     -1.8,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -2.2,
+      0.5
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.2,
+      0.5
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "theo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia still loves my drawings.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.7,
+     1.0,
+     -55
+    ],
+    "mia": [
+     1.7,
+     1.0,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "love"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w5",
+     "to": "leo"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Then there's Jax. Best artist in town. Permanent marker.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -6.0,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": "w6",
+     "item": "marker"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "jax",
+      "prop:marker"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "He draws on anyone who laughs at him.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -1.8,
+     0.5,
+     -60
+    ],
+    "ben": [
+     1.8,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -1.8,
+      0.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "draw",
+     "at": "w1",
+     "on": "ben",
+     "until": "w4+0.3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": [
+      "jax",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "That beetle at the start? He laughed at Jax's haircut.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     2.0,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed",
+     "face": "angry"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bk",
+     "at": [
+      -1.8,
+      1.6,
+      30
+     ],
+     "style": "beetle",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.8,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "At recess, Jax tripped, and Mia laughed.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     -7.0,
+     1.5,
+     -90
+    ],
+    "mia": [
+     4.5,
+     -3.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.0,
+      1.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      0.0,
+      1.5
+     ]
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "He got up, grinned, and drew a ladybug on her arm. Poof. My best friend was a ladybug.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     -1.8,
+     1.0,
+     -60
+    ],
+    "mia": [
+     1.8,
+     1.0,
+     60
+    ],
+    "leo": [
+     6.5,
+     -1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "draw",
+     "at": "w5",
+     "on": "mia",
+     "until": "w10+0.2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "at": "w11",
+     "id": "lm"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w12",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w14",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "lm",
+     "at": "mia",
+     "style": "ladybug",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ]
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": [
+      "jax",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": {
+      "x": 1.8,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w11"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w13"
+    }
+   ]
+  },
+  {
+   "text": "Kids crowded around with markers. Nobody could draw a person.",
+   "set": "playground",
+   "place": {
+    "theo": [
+     -3.2,
+     0.0,
+     -50
+    ],
+    "nora": [
+     3.2,
+     0.0,
+     50
+    ],
+    "zoe": [
+     0.0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "until": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "until": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "until": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "draw",
+     "at": "w5",
+     "until": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "draw",
+     "at": "w5+0.2",
+     "until": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head",
+     "face": "cry"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "lm",
+     "at": [
+      0.0,
+      1.0,
+      0
+     ],
+     "style": "ladybug",
+     "scale": 0.7
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "theo",
+      "nora",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    },
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Then a big pigeon waddled over.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "pg",
+     "at": [
+      -9.0,
+      1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 1.5,
+     "walk": [
+      [
+       0.1,
+       -3.5,
+       1.5
+      ]
+     ],
+     "speed": 3.0
+    },
+    {
+     "id": "lm",
+     "at": [
+      1.5,
+      1.0,
+      60
+     ],
+     "style": "ladybug",
+     "scale": 0.7
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -6.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "It looked hungry. It hopped toward Mia. Peck. Peck.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "pg",
+     "at": [
+      -3.5,
+      1.5,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 1.5,
+     "pecks": [
+      "w7",
+      "w8"
+     ],
+     "walk": [
+      [
+       "w4",
+       -0.6,
+       1.4
+      ]
+     ],
+     "speed": 5.0,
+     "z_keys": [
+      [
+       "w4",
+       0
+      ],
+      [
+       "w4+0.12",
+       1.0
+      ],
+      [
+       "w4+0.3",
+       0
+      ],
+      [
+       "w5+0.05",
+       0
+      ],
+      [
+       "w5+0.17",
+       1.0
+      ],
+      [
+       "w5+0.35",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lm",
+     "at": [
+      1.5,
+      1.0,
+      60
+     ],
+     "style": "ladybug",
+     "scale": 0.7,
+     "walk": [
+      [
+       "w7",
+       2.6,
+       0.6
+      ],
+      [
+       "w8",
+       3.4,
+       1.2
+      ]
+     ],
+     "speed": 4.0
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.4
+    ],
+    [
+     "punch_light",
+     "w7",
+     0.4
+    ],
+    [
+     "punch_light",
+     "w8",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3.5,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": {
+      "x": 2.6,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "I grabbed my marker. Jax laughed. Stickman can't fix anything.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.8,
+     1.0,
+     -30
+    ],
+    "jax": [
+     3.2,
+     -1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w1",
+     "item": "marker"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -1.8,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "sad"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:marker"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized something. A stick person is still a person.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I sprinted across the sandbox and dove in front of the pigeon.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -6.5,
+     -10.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.5,
+      -10.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "slide",
+     "at": "w6+0.1",
+     "dist": 1.2
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pg",
+     "at": [
+      9.5,
+      -8.5,
+      120
+     ],
+     "style": "pigeon",
+     "scale": 1.5,
+     "pecks": [
+      "w9"
+     ],
+     "walk": [
+      [
+       0.2,
+       8.0,
+       -9.0
+      ]
+     ],
+     "speed": 2.0
+    },
+    {
+     "id": "lm",
+     "at": [
+      -1.5,
+      -6.0,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w6",
+     0.5
+    ]
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 25,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 70,
+     "at": "w5"
+    },
+    {
+     "on": {
+      "x": 8.0,
+      "y": -9.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "One circle. Four lines. The worst drawing ever.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.7,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "nod": 25
+    },
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": 0.05,
+     "until": "w6+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "lm",
+     "at": [
+      0.6,
+      1.8,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.7
+    },
+    {
+     "id": "pg",
+     "at": [
+      5.0,
+      -1.5,
+      120
+     ],
+     "style": "pigeon",
+     "scale": 1.5,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.6,
+      "y": 1.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w2"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Poof. Mia was back, and she hugged me so hard I fell over.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.7,
+     1.0,
+     -55
+    ],
+    "mia": [
+     1.7,
+     1.0,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "unturkey",
+     "at": 0.05,
+     "id": "lm"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w5",
+     "to": "leo"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": "w11"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "lm",
+     "at": [
+      1.7,
+      1.0,
+      55
+     ],
+     "style": "ladybug",
+     "scale": 0.7
+    },
+    {
+     "id": "pg",
+     "at": [
+      6.5,
+      -2.0,
+      120
+     ],
+     "style": "pigeon",
+     "scale": 1.5,
+     "walk": [
+      [
+       "w2",
+       14.0,
+       -6.0
+      ]
+     ],
+     "speed": 5.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ]
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Jax laughed. Nice art, Stickman.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -4.0,
+      6.0
+     ],
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "So I turned the lunch lady back too.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -1.9,
+     0.5,
+     -55
+    ],
+    "lunchlady": [
+     1.8,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "draw",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lunchlady",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "lunchlady",
+     "do": "unturkey",
+     "at": "w5",
+     "id": "tl"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tl",
+     "at": [
+      1.8,
+      0.5,
+      60
+     ],
+     "style": "turkey",
+     "scale": 1.0,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.8,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "She took my marker and drew a turkey on Jax. Gobble.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     -1.8,
+     0.5,
+     -60
+    ],
+    "jax": [
+     1.8,
+     0.5,
+     60
+    ],
+    "leo": [
+     -5.2,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "give",
+     "at": 0,
+     "to": "lunchlady",
+     "item": "marker"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "at": "w1",
+     "face": "evil"
+    },
+    {
+     "who": "lunchlady",
+     "do": "draw",
+     "at": "w4",
+     "on": "jax",
+     "until": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "at": "w9+0.15",
+     "id": "tj"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tj",
+     "at": "jax",
+     "style": "turkey",
+     "scale": 1.0,
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9+0.15",
+     0.7
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "lunchlady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    },
+    {
+     "on": {
+      "x": 1.8,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  }
+ ]
+}
