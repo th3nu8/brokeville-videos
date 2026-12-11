@@ -98,7 +98,7 @@
    ]
   },
   {
-   "text": "Theo hid under the bleachers for one whole recess.",
+   "text": "Theo hid under the bleachers for one whole recess. Poof.",
    "set": "park",
    "place": {
     "theo": [
@@ -115,6 +115,11 @@
      "face": "grin",
      "at": "w1",
      "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "vanish",
+     "at": "w9+0.1"
     }
    ],
    "props": [
@@ -150,42 +155,7 @@
      "height": "chest",
      "az": 15,
      "at": "w5"
-    }
-   ]
-  },
-  {
-   "text": "Poof.",
-   "set": "park",
-   "place": {
-    "theo": [
-     0,
-     0.5,
-     0
-    ]
-   },
-   "do": [
-    {
-     "who": "theo",
-     "do": "vanish",
-     "at": 0.15
-    }
-   ],
-   "props": [
-    {
-     "prop": "bleachers",
-     "name": "bleachers",
-     "pos": [
-      0,
-      -4.5,
-      0
-     ]
-    }
-   ],
-   "life": [
-    0,
-    0
-   ],
-   "shots": [
+    },
     {
      "on": [
       "theo",
@@ -194,7 +164,7 @@
      "size": "wide",
      "height": "chest",
      "az": 0,
-     "at": 0,
+     "at": "w9",
      "world_az": true
     }
    ]
@@ -204,9 +174,9 @@
    "set": "driveway",
    "place": {
     "grandma": [
-     0,
-     -1.5,
-     0
+     1.8,
+     -0.6,
+     -15
     ]
    },
    "do": [
@@ -228,8 +198,8 @@
      "prop": "rocking_chair",
      "name": "rocking chair",
      "pos": [
-      0,
-      1.2,
+      -0.6,
+      1.4,
       0
      ]
     }
@@ -246,20 +216,16 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -35,
      "at": 0,
      "world_az": true
     },
     {
-     "on": [
-      "grandma",
-      "prop:rocking chair"
-     ],
-     "size": "wide",
+     "on": "grandma",
+     "size": "medium",
      "height": "chest",
-     "az": 20,
-     "at": "w6",
-     "world_az": true
+     "az": -20,
+     "at": "w6"
     }
    ]
   },
@@ -666,7 +632,7 @@
    "place": {
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
      5.6
     ],
@@ -710,7 +676,7 @@
     {
      "on": {
       "x": 0,
-      "y": -7.5,
+      "y": -10,
       "yaw": 0
      },
      "size": "wide",
@@ -1012,9 +978,9 @@
    "place": {
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ]
    },
    "do": [
@@ -1041,25 +1007,25 @@
     {
      "on": {
       "x": 0,
-      "y": -7.5,
+      "y": -10,
       "yaw": 0
      },
      "size": "wide",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": 0
     },
     {
      "on": "mia",
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w6"
     },
     {
      "on": "mia",
      "size": "close",
-     "height": "chest",
+     "height": "high",
      "az": 15,
      "at": "w11"
     }
@@ -1070,15 +1036,15 @@
    "set": "playground",
    "place": {
     "leo": [
-     -10,
+     8,
      -2,
-     -90
+     160
     ],
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ]
    },
    "do": [
@@ -1086,17 +1052,23 @@
      "who": "leo",
      "do": "run",
      "to": [
-      -3.5,
-      -4.5
+      4,
+      -12.5
      ],
      "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 58,
+     "at": "w3"
     },
     {
      "who": "leo",
      "do": "point",
      "xy": [
       0,
-      -7.5
+      -10
      ],
      "face": "scream",
      "at": "w4"
@@ -1117,8 +1089,8 @@
     {
      "on": "leo",
      "size": "medium",
-     "height": "ground",
-     "az": 40,
+     "height": "chest",
+     "az": 0,
      "at": 0,
      "follow": true
     },
@@ -1128,7 +1100,7 @@
       "mia"
      ],
      "size": "wide",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w4",
      "world_az": true
@@ -1140,15 +1112,15 @@
    "set": "playground",
    "place": {
     "leo": [
-     -3.5,
-     -4.5,
-     -40
+     4,
+     -12.5,
+     58
     ],
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ]
    },
    "do": [
@@ -1177,7 +1149,7 @@
       "mia"
      ],
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": 0,
      "world_az": true
@@ -1189,9 +1161,15 @@
    "set": "playground",
    "place": {
     "leo": [
-     -3.5,
-     -4.5,
-     -20
+     4,
+     -12.5,
+     30
+    ],
+    "mia": [
+     0,
+     -10,
+     0,
+     3.1
     ]
    },
    "do": [
@@ -1321,9 +1299,9 @@
    "place": {
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ]
    },
    "do": [
@@ -1339,8 +1317,8 @@
      "text": "1:00",
      "pos": [
       0,
-      -7.5,
-      5.6
+      -10,
+      4.4
      ],
      "show": "w1",
      "color": "#ef4444"
@@ -1353,9 +1331,13 @@
    ],
    "shots": [
     {
-     "on": "mia",
-     "size": "medium",
-     "height": "chest",
+     "on": {
+      "x": 0,
+      "y": -10,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
      "az": 0,
      "at": 0
     }
@@ -1369,6 +1351,12 @@
      -3.5,
      -3,
      0
+    ],
+    "mia": [
+     0,
+     -10,
+     0,
+     3.1
     ]
    },
    "do": [
@@ -1401,6 +1389,12 @@
      -3.5,
      -3,
      0
+    ],
+    "mia": [
+     0,
+     -10,
+     0,
+     3.1
     ]
    },
    "do": [
@@ -1434,6 +1428,12 @@
      -3.5,
      -3,
      0
+    ],
+    "mia": [
+     0,
+     -10,
+     0,
+     3.1
     ]
    },
    "do": [
@@ -1708,14 +1708,14 @@
    "place": {
     "leo": [
      -12,
-     -1,
-     -110
+     -13.5,
+     -90
     ],
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ]
    },
    "do": [
@@ -1723,8 +1723,8 @@
      "who": "leo",
      "do": "run",
      "to": [
-      -4.5,
-      -5
+      -7.5,
+      -13.5
      ],
      "at": 0
     },
@@ -1768,15 +1768,18 @@
     {
      "on": "leo",
      "size": "wide",
-     "height": "ground",
-     "az": 40,
+     "height": "high",
+     "az": 45,
      "at": 0,
      "follow": true
     },
     {
-     "on": "leo",
+     "on": [
+      "leo",
+      "mia"
+     ],
      "size": "wide",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "at": "w5",
      "world_az": true
@@ -1784,9 +1787,10 @@
     {
      "on": "mia",
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
-     "at": "w10"
+     "at": "w10",
+     "world_az": true
     }
    ]
   },
@@ -1796,14 +1800,14 @@
    "place": {
     "mia": [
      0,
-     -7.5,
+     -10,
      0,
-     3.6
+     3.1
     ],
     "leo": [
-     -5,
-     -4,
-     -40
+     3.5,
+     -13.5,
+     30
     ]
    },
    "do": [
@@ -1831,7 +1835,7 @@
      "text": "0:03",
      "pos": [
       0,
-      -7.5,
+      -10,
       8.0
      ],
      "show": "w6",
@@ -1847,7 +1851,7 @@
     {
      "on": {
       "x": 0,
-      "y": -7.5,
+      "y": -10,
       "yaw": 0
      },
      "size": "wide",
@@ -1873,14 +1877,14 @@
    "set": "playground",
    "place": {
     "mia": [
-     1.5,
+     2.2,
      -3,
-     -20
+     -15
     ],
     "leo": [
-     -1.5,
+     -2.2,
      -3,
-     20
+     15
     ]
    },
    "do": [
@@ -1920,14 +1924,14 @@
    "set": "playground",
    "place": {
     "mia": [
-     1.6,
+     2,
      -3,
-     -60
+     40
     ],
     "leo": [
-     -1.6,
+     -2,
      -3,
-     60
+     -40
     ]
    },
    "do": [
@@ -1935,7 +1939,7 @@
      "who": "leo",
      "do": "high_five",
      "to": "mia",
-     "at": "w0"
+     "at": "w0+0.4"
     },
     {
      "who": "leo",
@@ -2000,7 +2004,7 @@
     }
    ],
    "life": [
-    2,
+    0,
     1
    ],
    "shots": [
@@ -2073,7 +2077,7 @@
     }
    ],
    "life": [
-    2,
+    0,
     1
    ],
    "shots": [
