@@ -264,57 +264,6 @@
    ]
   },
   {
-   "text": "So everybody hides a little badly.",
-   "set": "playground",
-   "place": {
-    "ben": [
-     -4,
-     1,
-     10
-    ],
-    "zoe": [
-     4,
-     1.5,
-     -10
-    ]
-   },
-   "do": [
-    {
-     "who": "ben",
-     "do": "pose",
-     "pose": "cover",
-     "face": "grin",
-     "at": 0
-    },
-    {
-     "who": "zoe",
-     "do": "wave",
-     "at": "w2"
-    },
-    {
-     "who": "zoe",
-     "do": "face",
-     "face": "happy",
-     "at": "w2"
-    }
-   ],
-   "props": [
-    {
-     "prop": "lamp",
-     "pos": [
-      -4,
-      3.2,
-      0
-     ]
-    }
-   ],
-   "look": "day",
-   "life": [
-    0,
-    0
-   ]
-  },
-  {
    "text": "I'm Leo, and I'm the worst hider in town.",
    "set": "park",
    "place": {
