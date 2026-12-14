@@ -9,6 +9,7 @@ retry sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-
 retry pip install -q "bpy==$(cat tse/BPY)" numpy scipy pillow opencv-python-headless soundfile
 else
 retry pip install -q edge-tts numpy scipy soundfile kokoro-onnx
+command -v ffmpeg >/dev/null || { retry sudo apt-get update -qq; retry sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null; }
 fi
 SHA=$(cat tse/ENGINE_SHA)
 if [ ! -d engine/.git ]; then

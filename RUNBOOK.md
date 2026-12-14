@@ -17,9 +17,12 @@ Archived formats (don't make these any more): `RUNBOOK-explainers.md` (3D explai
   one-word captions, music and foley are all automatic.
 - **Narrator:** first person, **"I" = Leo** (cast `red`). Recurring friends: Mia (`mia`), Jax (`jax`). Give each video
   its own premise and at most 4 named characters.
-- **Voice:** the engine's voice program, Microsoft **edge-tts `en-US-AndrewNeural`, speed 1.1** (the engine's free
-  default; the owner chose to keep it on 2026-11-30 after comparing kid voices). edge-tts can't be reached from this
-  workspace, so it runs on GitHub (step 2). Same voice on every video, no pitch change.
+- **Voice:** ElevenLabs **"Adam - Dominant, Firm"** (voice id `pNInz6obpgDQGcFmaJgB`, the engine's ElevenLabs
+  provider, model eleven_multilingual_v2, speed 1.1), then **pitched up 1.4x** (pitch and formants together, same
+  speed), chosen by the owner on 2026-12-14. It runs on GitHub (step 2) with the repo secret `ELEVENLABS_API_KEY`.
+  Never print or commit the key. If ElevenLabs fails (no key, out of credits, blocked), the voice job stops rather
+  than quietly switching voices. Then re-run step 2 once with the fallback voice.json below, finish the video, and
+  say in the summary that ElevenLabs failed and why (from `voice_done.json` or the ci-logs log).
 - **Audience:** NOT made for kids (YouTube setting), but everything is kid-safe. Cartoon peril only. No gore, no
   realistic weapons on people, no real tragedies, no real brands or creators' names inside the story. Original
   stories only. Never copy another creator's script.
@@ -62,12 +65,14 @@ pip `bpy` module. The engine's own docs are your reference. Read them before sta
 
 ```bash
 N=r<NNN>_<slug>; cd ~/bv
-echo '{"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}' > jobs/$N/voice.json
+echo '{"provider": "elevenlabs", "voice": "pNInz6obpgDQGcFmaJgB", "speed": 1.1, "pitch_ratio": 1.4}' > jobs/$N/voice.json
+# fallback ONLY if the ElevenLabs job failed: {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1, "pitch_ratio": 1.4}
 git add jobs/$N && git commit -qm "Voice job $N" && git pull -q --rebase && git push -q
 S=$(git rev-parse HEAD)
 # poll (Actions API is blocked here, but check-runs works):
 gh api repos/th3nu8/brokeville-videos/commits/$S/check-runs --jq '.check_runs[] | [.name,.status,.conclusion] | @tsv'
-git pull -q --rebase; cat jobs/$N/voice_done.json      # "provider" must be "edge"
+git pull -q --rebase; cat jobs/$N/voice_done.json      # "provider" must be "elevenlabs" (or "edge" only for the fallback), "pitch_ratio" 1.4
+# if the voice job failed: git fetch -q origin ci-logs:refs/remotes/origin/ci-logs; git show origin/ci-logs:logs/<sha7>/voice-$N.log | tail -40
 ```
 
 The workflow `.github/workflows/roblox-voice.yml` runs the engine's `audio_tools/make_voice.py` and commits

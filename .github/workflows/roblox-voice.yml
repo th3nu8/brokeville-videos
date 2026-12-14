@@ -1,6 +1,7 @@
 # Records the narration for jobs/<name>/ with the engine's voice program (Microsoft edge-tts by default)
 # when jobs/<name>/voice.json is pushed. Commits jobs/<name>/audio/vo_raw.* + jobs/<name>/voice_done.json to main.
-# voice.json: {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1}
+# voice.json: {"provider": "elevenlabs", "voice": "pNInz6obpgDQGcFmaJgB", "speed": 1.1, "pitch_ratio": 1.4}
+# ElevenLabs needs the repo secret ELEVENLABS_API_KEY (Settings > Secrets and variables > Actions).
 name: Roblox voice
 on:
   push:
@@ -27,6 +28,7 @@ jobs:
       - run: |
           set -o pipefail
           python tse/voice_ci.py "${{ steps.pick.outputs.name }}" 2>&1 | tee -a voice.log
+        env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
       - if: failure()
         run: tse/push_log.sh voice.log "voice-${{ steps.pick.outputs.name }}"
         env: { GH_TOKEN: "${{ github.token }}" }
