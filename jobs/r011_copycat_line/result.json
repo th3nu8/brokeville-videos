@@ -1,0 +1,15 @@
+{
+ "video": "videos/r011_copycat_line.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 27.56,
+ "max_shard_sec": 2862.9,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-14 19:42:52 UTC"
+}
