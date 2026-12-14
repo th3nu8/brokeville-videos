@@ -47,11 +47,11 @@
    "followers": [
     {
      "leader": "jax",
-     "n": 15,
+     "n": 9,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.5,
+     "gap": 5.0,
+     "back": 3.5,
+     "row": 5.5,
      "gait": "run"
     }
    ],
@@ -69,13 +69,13 @@
    ],
    "life": [
     0,
-    1
+    0
    ],
    "shots": [
     {
      "on": "jax",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 40,
      "at": 0,
      "follow": true
@@ -84,7 +84,7 @@
      "on": "jax",
      "size": "wide",
      "height": "high",
-     "az": 60,
+     "az": 45,
      "at": "w6",
      "follow": true
     }
@@ -213,7 +213,7 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
    "shots": [
     {
@@ -308,7 +308,7 @@
    "set": "driveway",
    "place": {
     "gary": [
-     -9,
+     -12,
      4,
      -90
     ]
@@ -319,7 +319,7 @@
      "do": "walk",
      "at": 0.2,
      "to": [
-      3,
+      -2,
       4
      ]
     },
@@ -343,11 +343,11 @@
      "walk": [
       [
        0.0,
-       7,
+       8,
        4
       ]
      ],
-     "speed": 4.5
+     "speed": 7
     }
    ],
    "life": [
@@ -399,8 +399,8 @@
     {
      "id": "dog",
      "at": [
-      -0.6,
-      2.4,
+      -1.8,
+      3.2,
       0
      ],
      "style": "dog",
@@ -569,9 +569,10 @@
     {
      "on": "leo",
      "size": "wide",
-     "height": "ground",
-     "az": 60,
-     "at": "w3-0.3"
+     "height": "chest",
+     "az": 25,
+     "at": "w3-0.4",
+     "follow": true
     }
    ]
   },
@@ -628,16 +629,17 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 40,
+     "az": 30,
      "at": 0,
      "follow": true
     },
     {
      "on": "leo",
      "size": "wide",
-     "height": "ground",
-     "az": 70,
-     "at": "w4-0.3"
+     "height": "chest",
+     "az": 25,
+     "at": "w4-0.4",
+     "follow": true
     }
    ],
    "not_shown": {
@@ -827,9 +829,9 @@
      "leader": "jax",
      "n": 24,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4,
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2,
      "gait": "walk"
     }
    ],
@@ -889,9 +891,9 @@
      "leader": "jax",
      "n": 9,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -959,8 +961,8 @@
      20
     ],
     "zoe": [
-     4,
-     6.5,
+     7,
+     7.5,
      -50
     ]
    },
@@ -989,11 +991,11 @@
      "leader": "kai",
      "n": 12,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4,
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2,
      "leave": "w7",
-     "leave_step": 0.05
+     "leave_step": 0.09
     }
    ],
    "sfx": [
@@ -1033,12 +1035,12 @@
    "set": "playground",
    "place": {
     "mia": [
-     -1.8,
+     -2.5,
      1.0,
      15
     ],
     "leo": [
-     1.8,
+     2.5,
      1.0,
      -15
     ]
@@ -1086,14 +1088,14 @@
    "set": "park",
    "place": {
     "jax": [
-     -2.5,
+     -3.2,
      1.0,
-     -55
+     -45
     ],
     "mia": [
-     2.5,
+     3.2,
      1.0,
-     55
+     45
     ]
    },
    "do": [
@@ -1113,15 +1115,15 @@
     }
    ],
    "life": [
-    2,
-    0
+    0,
+    1
    ],
    "shots": [
     {
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": -20,
+     "az": 30,
      "at": 0
     },
     {
@@ -1142,14 +1144,14 @@
    "set": "park",
    "place": {
     "jax": [
-     -2.5,
+     -3.2,
      1.0,
-     -55
+     -45
     ],
     "mia": [
-     2.5,
+     3.2,
      1.0,
-     55
+     45
     ]
    },
    "do": [
@@ -1177,15 +1179,15 @@
     }
    ],
    "life": [
-    2,
-    0
+    0,
+    1
    ],
    "shots": [
     {
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": -30,
      "at": 0
     },
     {
@@ -1206,14 +1208,14 @@
    "set": "park",
    "place": {
     "jax": [
-     -2.5,
+     -3.2,
      1.0,
-     -55
+     -45
     ],
     "mia": [
-     2.5,
+     3.2,
      1.0,
-     55
+     45
     ]
    },
    "do": [
@@ -1259,7 +1261,7 @@
      "on": "mia",
      "size": "close",
      "height": "chest",
-     "az": 15,
+     "az": -30,
      "at": 0
     }
    ]
@@ -1298,7 +1300,7 @@
     {
      "who": "mia",
      "do": "walk",
-     "at": 0.2,
+     "at": 0,
      "to": [
       4.5,
       0.5
@@ -1316,9 +1318,9 @@
      "leader": "mia",
      "n": 15,
      "cols": 3,
-     "gap": 2.2,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -1330,7 +1332,7 @@
      "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 30,
+     "az": 50,
      "at": 0,
      "follow": true
     },
@@ -1349,12 +1351,12 @@
    "set": "park",
    "place": {
     "jax": [
-     -10,
+     -6,
      0.5,
      -90
     ],
     "mia": [
-     -13.5,
+     -9.5,
      0.5,
      -90
     ]
@@ -1365,7 +1367,7 @@
      "do": "walk",
      "at": 0,
      "to": [
-      6,
+      8,
       0.5
      ]
     },
@@ -1378,9 +1380,9 @@
     {
      "who": "mia",
      "do": "walk",
-     "at": 0.2,
+     "at": 0,
      "to": [
-      2.5,
+      4.5,
       0.5
      ]
     },
@@ -1396,11 +1398,11 @@
      "prop": "mud",
      "name": "mud",
      "pos": [
-      -1,
+      1.5,
       0.5,
       0.02
      ],
-     "scale": 2.0
+     "scale": 1.6
     }
    ],
    "followers": [
@@ -1408,9 +1410,9 @@
      "leader": "mia",
      "n": 12,
      "cols": 3,
-     "gap": 2.2,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -1423,17 +1425,16 @@
       "jax",
       "prop:mud"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": 20,
-     "at": 0,
-     "world_az": true
+     "az": 30,
+     "at": 0
     },
     {
      "on": "mia",
      "size": "medium",
-     "height": "ground",
-     "az": 30,
+     "height": "high",
+     "az": 55,
      "at": "w5",
      "follow": true
     }
@@ -1467,7 +1468,7 @@
     {
      "who": "mia",
      "do": "walk",
-     "at": 0.2,
+     "at": 0,
      "to": [
       2.5,
       0.5
@@ -1485,9 +1486,9 @@
      "leader": "mia",
      "n": 27,
      "cols": 3,
-     "gap": 2.2,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -1499,7 +1500,7 @@
      "on": "mia",
      "size": "wide",
      "height": "high",
-     "az": 75,
+     "az": 40,
      "at": 0,
      "follow": true
     }
@@ -1512,20 +1513,26 @@
     "mia": [
      0,
      0.5,
-     -60
+     60
     ],
     "leo": [
-     7,
-     3.5,
-     120
+     6,
+     4.5,
+     130
     ]
    },
    "do": [
     {
      "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mia",
      "do": "turn",
      "at": "w1",
-     "yaw": 30
+     "yaw": -50
     },
     {
      "who": "mia",
@@ -1547,17 +1554,25 @@
    "shots": [
     {
      "on": "mia",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": "w2",
+     "world_az": true
     },
     {
      "on": "leo",
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w4"
+     "at": "w5"
     }
    ]
   },
@@ -1699,8 +1714,8 @@
     }
    ],
    "life": [
-    1,
-    0
+    0,
+    1
    ],
    "shots": [
     {
@@ -1744,8 +1759,8 @@
     }
    ],
    "life": [
-    1,
-    0
+    0,
+    1
    ],
    "shots": [
     {
@@ -1802,8 +1817,8 @@
     }
    ],
    "life": [
-    1,
-    0
+    0,
+    1
    ],
    "shots": [
     {
@@ -1856,9 +1871,9 @@
      "leader": "mia",
      "n": 12,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -1983,8 +1998,8 @@
    "set": "park",
    "place": {
     "leo": [
-     -9,
-     2.5,
+     -6.5,
+     3.0,
      -90
     ],
     "jax": [
@@ -1993,7 +2008,7 @@
      -90
     ],
     "mia": [
-     -14.5,
+     -15.5,
      0.5,
      -90
     ]
@@ -2004,7 +2019,7 @@
      "do": "walk",
      "at": 0,
      "to": [
-      -2,
+      -0.5,
       0.5
      ]
     },
@@ -2017,7 +2032,7 @@
     {
      "who": "jax",
      "do": "walk",
-     "at": 0.3,
+     "at": 0,
      "to": [
       -6,
       0.5
@@ -2032,9 +2047,9 @@
     {
      "who": "mia",
      "do": "walk",
-     "at": 0.5,
+     "at": 0,
      "to": [
-      -9.5,
+      -10.5,
       0.5
      ]
     },
@@ -2050,9 +2065,9 @@
      "leader": "mia",
      "n": 9,
      "cols": 3,
-     "gap": 2.2,
-     "back": 3.0,
-     "row": 2.4
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2
     }
    ],
    "life": [
@@ -2069,15 +2084,12 @@
      "follow": true
     },
     {
-     "on": [
-      "leo",
-      "jax"
-     ],
-     "size": "wide",
+     "on": "jax",
+     "size": "medium",
      "height": "chest",
-     "az": 30,
+     "az": 50,
      "at": "w5",
-     "world_az": true
+     "follow": true
     }
    ]
   },
@@ -2180,9 +2192,8 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 25,
-     "at": "w4",
-     "world_az": true
+     "az": 40,
+     "at": "w4"
     }
    ],
    "not_shown": {
@@ -2237,10 +2248,11 @@
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
-     "height": "ground",
-     "az": 60,
-     "at": 0
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
     }
    ]
   },
@@ -2314,10 +2326,9 @@
       "leo"
      ],
      "size": "wide",
-     "height": "ground",
-     "az": 20,
-     "at": "w7",
-     "world_az": true
+     "height": "chest",
+     "az": 35,
+     "at": "w7"
     }
    ]
   },
@@ -2458,9 +2469,9 @@
      "leader": "mia",
      "n": 15,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4,
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2,
      "leave": "w2",
      "leave_step": 0.04
     }
@@ -2491,13 +2502,13 @@
    "set": "park",
    "place": {
     "ben": [
-     -2,
-     2.5,
-     0
+     -5,
+     8,
+     90
     ],
     "zoe": [
-     2.5,
-     3.5,
+     3,
+     8,
      0
     ]
    },
@@ -2507,8 +2518,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      -14,
-      -1.5
+      -18,
+      7
      ]
     },
     {
@@ -2519,17 +2530,9 @@
     },
     {
      "who": "zoe",
-     "do": "run",
+     "do": "pose",
      "at": 0.1,
-     "to": [
-      14,
-      -1.0
-     ]
-    },
-    {
-     "who": "zoe",
-     "do": "face",
-     "at": 0,
+     "pose": "both_arms_up",
      "face": "joy"
     }
    ],
@@ -2538,9 +2541,9 @@
      "leader": "zoe",
      "n": 12,
      "cols": 3,
-     "gap": 2.4,
-     "back": 3.0,
-     "row": 2.4,
+     "gap": 4.5,
+     "back": 3.2,
+     "row": 4.2,
      "leave": 0.05,
      "leave_step": 0.03
     }
@@ -2554,9 +2557,16 @@
      "on": "ben",
      "size": "wide",
      "height": "chest",
-     "az": 20,
+     "az": 30,
      "at": 0,
      "follow": true
+    },
+    {
+     "on": "zoe",
+     "size": "wide",
+     "height": "high",
+     "az": 10,
+     "at": "w2"
     }
    ]
   },
@@ -2681,12 +2691,9 @@
    "signs": [
     {
      "text": "1",
-     "pos": [
-      0,
-      0.5,
-      7.0
-     ],
+     "over": "leo",
      "show": "w3",
+     "z": 7.0,
      "color": "#22c55e"
     }
    ],
@@ -2702,7 +2709,7 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 30,
+     "az": 50,
      "at": 0,
      "follow": true
     },
@@ -2785,9 +2792,10 @@
     {
      "on": "jax",
      "size": "wide",
-     "height": "ground",
-     "az": 60,
-     "at": "w4-0.3"
+     "height": "chest",
+     "az": 25,
+     "at": "w4-0.4",
+     "follow": true
     }
    ],
    "not_shown": {
