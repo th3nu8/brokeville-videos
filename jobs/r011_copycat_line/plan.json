@@ -1516,8 +1516,8 @@
      60
     ],
     "leo": [
-     6,
-     4.5,
+     9,
+     7,
      130
     ]
    },
@@ -1563,7 +1563,7 @@
      "on": "mia",
      "size": "close",
      "height": "chest",
-     "az": -40,
+     "az": -15,
      "at": "w2",
      "world_az": true
     },
@@ -2143,31 +2143,22 @@
    "signs": [
     {
      "text": "8",
-     "pos": [
-      -2.5,
-      0.5,
-      7.0
-     ],
+     "over": "leo",
+     "z": 7.0,
      "show": 0.05,
      "hide": "w2"
     },
     {
      "text": "9",
-     "pos": [
-      0.5,
-      0.5,
-      7.0
-     ],
+     "over": "leo",
+     "z": 7.0,
      "show": "w2",
      "hide": "w4"
     },
     {
      "text": "10",
-     "pos": [
-      3.5,
-      0.5,
-      7.0
-     ],
+     "over": "leo",
+     "z": 7.0,
      "show": "w4",
      "color": "#ef4444"
     }
@@ -2181,19 +2172,19 @@
      "on": "leo",
      "size": "medium",
      "height": "ground",
-     "az": 30,
+     "az": -45,
      "at": 0,
-     "follow": true
+     "follow": true,
+     "world_az": true
     },
     {
-     "on": [
-      "leo",
-      "jax"
-     ],
-     "size": "wide",
+     "on": "leo",
+     "size": "medium",
      "height": "chest",
-     "az": 40,
-     "at": "w4"
+     "az": -25,
+     "at": "w4",
+     "follow": true,
+     "world_az": true
     }
    ],
    "not_shown": {
