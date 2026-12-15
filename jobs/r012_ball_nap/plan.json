@@ -1,0 +1,2906 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "dad": "dad",
+  "ben": "ben",
+  "kai": "kai",
+  "zoe": "zoe",
+  "theo": "theo",
+  "nora": "nora",
+  "doctor": "doctor"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if a ball hits you, you fall asleep forever.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -11,
+     1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      1.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6-0.15",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      16,
+      1.5,
+      4.6
+     ],
+     "path": [
+      [
+       0,
+       16,
+       1.5,
+       0,
+       4.6,
+       0
+      ],
+      [
+       "w6",
+       -0.9,
+       1.5,
+       0,
+       4.6,
+       1100
+      ],
+      [
+       "w6+0.45",
+       3.5,
+       3.0,
+       0,
+       7.5,
+       1500
+      ],
+      [
+       "w6+1.1",
+       9,
+       4.5,
+       0,
+       0,
+       1900
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "kai",
+     "show": "w10",
+     "z": 4.0,
+     "color": "#93c5fd"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ],
+    [
+     "boing",
+     "w6",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    },
+    {
+     "on": "kai",
+     "size": "close",
+     "height": "top",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Ben got bonked at recess. He's been snoring in the sandbox for a week.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "ben": [
+     0,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2-0.1",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "fall_back",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      12,
+      -5,
+      5.0
+     ],
+     "path": [
+      [
+       0,
+       12,
+       -5,
+       0,
+       5.0,
+       0
+      ],
+      [
+       "w2",
+       0.4,
+       -5.6,
+       0,
+       4.7,
+       900
+      ],
+      [
+       "w2+0.5",
+       -4,
+       -3,
+       0,
+       6.5,
+       1300
+      ],
+      [
+       "w2+1.1",
+       -9,
+       0,
+       0,
+       0,
+       1700
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "ben",
+     "show": "w5",
+     "z": 3.8,
+     "color": "#93c5fd"
+    },
+    {
+     "text": "1 WEEK",
+     "pos": [
+      0,
+      -9,
+      7.0
+     ],
+     "show": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -9,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Jax got my dad at breakfast. He's still asleep in his cereal.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     -10,
+     0
+    ],
+    "jax": [
+     7,
+     -1,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w0",
+     "xy": [
+      0,
+      -10
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w2-0.1",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover",
+     "face": "sleep",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 0
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      6.2,
+      -1.6,
+      3.6
+     ],
+     "path": [
+      [
+       0,
+       6.2,
+       -1.6,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w2",
+       0.3,
+       -9.3,
+       0,
+       5.2,
+       900
+      ],
+      [
+       "w2+0.5",
+       3,
+       -7,
+       0,
+       6.5,
+       1200
+      ],
+      [
+       "w2+1.0",
+       6,
+       -5.5,
+       0,
+       3.1,
+       1500
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "dad",
+     "show": "w8",
+     "z": 7.2,
+     "color": "#93c5fd"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w2-0.15"
+    },
+    {
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm the worst catcher in town.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6+0.1",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      18,
+      4.5,
+      3.2
+     ],
+     "path": [
+      [
+       0,
+       18,
+       4.5,
+       0,
+       3.2,
+       0
+      ],
+      [
+       "w5",
+       0,
+       4.4,
+       0,
+       3.4,
+       700
+      ],
+      [
+       "w5+0.6",
+       -12,
+       4.2,
+       0,
+       1.5,
+       1300
+      ]
+     ],
+     "show": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5-0.1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "I've never caught anything.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "leo",
+     "show": "w3",
+     "z": 7.0,
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Not a ball.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2+0.1",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      14,
+      4.6,
+      3.4
+     ],
+     "path": [
+      [
+       0,
+       14,
+       4.6,
+       0,
+       3.4,
+       0
+      ],
+      [
+       "w2",
+       0,
+       4.4,
+       0,
+       3.4,
+       700
+      ],
+      [
+       "w2+0.5",
+       -12,
+       4.0,
+       0,
+       1.2,
+       1300
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2-0.1",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Not a cookie.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     2.0,
+     1.0,
+     -40
+    ],
+    "mia": [
+     -3.0,
+     1.0,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2,
+      1
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie",
+     "name": "cookie",
+     "pos": [
+      -1.8,
+      1.6,
+      3.4
+     ],
+     "path": [
+      [
+       0,
+       -1.8,
+       1.6,
+       0,
+       3.4,
+       0
+      ],
+      [
+       "w2",
+       1.4,
+       2.6,
+       0,
+       3.6,
+       600
+      ],
+      [
+       "w2+0.4",
+       2.2,
+       3.4,
+       0,
+       0,
+       900
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Not even a cold.",
+   "set": "doctor_office",
+   "place": {
+    "leo": [
+     1.5,
+     1.0,
+     -20
+    ],
+    "doctor": [
+     -3.5,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "flex_r",
+     "face": "grin"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But I'm great at one thing. Sleeping.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -3.0,
+     -1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": "w6",
+     "on": "bed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "pos": [
+      -8.6,
+      -4.6,
+      6.0
+     ],
+     "show": "w6+0.3",
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "I fall asleep everywhere.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -4,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w2",
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "leo",
+     "show": "w3",
+     "z": 3.5,
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w2-0.3"
+    }
+   ]
+  },
+  {
+   "text": "Even at lunch.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.2,
+     "nod": -20
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "leo",
+     "show": "w1",
+     "z": 7.0,
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And in my sleep, I hug everything.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -5.5,
+     1.0,
+     -90
+    ],
+    "mia": [
+     1.5,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.2,
+      1.0
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "hug",
+     "at": "w5",
+     "to": "mia",
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "leo",
+     "show": "w3",
+     "z": 7.0,
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Last night, I woke up holding the lamp.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -4.5,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -7.0,
+      -5.6,
+      2.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "top",
+     "az": 10,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Here's the secret rule.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SECRET RULE",
+     "over": "leo",
+     "show": "w2",
+     "z": 7.0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "If you catch a ball, the thrower falls asleep instead. And everyone he ever hit wakes up.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     -4.5,
+     1.0,
+     -90
+    ],
+    "theo": [
+     3.0,
+     1.0,
+     90
+    ],
+    "ben": [
+     -9,
+     6.5,
+     0
+    ],
+    "kai": [
+     0,
+     7.0,
+     0
+    ],
+    "nora": [
+     9,
+     6.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      3,
+      1
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "fall_back",
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w8",
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "lie",
+     "at": 0,
+     "x": -9,
+     "y": 6.5,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "kai",
+     "do": "lie",
+     "at": 0,
+     "x": 0,
+     "y": 7.0,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "nora",
+     "do": "lie",
+     "at": 0,
+     "x": 9,
+     "y": 6.5,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "get_up",
+     "at": "w15"
+    },
+    {
+     "who": "kai",
+     "do": "get_up",
+     "at": "w15+0.1"
+    },
+    {
+     "who": "nora",
+     "do": "get_up",
+     "at": "w15+0.2"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w16",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w16",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w16",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -3.3,
+      1.3,
+      3.3
+     ],
+     "path": [
+      [
+       0,
+       -3.3,
+       1.3,
+       0,
+       3.3,
+       0
+      ],
+      [
+       "w2",
+       1.7,
+       1.0,
+       0,
+       3.0,
+       500
+      ],
+      [
+       "w20",
+       1.7,
+       1.0,
+       0,
+       3.0,
+       500
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w15",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "But nobody can catch Jax.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_r",
+     "face": "smug"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He's the best thrower in town. Forty kids are snoring because of him.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     -60
+    ],
+    "theo": [
+     9,
+     2.5,
+     90
+    ],
+    "ben": [
+     -12,
+     7.0,
+     0
+    ],
+    "kai": [
+     -4,
+     7.5,
+     0
+    ],
+    "nora": [
+     4,
+     7.5,
+     0
+    ],
+    "zoe": [
+     12,
+     7.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w0+0.2",
+     "xy": [
+      9,
+      2.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "fall_back",
+     "at": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w5",
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "lie",
+     "at": 0,
+     "x": -12,
+     "y": 7.0,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "kai",
+     "do": "lie",
+     "at": 0,
+     "x": -4,
+     "y": 7.5,
+     "yaw": -90,
+     "face": "sleep"
+    },
+    {
+     "who": "nora",
+     "do": "lie",
+     "at": 0,
+     "x": 4,
+     "y": 7.5,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "zoe",
+     "do": "lie",
+     "at": 0,
+     "x": 12,
+     "y": 7.0,
+     "yaw": -90,
+     "face": "sleep"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w9",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -2.2,
+      1.8,
+      3.5
+     ],
+     "path": [
+      [
+       0,
+       -2.2,
+       1.8,
+       0,
+       3.5,
+       0
+      ],
+      [
+       "w4",
+       8.4,
+       2.6,
+       0,
+       4.6,
+       900
+      ],
+      [
+       "w4+0.5",
+       11,
+       0,
+       0,
+       6,
+       1200
+      ],
+      [
+       "w4+1.0",
+       14,
+       -2,
+       0,
+       0,
+       1500
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "40",
+     "over": "jax",
+     "show": "w6",
+     "z": 7.0
+    },
+    {
+     "text": "Z z z",
+     "pos": [
+      0,
+      8,
+      3.5
+     ],
+     "show": "w8",
+     "color": "#93c5fd"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    },
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Today he threw one at Mia, my best friend. Bonk. She fell asleep in the grass. Forever.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -6,
+     1.0,
+     -70
+    ],
+    "mia": [
+     5,
+     1.5,
+     60
+    ],
+    "leo": [
+     10,
+     5.0,
+     100
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      5,
+      1.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w9-0.1",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "fall_back",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w12",
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w16",
+     "face": "sob"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -5.0,
+      1.5,
+      3.6
+     ],
+     "path": [
+      [
+       0,
+       -5.0,
+       1.5,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w2",
+       -5.0,
+       1.5,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w9",
+       4.6,
+       1.6,
+       0,
+       4.7,
+       1300
+      ],
+      [
+       "w9+0.5",
+       1.5,
+       4,
+       0,
+       7,
+       1700
+      ],
+      [
+       "w9+1.1",
+       -2,
+       6,
+       0,
+       0,
+       2100
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "mia",
+     "show": "w16",
+     "z": 4.5,
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w6"
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w9-0.1"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": "w12"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w16"
+    }
+   ]
+  },
+  {
+   "text": "I jumped in front of his next ball. Missed.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -9,
+     1.0,
+     -90
+    ],
+    "leo": [
+     0,
+     1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      0,
+      1.5
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0,
+     "dy": 0,
+     "height": 2.0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -8,
+      1.3,
+      3.5
+     ],
+     "path": [
+      [
+       0,
+       -8,
+       1.3,
+       0,
+       3.5,
+       0
+      ],
+      [
+       "w3",
+       0,
+       1.5,
+       0,
+       8.6,
+       800
+      ],
+      [
+       "w3+0.7",
+       12,
+       2,
+       0,
+       3,
+       1400
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3-0.1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "And the next one. Missed.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -9,
+     1.0,
+     -90
+    ],
+    "leo": [
+     0,
+     1.5,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -8,
+      1.3,
+      3.5
+     ],
+     "path": [
+      [
+       0,
+       -8,
+       1.3,
+       0,
+       3.5,
+       0
+      ],
+      [
+       "w3",
+       0,
+       -1.2,
+       0,
+       3.2,
+       800
+      ],
+      [
+       "w3+0.7",
+       12,
+       -4,
+       0,
+       1.5,
+       1400
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3-0.1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax laughed.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He said he'd save me for last.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     -45
+    ],
+    "leo": [
+     3,
+     1.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      3,
+      1.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I can't catch anything awake.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But asleep, my arms grab everything.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hold_forward",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I lay down right in front of Jax. I closed my eyes. I was snoring in three seconds.",
+   "set": "park",
+   "place": {
+    "leo": [
+     3.0,
+     2.0,
+     -20
+    ],
+    "jax": [
+     -6,
+     0.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "lie",
+     "at": "w2",
+     "x": 3.0,
+     "y": 2.0,
+     "yaw": 90,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "sleep"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "leo",
+     "show": "w15",
+     "z": 3.6,
+     "color": "#93c5fd"
+    },
+    {
+     "text": "3",
+     "over": "leo",
+     "show": "w12",
+     "hide": "w15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "jax"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "top",
+     "az": 0,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Jax thought I was faking. He threw his hardest ball ever. It landed right on my chest. And my arms closed around it. Caught!",
+   "set": "park",
+   "place": {
+    "leo": [
+     3.0,
+     2.0,
+     90
+    ],
+    "jax": [
+     -6,
+     0.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "lie",
+     "at": 0,
+     "x": 3.0,
+     "y": 2.0,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      3,
+      2
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w19",
+     "pose": "arms_crossed",
+     "face": "sleep",
+     "keep": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -5.0,
+      0.8,
+      3.6
+     ],
+     "path": [
+      [
+       0,
+       -5.0,
+       0.8,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w8",
+       -5.0,
+       0.8,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w8+0.5",
+       -1,
+       1.4,
+       0,
+       8,
+       800
+      ],
+      [
+       "w13",
+       2.0,
+       2.0,
+       0,
+       1.0,
+       1500
+      ],
+      [
+       "w30",
+       2.0,
+       2.0,
+       0,
+       1.0,
+       1500
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "CAUGHT!",
+     "over": "leo",
+     "show": "w24",
+     "z": 5.0,
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w8+0.1",
+     0.6
+    ],
+    [
+     "thud",
+     "w13",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w24",
+     0.6
+    ],
+    [
+     "ding",
+     "w24",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": "w11"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "top",
+     "az": 0,
+     "at": "w19"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "top",
+     "az": 15,
+     "at": "w24"
+    }
+   ]
+  },
+  {
+   "text": "Jax fell asleep on the spot. Forty kids woke up.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -3,
+     1.0,
+     10
+    ],
+    "ben": [
+     -11,
+     6.5,
+     0
+    ],
+    "kai": [
+     -2,
+     7.5,
+     0
+    ],
+    "nora": [
+     6,
+     7.5,
+     0
+    ],
+    "zoe": [
+     13,
+     6.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2+0.2",
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "lie",
+     "at": 0,
+     "x": -11,
+     "y": 6.5,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "kai",
+     "do": "lie",
+     "at": 0,
+     "x": -2,
+     "y": 7.5,
+     "yaw": -90,
+     "face": "sleep"
+    },
+    {
+     "who": "nora",
+     "do": "lie",
+     "at": 0,
+     "x": 6,
+     "y": 7.5,
+     "yaw": 90,
+     "face": "sleep"
+    },
+    {
+     "who": "zoe",
+     "do": "lie",
+     "at": 0,
+     "x": 13,
+     "y": 6.5,
+     "yaw": -90,
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "get_up",
+     "at": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "get_up",
+     "at": "w8+0.1"
+    },
+    {
+     "who": "nora",
+     "do": "get_up",
+     "at": "w8+0.15"
+    },
+    {
+     "who": "zoe",
+     "do": "get_up",
+     "at": "w8+0.2"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "jax",
+     "show": "w4",
+     "z": 3.6,
+     "color": "#93c5fd"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Dad woke up in his cereal.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3",
+     "face": "sleep"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia woke up and hugged me. I was still asleep.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -7,
+     2.0,
+     -90
+    ],
+    "leo": [
+     1.5,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      1.0
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w3",
+     "to": "leo",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "leo",
+     "show": "w6",
+     "z": 7.0,
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3",
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Now Jax snores in the sandbox.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     0,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "over": "jax",
+     "show": "w2",
+     "z": 3.8,
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -9,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And I sleep with a ball. Just in case.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -4.5,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -8.6,
+      -5.0,
+      3.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "Z z z",
+     "pos": [
+      -8.6,
+      -4.6,
+      6.0
+     ],
+     "show": "w5",
+     "color": "#93c5fd"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:ball"
+     ],
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "top",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  }
+ ]
+}
