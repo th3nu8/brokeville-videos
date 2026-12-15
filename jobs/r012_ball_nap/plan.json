@@ -923,54 +923,6 @@
    ]
   },
   {
-   "text": "Even at lunch.",
-   "set": "cafeteria",
-   "place": {
-    "leo": [
-     0,
-     1.0,
-     0
-    ]
-   },
-   "do": [
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": 0,
-     "item": "tray",
-     "face": "sleep"
-    },
-    {
-     "who": "leo",
-     "do": "look",
-     "at": 0.2,
-     "nod": -20
-    }
-   ],
-   "signs": [
-    {
-     "text": "Z z z",
-     "over": "leo",
-     "show": "w1",
-     "z": 7.0,
-     "color": "#93c5fd"
-    }
-   ],
-   "life": [
-    2,
-    1
-   ],
-   "shots": [
-    {
-     "on": "leo",
-     "size": "medium",
-     "height": "chest",
-     "az": 15,
-     "at": 0
-    }
-   ]
-  },
-  {
    "text": "And in my sleep, I hug everything.",
    "set": "park",
    "place": {
@@ -1414,74 +1366,50 @@
    ]
   },
   {
-   "text": "He's the best thrower in town. Forty kids are snoring because of him.",
+   "text": "Forty kids are snoring because of him.",
    "set": "park",
    "place": {
     "jax": [
-     -3,
+     0,
      1.0,
-     -60
-    ],
-    "theo": [
-     9,
-     2.5,
-     90
+     0
     ],
     "ben": [
      -12,
-     7.0,
+     6.0,
      0
     ],
     "kai": [
-     -4,
+     -5,
      7.5,
      0
     ],
     "nora": [
-     4,
+     5,
      7.5,
      0
     ],
     "zoe": [
      12,
-     7.0,
+     6.0,
      0
     ]
    },
    "do": [
     {
      "who": "jax",
-     "do": "point",
-     "at": "w0+0.2",
-     "xy": [
-      9,
-      2.5
-     ],
-     "face": "evil"
-    },
-    {
-     "who": "theo",
-     "do": "face",
-     "at": "w3",
-     "face": "shock"
-    },
-    {
-     "who": "theo",
-     "do": "fall_back",
-     "at": "w4"
-    },
-    {
-     "who": "theo",
-     "do": "face",
-     "at": "w5",
-     "face": "sleep"
+     "do": "pose",
+     "at": 0.1,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
     },
     {
      "who": "ben",
      "do": "lie",
      "at": 0,
      "x": -12,
-     "y": 7.0,
+     "y": 6.0,
      "yaw": 90,
      "face": "sleep"
     },
@@ -1489,7 +1417,7 @@
      "who": "kai",
      "do": "lie",
      "at": 0,
-     "x": -4,
+     "x": -5,
      "y": 7.5,
      "yaw": -90,
      "face": "sleep"
@@ -1498,7 +1426,7 @@
      "who": "nora",
      "do": "lie",
      "at": 0,
-     "x": 4,
+     "x": 5,
      "y": 7.5,
      "yaw": 90,
      "face": "sleep"
@@ -1508,69 +1436,16 @@
      "do": "lie",
      "at": 0,
      "x": 12,
-     "y": 7.0,
+     "y": 6.0,
      "yaw": -90,
      "face": "sleep"
-    },
-    {
-     "who": "jax",
-     "do": "pose",
-     "at": "w9",
-     "pose": "arms_crossed",
-     "face": "smug",
-     "keep": true
-    }
-   ],
-   "props": [
-    {
-     "prop": "soccer_ball",
-     "name": "ball",
-     "pos": [
-      -2.2,
-      1.8,
-      3.5
-     ],
-     "path": [
-      [
-       0,
-       -2.2,
-       1.8,
-       0,
-       3.5,
-       0
-      ],
-      [
-       "w4",
-       8.4,
-       2.6,
-       0,
-       4.6,
-       900
-      ],
-      [
-       "w4+0.5",
-       11,
-       0,
-       0,
-       6,
-       1200
-      ],
-      [
-       "w4+1.0",
-       14,
-       -2,
-       0,
-       0,
-       1500
-      ]
-     ]
     }
    ],
    "signs": [
     {
      "text": "40",
      "over": "jax",
-     "show": "w6",
+     "show": "w0+0.1",
      "z": 7.0
     },
     {
@@ -1580,16 +1455,9 @@
       8,
       3.5
      ],
-     "show": "w8",
+     "show": "w3",
      "color": "#93c5fd"
     }
-   ],
-   "sfx": [
-    [
-     "boing",
-     "w4",
-     0.6
-    ]
    ],
    "life": [
     0,
@@ -1600,22 +1468,15 @@
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": 15,
      "at": 0
-    },
-    {
-     "on": "theo",
-     "size": "medium",
-     "height": "chest",
-     "az": -15,
-     "at": "w3"
     },
     {
      "on": "jax",
      "size": "wide",
      "height": "high",
      "az": 0,
-     "at": "w6"
+     "at": "w3"
     }
    ]
   },
@@ -2201,7 +2062,7 @@
    ]
   },
   {
-   "text": "So I lay down right in front of Jax. I closed my eyes. I was snoring in three seconds.",
+   "text": "So I lay down in front of Jax. I closed my eyes. I was snoring in three seconds.",
    "set": "park",
    "place": {
     "leo": [
