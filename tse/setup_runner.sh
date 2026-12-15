@@ -2,6 +2,9 @@
 # Prepare a GitHub runner: GL/EGL libs for Blender's EEVEE (software), ffmpeg, Python packages, pinned engine checkout.
 set -euo pipefail
 retry() { for k in 1 2 3 4; do "$@" && return 0; echo "retry $k: $*"; sleep $((k * 10)); done; echo "::error title=setup failed::$*"; return 1; }
+# packages.microsoft.com sometimes answers 403 on hosted runners and fails `apt-get update`; we only need Ubuntu's own
+# packages, so drop the Microsoft apt sources first (2026-12-15: two render shards lost to this).
+for f in $(grep -ls packages.microsoft.com /etc/apt/sources.list.d/* 2>/dev/null || true); do sudo rm -f "$f"; done
 if [ -z "${VOICE_ONLY:-}" ]; then
 retry sudo apt-get update -qq
 retry sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libglx-mesa0 \
