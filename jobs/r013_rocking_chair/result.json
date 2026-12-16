@@ -1,0 +1,15 @@
+{
+ "video": "videos/r013_rocking_chair.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 24.3,
+ "max_shard_sec": 1725.1,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-16 19:10:56 UTC"
+}
