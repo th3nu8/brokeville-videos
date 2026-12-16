@@ -45,7 +45,7 @@
     {
      "on": "ben",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 35,
      "at": 0,
      "follow": true
@@ -61,7 +61,7 @@
    ],
    "life": [
     2,
-    1
+    0
    ],
    "sfx": [
     [
@@ -317,8 +317,8 @@
     },
     {
      "on": "kai",
-     "size": "medium",
-     "height": "top",
+     "size": "wide",
+     "height": "chest",
      "az": 15,
      "at": "w8"
     }
@@ -508,14 +508,14 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 70,
+     "az": 40,
      "at": 0
     },
     {
      "on": "leo",
      "size": "wide",
      "height": "chest",
-     "az": 80,
+     "az": 55,
      "at": "w4"
     }
    ],
@@ -746,7 +746,7 @@
     },
     {
      "on": "prop:chair",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": "w6"
@@ -780,7 +780,7 @@
      "pos": [
       -3,
       -3,
-      5.6
+      5.0
      ],
      "show": "w9",
      "color": "#ef4444"
@@ -906,7 +906,7 @@
     },
     {
      "on": "kai",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 15,
      "at": "w4",
@@ -916,15 +916,6 @@
    "life": [
     2,
     1
-   ],
-   "signs": [
-    {
-     "text": "Z z z",
-     "over": "kai",
-     "show": "w5",
-     "z": 6.6,
-     "color": "#93c5fd"
-    }
    ]
   },
   {
@@ -932,17 +923,17 @@
    "set": "driveway",
    "place": {
     "jax": [
-     9,
-     4,
-     -110
+     2.5,
+     -7,
+     -6
     ],
     "leo": [
-     -0.5,
-     0.5,
-     20
+     -7,
+     2.5,
+     30
     ],
     "mia": [
-     -5.5,
+     -10.5,
      1.5,
      30
     ]
@@ -1010,11 +1001,6 @@
      -6,
      1.5,
      40
-    ],
-    "leo": [
-     0.5,
-     4.5,
-     10
     ]
    },
    "do": [
@@ -1040,9 +1026,9 @@
      "at": "w4"
     },
     {
-     "who": "leo",
+     "who": "mia",
      "do": "face",
-     "face": "worried",
+     "face": "joy",
      "at": "w9"
     }
    ],
@@ -1063,7 +1049,7 @@
     },
     {
      "on": [
-      "jax",
+      "mia",
       "prop:chair"
      ],
      "size": "medium",
@@ -1303,13 +1289,13 @@
    "set": "school_front",
    "place": {
     "mia": [
-     -4,
-     0.3,
+     0,
+     -1.5,
      -90.0
     ],
     "leo": [
-     -16,
-     2.0,
+     -24,
+     3.5,
      -90
     ]
    },
@@ -1318,8 +1304,8 @@
      "who": "mia",
      "do": "rock_race",
      "to": [
-      18,
-      0.3
+      22,
+      -1.5
      ],
      "dur": 4.4,
      "at": 0,
@@ -1330,8 +1316,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      6,
-      2.0
+      -2,
+      3.5
      ],
      "stop": true
     },
@@ -1351,8 +1337,8 @@
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
-     "height": "ground",
+     "size": "wide",
+     "height": "chest",
      "az": 40,
      "at": 0,
      "follow": true
@@ -1364,10 +1350,9 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 0,
+     "az": -50,
      "at": "w7",
-     "world_az": true,
-     "follow": true
+     "world_az": true
     }
    ],
    "life": [
@@ -1388,12 +1373,12 @@
    "set": "school_front",
    "place": {
     "grandpa": [
-     2,
-     3.2,
+     -10,
+     3.5,
      -20
     ],
     "mia": [
-     -12,
+     -4,
      0.0,
      -90.0
     ]
@@ -1403,7 +1388,7 @@
      "who": "mia",
      "do": "rock_race",
      "to": [
-      10,
+      14,
       0.0
      ],
      "dur": 4.6,
@@ -1422,7 +1407,7 @@
      "do": "point",
      "at": "w5",
      "xy": [
-      -4,
+      0,
       0
      ],
      "face": "scream"
@@ -1463,7 +1448,7 @@
    "place": {
     "mia": [
      0,
-     8,
+     13,
      180.0
     ]
    },
@@ -1473,7 +1458,7 @@
      "do": "rock_race",
      "to": [
       0,
-      -4
+      4
      ],
      "dur": 3.4,
      "at": 0,
@@ -1484,7 +1469,7 @@
     {
      "on": {
       "x": 0,
-      "y": -10,
+      "y": 2,
       "yaw": 0
      },
      "size": "wide",
@@ -1513,7 +1498,7 @@
    "place": {
     "mia": [
      0,
-     -2,
+     3.5,
      180
     ]
    },
@@ -1523,7 +1508,7 @@
      "do": "rock_race",
      "to": [
       0,
-      -5
+      1.5
      ],
      "dur": 2.6,
      "at": 0,
@@ -1544,16 +1529,7 @@
     0,
     0
    ],
-   "look": "dusk",
-   "signs": [
-    {
-     "text": "Z z z",
-     "over": "mia",
-     "show": "w3",
-     "z": 6.6,
-     "color": "#93c5fd"
-    }
-   ]
+   "look": "dusk"
   },
   {
    "text": "That's when I realized. I've never been comfy in my life.",
@@ -1619,12 +1595,12 @@
    "place": {
     "leo": [
      5,
-     4,
+     9,
      140
     ],
     "mia": [
      0,
-     -1,
+     5,
      180
     ]
    },
@@ -1634,7 +1610,7 @@
      "do": "rock_race",
      "to": [
       0,
-      -2.5
+      3.5
      ],
      "dur": 2.4,
      "at": 0,
@@ -1658,10 +1634,17 @@
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
-     "height": "ground",
+     "size": "wide",
+     "height": "chest",
      "az": 30,
      "at": 0
+    },
+    {
+     "on": "prop:rocking chair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
     }
    ],
    "life": [
@@ -1683,13 +1666,13 @@
    "set": "maze_gate",
    "place": {
     "mia": [
-     -0.9,
-     -2.5,
+     -0.75,
+     3.5,
      180
     ],
     "leo": [
-     0.9,
-     -3.2,
+     0.75,
+     3.0,
      180
     ]
    },
@@ -1698,8 +1681,8 @@
      "who": "mia",
      "do": "rock_race",
      "to": [
-      -0.9,
-      -4.5
+      -0.75,
+      1.5
      ],
      "dur": 3.6,
      "at": 0,
@@ -1709,8 +1692,8 @@
      "who": "leo",
      "do": "rock_race",
      "to": [
-      0.9,
-      -5.2
+      0.75,
+      1.0
      ],
      "dur": 3.6,
      "at": 0,
@@ -1778,7 +1761,7 @@
       "leo",
       "mia"
      ],
-     "size": "medium",
+     "size": "close",
      "height": "chest",
      "az": 0,
      "at": "w10",
@@ -1804,13 +1787,13 @@
    "set": "maze_gate",
    "place": {
     "mia": [
-     -0.9,
-     -4.5,
+     -0.75,
+     1.5,
      180
     ],
     "leo": [
-     0.9,
-     -5.2,
+     0.75,
+     1.0,
      180
     ]
    },
@@ -1819,8 +1802,8 @@
      "who": "mia",
      "do": "rock_race",
      "to": [
-      -0.9,
-      -5.5
+      -0.75,
+      0.5
      ],
      "dur": 2.0,
      "at": 0,
@@ -1830,8 +1813,8 @@
      "who": "leo",
      "do": "rock_race",
      "to": [
-      0.9,
-      -6.2
+      0.75,
+      0.0
      ],
      "dur": 2.0,
      "at": 0,
@@ -1858,8 +1841,8 @@
       "leo",
       "mia"
      ],
-     "size": "medium",
-     "height": "ground",
+     "size": "close",
+     "height": "chest",
      "az": 0,
      "at": 0
     },
@@ -1905,13 +1888,13 @@
    "set": "park",
    "place": {
     "leo": [
-     1.8,
      2.0,
+     6.0,
      0
     ],
     "mia": [
-     -2.8,
-     2.5,
+     -2.6,
+     6.5,
      0
     ]
    },
@@ -1935,7 +1918,7 @@
     {
      "on": {
       "x": 0,
-      "y": 2,
+      "y": 6,
       "yaw": 0
      },
      "size": "medium",
@@ -1948,7 +1931,7 @@
       "leo",
       "mia"
      ],
-     "size": "medium",
+     "size": "wide",
      "height": "high",
      "az": 0,
      "at": "w7+0.35",
@@ -1966,13 +1949,13 @@
    "set": "park",
    "place": {
     "leo": [
-     1.8,
      2.0,
+     6.0,
      0
     ],
     "mia": [
-     -2.8,
-     2.5,
+     -2.6,
+     6.5,
      0
     ]
    },
@@ -1997,13 +1980,10 @@
    ],
    "shots": [
     {
-     "on": [
-      "leo",
-      "mia"
-     ],
+     "on": "mia",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -50,
      "at": 0,
      "world_az": true
     }
@@ -2042,11 +2022,10 @@
    "shots": [
     {
      "on": "prop:chair",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
-     "at": 0,
-     "follow": true
+     "at": 0
     }
    ],
    "life": [
@@ -2164,8 +2143,8 @@
      -40
     ],
     "mia": [
-     8,
-     2.5,
+     9.5,
+     3.0,
      -40
     ]
    },
@@ -2295,8 +2274,8 @@
      -60
     ],
     "mia": [
-     8,
-     7,
+     9.5,
+     7.5,
      -60
     ]
    },
