@@ -1,0 +1,16 @@
+{
+ "requested": {
+  "provider": "elevenlabs",
+  "voice": "pNInz6obpgDQGcFmaJgB",
+  "speed": 1.1,
+  "pitch_ratio": 1.4
+ },
+ "provider": "elevenlabs",
+ "pitch_ratio": 1.4,
+ "voice": "pNInz6obpgDQGcFmaJgB",
+ "log": "voice made with elevenlabs (pNInz6obpgDQGcFmaJgB) -> /home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/r013_rocking_chair/audio/vo_raw.mp3\n",
+ "files": [
+  "vo_raw.mp3"
+ ],
+ "finished": "2026-12-16 17:31:18 UTC"
+}
