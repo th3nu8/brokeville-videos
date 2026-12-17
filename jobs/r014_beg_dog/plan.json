@@ -1,0 +1,2609 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "pizza_guy": "pizza_guy",
+  "fogg": "fogg",
+  "ben": "ben",
+  "theo": "theo",
+  "zoe": "zoe",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you beg, you turn into a dog.",
+   "set": "school_front",
+   "place": {
+    "pizza_guy": [
+     -7,
+     1.2,
+     -90
+    ],
+    "ben": [
+     -11,
+     1.6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "pizza_guy",
+     "do": "run",
+     "to": [
+      9,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "pizza_guy",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "pizza_guy",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      5,
+      1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "id": "d0",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d0",
+     "at": "ben",
+     "style": "dog",
+     "scale": 0.9,
+     "trail": "ben"
+    },
+    {
+     "id": "d1",
+     "at": [
+      -15,
+      -0.6,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.05,
+       3,
+       -0.6
+      ]
+     ],
+     "speed": 10
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pizza_guy",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 40,
+     "at": "w5",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Still a dog at sunset? You're a dog forever.",
+   "set": "park",
+   "look": "dusk",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "d2",
+     "at": [
+      -1.6,
+      1.0,
+      25
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "d3",
+     "at": [
+      1.8,
+      0.4,
+      -30
+     ],
+     "style": "dog",
+     "scale": 0.85,
+     "pecks": [
+      "w6"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.7,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.8,
+      "y": 0.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "A kid begged for one more cookie. Woof.",
+   "set": "dining_room",
+   "place": {
+    "theo": [
+     -1.6,
+     -1.2,
+     -20
+    ],
+    "mom": [
+     2.6,
+     -1.4,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": 0.4
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "sus",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "turkey",
+     "id": "d4",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d4",
+     "at": "theo",
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w7+0.4"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "theo",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "The mailman begged a dog to stop chasing him.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     -5,
+     1.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "run",
+     "to": [
+      7,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "turkey",
+     "id": "d6",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d5",
+     "at": [
+      -10,
+      1.6,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.1,
+       4,
+       1.6
+      ]
+     ],
+     "speed": 8
+    },
+    {
+     "id": "d6",
+     "at": "fogg",
+     "style": "dog",
+     "scale": 0.95,
+     "trail": "fogg"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w5",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Now they chase the bus together.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "bus": "w1",
+   "turkeys": [
+    {
+     "id": "d5",
+     "at": [
+      -9,
+      1.4,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "walk": [
+      [
+       0.0,
+       9,
+       1.4
+      ]
+     ],
+     "speed": 9
+    },
+    {
+     "id": "d6",
+     "at": [
+      -11,
+      2.6,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.95,
+     "walk": [
+      [
+       0.0,
+       7,
+       2.6
+      ]
+     ],
+     "speed": 9
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The only way back? Someone has to give you exactly what you begged for.",
+   "set": "driveway",
+   "place": {
+    "lily": [
+     -2.0,
+     1.0,
+     -35
+    ],
+    "zoe": [
+     1.4,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "id": "d7",
+     "at": "w7"
+    },
+    {
+     "who": "lily",
+     "do": "give",
+     "to": "zoe",
+     "item": "cookie",
+     "at": "w7+0.2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "d7",
+     "at": [
+      1.4,
+      1.0,
+      30
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.4,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "world_az": true,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm the biggest beggar in town.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w5",
+     "keep": true
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Five more minutes. One more game. Please, please, please.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0.8,
+     0.0,
+     15
+    ],
+    "mom": [
+     -3.0,
+     1.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "controller",
+     "at": 0,
+     "until": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      4,
+      -5
+     ],
+     "face": "angry",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w6",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "I've been a dog three hundred times.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "dl1",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl1",
+     "at": "leo",
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom just gives me what I want, and poof, I'm back.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -6,
+     2,
+     -90
+    ],
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      -2.4,
+      1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "unturkey",
+     "id": "dl2",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl2",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I begged for a puppy every birthday. I just turned into one.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -0.8,
+     -1.0,
+     -15
+    ],
+    "mom": [
+     3.0,
+     -1.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "sus",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "dl3",
+     "at": "w9"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl3",
+     "at": "leo",
+     "style": "dog",
+     "scale": 0.65,
+     "pecks": [
+      "w11"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia never begs. Not once.",
+   "set": "park",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      1.6,
+      1.3,
+      0.2
+     ],
+     "yaw": 90
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Until Jax took her skateboard.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -1.8,
+     0.5,
+     -30
+    ],
+    "jax": [
+     1.9,
+     0.5,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      -1.23,
+      1.5,
+      2.5
+     ],
+     "yaw": 60,
+     "path": [
+      [
+       0,
+       -1.23,
+       1.5,
+       60,
+       2.5
+      ],
+      [
+       "w2",
+       -1.23,
+       1.5,
+       60,
+       2.5
+      ],
+      [
+       "w2+0.3",
+       1.33,
+       1.5,
+       120,
+       2.5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "happy",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w2+0.2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w2+0.2"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "grin",
+     "at": "w2+0.2",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "mia",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax is the stingiest kid in town. He's never given anybody anything. Not even a crumb.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     3.8,
+     -0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w15"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w8",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": -20,
+     "at": "w12"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true,
+     "at": "w7"
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "Mia said, please, can I have it back? Poof. Mia was a dog.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -2.0,
+     0.5,
+     -40
+    ],
+    "jax": [
+     2.0,
+     0.5,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      1.26,
+      1.38,
+      2.5
+     ],
+     "yaw": 130,
+     "path": [
+      [
+       0,
+       1.26,
+       1.38,
+       130,
+       2.5
+      ],
+      [
+       5,
+       1.26,
+       1.38,
+       130,
+       2.5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "smug",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "turkey",
+     "id": "dm",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": "mia",
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w11"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w5"
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Jax just laughed.",
+   "set": "park",
+   "place": {
+    "jax": [
+     2.0,
+     0.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      2.39,
+      1.58,
+      2.5
+     ],
+     "yaw": 70,
+     "path": [
+      [
+       0,
+       2.39,
+       1.58,
+       70,
+       2.5
+      ],
+      [
+       3,
+       2.39,
+       1.58,
+       70,
+       2.5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "joy",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      -1.8,
+      1.0,
+      40
+     ],
+     "style": "dog",
+     "scale": 0.9
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And the sun was already going down.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -2.6,
+     1.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      0.8,
+      1.2,
+      20
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -0.8,
+      "y": 1.4,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I offered Jax my controller. He said no.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.9,
+     0.8,
+     -55
+    ],
+    "jax": [
+     2.0,
+     0.5,
+     45
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      3.6,
+      0.6,
+      0.2
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": -25,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 25,
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 0,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I offered my pizza. He ate it and still said no.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.9,
+     0.8,
+     -55
+    ],
+    "jax": [
+     2.0,
+     0.5,
+     45
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      3.6,
+      0.6,
+      0.2
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "give",
+     "to": "jax",
+     "item": "pizza_slice",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w5",
+     "until": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "world_az": true,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "I couldn't beg. Begging would just make me a dog too.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.0,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      2.2,
+      1.6,
+      40
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 2.2,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Mia looked up at me.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.4,
+     0.6,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": 25,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      1.0,
+      1.4,
+      60
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "z_keys": [
+      [
+       "w1",
+       0
+      ],
+      [
+       "w1+0.12",
+       0.45
+      ],
+      [
+       "w1+0.35",
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.0,
+      "y": 1.4,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized. Dogs don't have to ask.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.4,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dm",
+     "at": [
+      2.4,
+      1.7,
+      30
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 2.4,
+      "y": 1.7,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "And I'm the fastest dog in town.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "turkeys": [
+    {
+     "id": "dz",
+     "at": [
+      -13,
+      1.6,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "walk": [
+      [
+       0.0,
+       12,
+       1.6
+      ]
+     ],
+     "speed": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2,
+      "y": 1.6,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I begged too. Please, Jax, can I have it? Poof.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -2.4,
+     0.8,
+     -45
+    ],
+    "jax": [
+     2.0,
+     0.2,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      3.4,
+      0.9,
+      0.2
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "dl5",
+     "at": "w10"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl5",
+     "at": "leo",
+     "style": "dog",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "I zoomed across the park",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "jax": [
+     3.4,
+     -0.6,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      2.6,
+      1.8,
+      0.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl5",
+     "at": [
+      -9,
+      1.8,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "walk": [
+      [
+       0.0,
+       0.9,
+       1.8
+      ]
+     ],
+     "speed": 14
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3.5,
+      "y": 1.8,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "and grabbed it in my mouth.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "jax": [
+     3.4,
+     -0.6,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      2.6,
+      1.8,
+      0.2
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.6,
+       1.8,
+       0,
+       0.2
+      ],
+      [
+       "w1+0.1",
+       2.6,
+       1.8,
+       0,
+       0.2
+      ],
+      [
+       "w1+0.3",
+       2.2,
+       1.8,
+       0,
+       1.1
+      ],
+      [
+       "w2+0.05",
+       2.2,
+       1.8,
+       0,
+       1.1
+      ],
+      [
+       "w2+0.85",
+       10.2,
+       1.8,
+       0,
+       1.1
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl5",
+     "at": [
+      1.0,
+      1.8,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w1"
+     ],
+     "walk": [
+      [
+       "w2",
+       9,
+       1.8
+      ]
+     ],
+     "speed": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.8,
+      "y": 1.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "I dropped it at Mia's paws. Poof. Mia was back.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "mia": [
+     1.5,
+     1.0,
+     35
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      -0.6,
+      1.0,
+      1.1
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -0.6,
+       1.0,
+       0,
+       1.1
+      ],
+      [
+       "w1",
+       -0.6,
+       1.0,
+       0,
+       1.1
+      ],
+      [
+       "w1+0.25",
+       -0.3,
+       1.0,
+       0,
+       0.2
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "unturkey",
+     "id": "dm",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl5",
+     "at": [
+      -1.8,
+      1.0,
+      -90
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "dm",
+     "at": [
+      1.5,
+      1.0,
+      90
+     ],
+     "style": "dog",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Then she slid it back to me. Exactly what I begged for. Poof.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "mia": [
+     1.6,
+     1.0,
+     50
+    ],
+    "leo": [
+     -2.0,
+     1.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      0.3,
+      1.0,
+      0.2
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0.3,
+       1.0,
+       0,
+       0.2
+      ],
+      [
+       "w1",
+       0.3,
+       1.0,
+       0,
+       0.2
+      ],
+      [
+       "w3",
+       -0.8,
+       1.0,
+       0,
+       0.2
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -1.5,
+      1.0
+     ],
+     "face": "happy",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "unturkey",
+     "id": "dl5",
+     "at": "w12"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w12+0.1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dl5",
+     "at": [
+      -2.0,
+      1.0,
+      -70
+     ],
+     "style": "dog",
+     "scale": 0.9,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -1.2,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "Jax begged us not to tell his mom.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     -3.6,
+     1.6,
+     -20
+    ],
+    "mia": [
+     3.6,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": {
+      "arms.swing": 88,
+      "arms.twist": 45,
+      "head.nod": -12,
+      "torso.pitch": 8
+     },
+     "face": "teary",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Poof. I finally got my puppy.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     -3.0,
+     1.6,
+     -25
+    ],
+    "mia": [
+     3.0,
+     1.6,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "turkey",
+     "id": "dj",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dj",
+     "at": "jax",
+     "style": "dog",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w2"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  }
+ ]
+}
