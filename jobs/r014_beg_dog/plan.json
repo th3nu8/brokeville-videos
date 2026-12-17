@@ -208,12 +208,12 @@
    "set": "dining_room",
    "place": {
     "theo": [
-     -1.6,
-     -1.2,
+     -2.4,
+     -1.0,
      -20
     ],
     "mom": [
-     2.6,
+     3.0,
      -1.4,
      30
     ]
@@ -223,7 +223,7 @@
      "prop": "cookie_jar",
      "name": "cookie jar",
      "on": "dining_table",
-     "x": 0.4
+     "x": 0.3
     }
    ],
    "do": [
@@ -285,7 +285,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -15,
      "at": 0
     },
     {
@@ -498,9 +498,15 @@
     },
     {
      "who": "zoe",
+     "do": "turn",
+     "yaw": 5,
+     "at": "w9"
+    },
+    {
+     "who": "zoe",
      "do": "face",
      "face": "joy",
-     "at": "w8"
+     "at": "w9"
     }
    ],
    "turkeys": [
@@ -552,9 +558,8 @@
      "on": "zoe",
      "size": "medium",
      "height": "chest",
-     "az": 30,
-     "world_az": true,
-     "at": "w8"
+     "az": 0,
+     "at": "w9+0.2"
     }
    ]
   },
@@ -1016,12 +1021,12 @@
    "set": "park",
    "place": {
     "mia": [
-     -1.8,
+     -2.4,
      0.5,
      -30
     ],
     "jax": [
-     1.9,
+     2.5,
      0.5,
      30
     ]
@@ -1031,7 +1036,7 @@
      "prop": "skateboard",
      "name": "skateboard",
      "pos": [
-      -1.23,
+      -1.83,
       1.5,
       2.5
      ],
@@ -1039,21 +1044,21 @@
      "path": [
       [
        0,
-       -1.23,
+       -1.83,
        1.5,
        60,
        2.5
       ],
       [
        "w2",
-       -1.23,
+       -1.83,
        1.5,
        60,
        2.5
       ],
       [
        "w2+0.3",
-       1.33,
+       1.93,
        1.5,
        120,
        2.5
@@ -1449,7 +1454,7 @@
     "leo": [
      -1.9,
      0.8,
-     -55
+     -35
     ],
     "jax": [
      2.0,
@@ -1478,9 +1483,14 @@
     },
     {
      "who": "leo",
-     "do": "face",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -4
+     },
      "face": "worried",
-     "at": 0
+     "at": 0.05,
+     "keep": true
     },
     {
      "who": "jax",
@@ -1518,7 +1528,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": 10,
      "at": 0
     },
     {
@@ -1582,6 +1592,12 @@
     },
     {
      "who": "jax",
+     "do": "turn",
+     "yaw": 15,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
      "do": "face",
      "face": "smug",
      "at": "w9"
@@ -1609,9 +1625,8 @@
      "on": "jax",
      "size": "medium",
      "height": "chest",
-     "az": 30,
-     "world_az": true,
-     "at": "w4"
+     "az": 0,
+     "at": "w5+0.2"
     }
    ]
   },
