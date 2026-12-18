@@ -1110,7 +1110,7 @@
     "jax": [
      -4.6,
      -2.4,
-     -60
+     -25
     ]
    },
    "props": [
@@ -1129,8 +1129,8 @@
      "who": "jax",
      "do": "walk",
      "to": [
-      0.5,
-      0.5
+      -2.6,
+      2.4
      ],
      "at": "w1"
     },
@@ -1165,8 +1165,9 @@
      ],
      "size": "wide",
      "height": "chest",
-     "az": 10,
-     "at": 0
+     "az": 0,
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "jax",
@@ -2204,7 +2205,7 @@
       1.55
      ],
      "show": "w2",
-     "hide": "w8"
+     "hide": "w7"
     }
    ],
    "do": [
@@ -2232,7 +2233,7 @@
     },
     {
      "who": "jax",
-     "do": "walk",
+     "do": "scurry",
      "to": [
       -7.2,
       -3.4
@@ -2249,12 +2250,21 @@
      "who": "jax",
      "do": "hold",
      "item": "cookie",
-     "at": "w8"
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -6.2,
+      -0.2
+     ],
+     "at": "w7+0.1"
     },
     {
      "who": "jax",
      "do": "eat",
-     "at": "w8+0.1",
+     "at": "w9",
      "until": "w10"
     },
     {
@@ -2330,11 +2340,15 @@
      "at": "w6"
     },
     {
-     "on": "jax",
+     "on": [
+      "jax",
+      "leo"
+     ],
      "size": "wide",
-     "height": "ground",
+     "height": "chest",
      "az": 0,
-     "at": "w10"
+     "at": "w10",
+     "world_az": true
     }
    ]
   }
