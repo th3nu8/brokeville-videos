@@ -1,0 +1,2342 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "dad": "dad",
+  "ben": "ben",
+  "kai": "kai",
+  "zoe": "zoe",
+  "theo": "theo",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "text": "In this town, steal someone's food and you float away forever.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     15
+    ],
+    "kai": [
+     -5.2,
+     0.6,
+     -55
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0,
+     "until": 0.4
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": 0.21
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": 0.25
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 5.6,
+     "dur": 0.7,
+     "at": 0.5
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0.6,
+     "height": 1.6,
+     "at": 0.45
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "angry",
+     "at": 0.45
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "face": "angry",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 9.6,
+     "dur": 1.0,
+     "at": "w8"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "terror",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.25,
+     0.7
+    ],
+    [
+     "rise",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -55,
+     "at": 0,
+     "punch": 0.3
+    },
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3",
+     "world_az": true
+    },
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 10,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "One stolen bite, and you puff up like a balloon.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     1.0,
+     0
+    ],
+    "theo": [
+     4.4,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 3.6,
+     "dur": 0.35,
+     "at": "w5-0.04"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 55,
+     "at": "w4",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "A kid grabbed his sister's pizza. He's been bobbing over his house all week.",
+   "set": "driveway",
+   "place": {
+    "theo": [
+     0.8,
+     1.0,
+     10
+    ],
+    "lily": [
+     -2.6,
+     0.6,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": "w5-0.04"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "h": 11.6,
+     "dur": 1.2,
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "xy": [
+      0.5,
+      1.0
+     ],
+     "face": "angry",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "theo",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Dad snuck one cookie from the jar. He floated right out of the kitchen.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -1.0,
+     -1.0,
+     -10
+    ],
+    "mom": [
+     4.0,
+     -1.4,
+     35
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -1.2
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": "w3",
+     "until": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": "w6-0.04"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "h": 7.1,
+     "dur": 1.0,
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.7
+    ],
+    [
+     "rise",
+     "w8",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dad",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "at": "w5"
+    },
+    {
+     "on": "dad",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Still a balloon at sunset? The wind takes you. Forever.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "kai": [
+     -7,
+     -2,
+     -70,
+     2.6
+    ]
+   },
+   "flying": {
+    "kai": 10.6
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      9,
+      -3
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 16.6,
+     "dur": 1.4,
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "kai",
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": "w5",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm the worst cook in town.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "dining_table",
+     "x": 2.4
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I bake broccoli cookies.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "dining_table",
+     "x": 2.4
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "Nobody eats them. Not my mom. Not my dad.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -3.2,
+     -1.0,
+     -35
+    ],
+    "mom": [
+     0.8,
+     -1.2,
+     15
+    ],
+    "dad": [
+     4.6,
+     -1.2,
+     35
+    ]
+   },
+   "not_shown": {
+    "eats": "nobody eats them: the joke is that they refuse"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -25,
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "pain",
+     "at": "w6"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -25,
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3"
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Not even the pigeons.",
+   "set": "park",
+   "place": {
+    "leo": [
+     4.0,
+     2.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie",
+     "name": "broccoli cookie",
+     "pos": [
+      0,
+      1.0,
+      0.05
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "p1",
+     "at": [
+      -1.3,
+      1.6,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1"
+     ],
+     "walk": [
+      [
+       "w2+0.2",
+       -6,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "at": [
+      1.1,
+      0.2,
+      -110
+     ],
+     "style": "pigeon",
+     "scale": 0.35,
+     "pecks": [
+      "w1+0.2"
+     ],
+     "walk": [
+      [
+       "w2+0.3",
+       5,
+       -4
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "But here's the secret rule.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      0,
+      12
+     ],
+     "face": "smug",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "text": "Food someone gives you does the opposite. One bite, and you sink right back down.",
+   "set": "baseplate",
+   "place": {
+    "zoe": [
+     1.8,
+     2.0,
+     35,
+     2.6
+    ],
+    "kai": [
+     -2.2,
+     0.0,
+     -60
+    ]
+   },
+   "flying": {
+    "zoe": 3.2
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "give",
+     "to": "zoe",
+     "item": "cookie",
+     "at": "w2+0.1",
+     "until": "w10"
+    },
+    {
+     "who": "zoe",
+     "do": "turn",
+     "yaw": 15,
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": "w7",
+     "until": "w10"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 0.0,
+     "dur": 0.55,
+     "at": "w11"
+    },
+    {
+     "who": "zoe",
+     "do": "land",
+     "dur": 0.55,
+     "at": "w11"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w12"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     "w11",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "That's how Mom got Dad down. One cookie. Not mine.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     1.6,
+     1.0,
+     35,
+     2.6
+    ],
+    "mom": [
+     -2.0,
+     1.0,
+     -35
+    ],
+    "leo": [
+     5.5,
+     3.0,
+     40
+    ]
+   },
+   "flying": {
+    "dad": 3.3
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6+0.1-0.35"
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w6+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": "w7"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "to": 0.0,
+     "dur": 0.5,
+     "at": "w7+0.4"
+    },
+    {
+     "who": "dad",
+     "do": "land",
+     "dur": 0.5,
+     "at": "w7+0.4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "sus",
+     "at": "w8",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia never steals anything.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -2.2,
+     1.0,
+     -15
+    ],
+    "leo": [
+     2.2,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Then Jax left a pizza slice on a bench. A trap.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -4.6,
+     -2.4,
+     -60
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -6.0,
+      -4.4,
+      1.55
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      0.5,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": -20,
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "jax",
+      "prop:pizza"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Mia was starving. One bite. Puff.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -5.4,
+     -2.2,
+     10
+    ],
+    "jax": [
+     3.0,
+     0.8,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w3",
+     "until": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": "w5-0.04"
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 55,
+     "at": "w4",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "She floated up over the park. Jax laughed and ate the rest.",
+   "set": "park",
+   "place": {
+    "mia": [
+     -5.4,
+     -2.2,
+     10,
+     2.6
+    ],
+    "jax": [
+     3.0,
+     0.8,
+     45
+    ]
+   },
+   "flying": {
+    "mia": 3.4000000000000004
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 10.6,
+     "dur": 1.3,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "He does this every week.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ],
+    "theo": [
+     -7,
+     -7,
+     20,
+     2.6
+    ],
+    "kai": [
+     6.5,
+     -9,
+     -20,
+     2.6
+    ]
+   },
+   "flying": {
+    "theo": 11.6,
+    "kai": 14.6
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And the sun was going down.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "mia": [
+     0,
+     -2,
+     0,
+     2.6
+    ]
+   },
+   "flying": {
+    "mia": 11.6
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I jumped. Too short. I jumped higher. Still too short.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "mia": [
+     -0.5,
+     -2.5,
+     0,
+     2.6
+    ],
+    "leo": [
+     0.5,
+     1.2,
+     0
+    ]
+   },
+   "flying": {
+    "mia": 11.6
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 2.5,
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 4.0,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "cry",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I begged kids to give her food. Nobody could reach her. She kept going up.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -3.5,
+     1.2,
+     -25
+    ],
+    "zoe": [
+     0.6,
+     1.0,
+     -10
+    ],
+    "ben": [
+     4.8,
+     0.6,
+     35
+    ],
+    "mia": [
+     0,
+     -4,
+     0,
+     2.6
+    ]
+   },
+   "flying": {
+    "mia": 11.6
+   },
+   "not_shown": {
+    "give": "nobody could give it to her: she is out of reach"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      0,
+      -4
+     ],
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "nod": -30,
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 14.6,
+     "dur": 1.2,
+     "at": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w11",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": [
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    },
+    {
+     "on": "mia",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "So I snatched the last bite out of Jax's hand. Puff. I shot straight up.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -4.2,
+     1.8,
+     -80
+    ],
+    "jax": [
+     2.1,
+     0.2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -1.3,
+      2.9
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3-0.3"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": "w3",
+     "until": "w9"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -35,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w5",
+     "until": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": "w10-0.04"
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 11.6,
+     "dur": 0.9,
+     "at": "w12"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10",
+     0.8
+    ],
+    [
+     "rise",
+     "w12",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "leo",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4",
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "Mia was crying by the treetops. The wind was pulling her away.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "mia": [
+     1.2,
+     -3,
+     -20,
+     2.6
+    ],
+    "leo": [
+     -6,
+     -5,
+     -60,
+     2.6
+    ]
+   },
+   "flying": {
+    "mia": 12.6,
+    "leo": 11.6
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "fly",
+     "h": 14.1,
+     "dur": 1.2,
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      -2.2,
+      -3.0
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 13.1,
+     "dur": 1.2,
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -30,
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized. Up here, you'll eat anything.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -1.5,
+     -2,
+     20,
+     2.6
+    ]
+   },
+   "flying": {
+    "leo": 12.6
+   },
+   "not_shown": {
+    "eat": "the realization; she eats in the next beat"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "I gave her a broccoli cookie. She ate half and gave me the rest.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -2.1,
+     -2,
+     -40,
+     2.6
+    ],
+    "mia": [
+     2.1,
+     -2,
+     40,
+     2.6
+    ]
+   },
+   "flying": {
+    "leo": 12.6,
+    "mia": 12.6
+   },
+   "not_shown": {
+    "gave": "hand-off mid-air: the cookie passes from hand to hand without the turn-to-face move"
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w1+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1+0.2-0.35"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w1+0.2",
+     "until": "w10+0.2"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w7",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w10+0.2-0.35"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w10+0.2"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "Thud. We dropped into the grass together.",
+   "set": "park",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     -2.6,
+     1.0,
+     20
+    ],
+    "mia": [
+     2.6,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "height": 6.0,
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "drop",
+     "height": 6.0,
+     "at": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "get_up",
+     "at": "w3+0.15"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "kick": 0.3
+    },
+    {
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Now Jax won't touch my cookies.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.4,
+     1.0,
+     -40
+    ],
+    "jax": [
+     2.0,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "backwards",
+     "dist": 2.5,
+     "dur": 1.0,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "So I left one on a bench. He stole it. Bye, Jax.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -4.4,
+     -2.0,
+     10
+    ],
+    "jax": [
+     -9.0,
+     -7.5,
+     -25
+    ],
+    "mia": [
+     5.8,
+     2.6,
+     30
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie",
+     "name": "cookie",
+     "pos": [
+      -6.0,
+      -4.4,
+      1.55
+     ],
+     "show": "w2",
+     "hide": "w8"
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      2.0,
+      2.0
+     ],
+     "at": "w2+0.2"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      -7.2,
+      -3.4
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": "w8+0.1",
+     "until": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 3.4000000000000004,
+     "dur": 0.35,
+     "at": "w10-0.04"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 8.6,
+     "dur": 0.8,
+     "at": "w10+0.35"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 40,
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w10+0.1",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    },
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w10"
+    }
+   ]
+  }
+ ]
+}
