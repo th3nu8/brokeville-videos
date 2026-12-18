@@ -1,0 +1,15 @@
+{
+ "video": "videos/r015_balloon_bite.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 23.28,
+ "max_shard_sec": 1926.8,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-18 19:02:25 UTC"
+}
