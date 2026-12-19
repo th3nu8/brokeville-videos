@@ -1,3 +1,13 @@
+## Performance (rewritten by every run, step 1a)
+
+As of 2026-12-18 (TikTok views; Metricool returned no YouTube numbers):
+- **Top 3:** r002 Don't Get Picked LAST, 1,098 (school moment everyone knows + turns into a pigeon); r004 Don't Fake
+  SICK, 903 (relatable + turns into a bug); r001 Don't Compliment MIA, 664 (floats away).
+- **Bottom 3:** r012 Don't Get HIT, 277 (falls asleep: nothing to see); r011 Stop Copying ME, 282 (follows in a line:
+  abstract); r010 Don't Hide Too WELL, 429 (vanishes: invisible).
+- **Also:** every video used the same story shape and the same "Don't ___ 😱" title; views slid from about 600 to
+  about 280 over the last week.
+
 # Leo's Town (current format, from 2026-11-30)
 
 | # | Date | Title | Premise | Hook action | Video | Metricool post |

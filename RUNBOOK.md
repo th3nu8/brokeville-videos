@@ -49,17 +49,76 @@ pip `bpy` module. The engine's own docs are your reference. Read them before sta
 - the docstring at the top of `~/tse/bounce/tools/plan_story.py` (plan.json format), plus `~/tse/examples/demo/plan.json`
 - `~/bv/jobs/r001_compliment_float/plan.json`: a full 64 s plan that passed every check
 
-## 1. Idea + script
+## 1. Idea + script (read this whole section; it's where views are won or lost)
 
-1. Read the **Leo's Town** table in `episodes.md`. Don't repeat a premise or a hook action.
-2. Use the town-story-scripts skill: brainstorm 30, drop the obvious ones, and score the top 3 (write one at 15+/22).
-   It has to be animatable **today** with existing sets, props and verbs (STORY_PIPELINE). Don't build new sets in a
-   scheduled run.
-3. Script: it starts with "In this town,". The first sentence is 12 words or fewer, with the rule AND its consequence.
-   Plant the loophole by about 30 s, have Leo on the losing end, put someone he loves in danger by about 40 s, and end
-   on a callback, never a moral. Aim for **255–285 words** (the voice step fits it to 64 s).
-4. Folder name: `r<NNN>_<slug>` (lowercase, underscores, next number). Write `jobs/<name>/script.txt` (one paragraph)
-   and `jobs/<name>/plan.json` (one beat per sentence or short group; beat texts joined with spaces must equal the script).
+### 1a. Learn from the numbers first (about 3 minutes)
+
+Call Metricool `getAnalyticsDataByMetrics` (brandId `8340054`, from the first Leo's Town day 2026-11-30 to today)
+with TikTok metrics `["TKPO01","TKPO05","TKPO07","TKPO08","TKPO10","TKPO13","TKPO15"]`. YouTube
+`["YTVP01","YTVP17","YTVP06","YTVP08"]` too, when it returns numbers. Ignore videos under 3 days old because they're
+still growing. Rewrite the **Performance** section at the top of `episodes.md`: the top 3 and bottom 3 videos by views,
+each with one line on why (premise type, transformation, story shape), plus anything new you notice. **Copy what the
+top 3 have in common; avoid what the bottom 3 share.** As of 2026-12-18 the lesson was:
+- **Winners:** an everyday kid moment everyone has lived (getting picked last, faking sick, being complimented) plus
+  a **visible, funny body change** (pigeon 1,098 views, bug 903, floating 664).
+- **Losers:** abstract or invisible consequences (falling asleep 277, following someone in a line 282, vanishing 429),
+  plus the same story shape every day.
+
+### 1b. Pick the premise (score it before writing)
+
+Brainstorm 30 rules (town-story-scripts skill), then **score the top 5 out of 10** and only write one that scores 8+:
+- **+3 relatable trigger:** something nearly every kid does every week (school, lunch, siblings, chores, bedtime,
+  phones and games, parents, pets, homework, birthdays, sports). Not a rare situation.
+- **+3 visible transformation:** the rule-breaker turns into an animal, object, food, giant or tiny person, a color, or
+  floats or flies. The change happens on screen and gets worse in stages. Never "falls asleep", "vanishes",
+  "follows someone" or "is stuck", or anything the camera can't show changing.
+- **+2 "wait, what happens if...?":** viewers instantly imagine breaking the rule themselves, and could argue a loophole
+  in the comments.
+- **+2 animatable today** with existing sets, props and verbs (STORY_PIPELINE). Don't build new sets in a scheduled run.
+
+Don't repeat a premise, a transformation used in the last 10 videos, or a hook action (check the Leo's Town table).
+
+### 1c. Story shape: rotate, never the same shape twice in a row
+
+The old shape ("Leo is the worst at X, Mia is in danger, Leo's flaw saves her") ran 15 times in a row and views fell.
+Pick one of these, and log which one in the table's Premise column as `[shape A]` etc.:
+- **A, Leo breaks it:** Leo breaks the rule by accident in the first 5 s and spends the video trying to undo it.
+- **B, backfire:** Jax tries to use the rule to get ahead or bully someone, and it backfires on him in a big, funny way.
+- **C, the reason:** everyone obeys a weird rule; Leo finds out *why* it exists, and the last line reveals it as a twist.
+- **D, escalation:** a whole crowd breaks it (a class, a party, the whole school) and chaos spreads. Show counts
+  ("by lunch, 40 pigeons").
+- **E, Part 1 (at most once a week):** end on a real cliffhanger ("...and that's when my mom walked in. Part 2
+  tomorrow."). The next run must make Part 2 (`[shape E2]`), titled "... (Part 2)", which opens with a one-line recap.
+Mia is the one in danger **at most 2 days in 5**. Leo isn't always "the worst at X" either. Vary the characters.
+
+### 1d. Script rules
+
+- **First frame and first sentence = the payoff of the rule.** The video opens on the transformation already
+  happening (a kid mid-poof into a pigeon), never a wide establishing shot or a calm walk. The first sentence starts
+  "In this town," and has the rule AND its consequence in **10 words or fewer**.
+- **By 3 s** the viewer must know the rule, see it, and see that it's about to happen to someone.
+- **Something visibly changes every 2–3 s.** Every beat moves the story; cut any line that only describes.
+- **Escalate with specific numbers and stakes** ("three bites and you float away", "the sun sets in one minute").
+- **Plant the loophole by ~30 s**, so the clever ending feels fair.
+- **Last line = a loop.** End on a short line that flows back into the opening rule, so the replay feels continuous
+  (end on "...which is why, in this town," or a callback that repeats the first sentence's key word). Never end on a
+  moral or a "thanks for watching".
+- **Aim for 255–285 words** (the voice step fits it to 64 s).
+
+### 1e. Title and caption (decide them now, while the idea is fresh)
+
+- **Title:** 3–6 words that tease the transformation or the twist, with one CAPS word and no "Don't ___" template.
+  Use at most one "Don't" title in any 5 days. Good: "My Brother Turned Into a PIGEON", "Why We Can't Say BORED",
+  "The Whole School Became BALLOONS". Then add ` #roblox #shorts`.
+- **Caption (TikTok and the post text):** the first sentence of the script, then a question that gets comments
+  ("Would you survive this town? 👇" / "What rule should my town have next?"), then
+  `#roblox #robloxstory #inthistown #leostown`.
+
+### 1f. Files
+
+Folder name: `r<NNN>_<slug>` (lowercase, underscores, next number). Write `jobs/<name>/script.txt` (one paragraph)
+and `jobs/<name>/plan.json` (one beat per sentence or short group; beat texts joined with spaces must equal the
+script). In plan.json, **beat 1's first shot must be a close or medium shot of the transformation**, not a wide one.
 
 ## 2. Voice on GitHub (staging needs its word timings) (about 2 minutes)
 
@@ -150,8 +209,8 @@ again.** Log the video as spare instead.
 - **date:** today **17:00 America/Chicago**. If that's already past, use now + 15 minutes.
 - **media:** `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/$N.mp4` (check it returns 200 with `curl -sI`).
 - **providers:** `[{"network":"youtube"}, {"network":"tiktok"}]`.
-- **text:** the first sentence of the script, plus a one-line tease, plus `#roblox #robloxstory #shorts #inthistown #leostown`.
-- **youtubeData:** `{"title": "<2–5 word title, at most one word in CAPS> 😱 #roblox #shorts" (≤100 chars), "type": "short", "privacy": "public", "madeForKids": false, "category": "ENTERTAINMENT", "isAiGeneratedContent": false, "tags": ["roblox", "roblox story", "in this town", "leos town", ...]}`.
+- **text:** the caption from step 1e.
+- **youtubeData:** `{"title": "<the title from step 1e> #roblox #shorts" (≤100 chars), "type": "short", "privacy": "public", "madeForKids": false, "category": "ENTERTAINMENT", "isAiGeneratedContent": false, "tags": ["roblox", "roblox story", "in this town", "leos town", ...]}`.
 - **tiktokData:** `{"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<same title> #roblox", "disableComment": false, "disableDuet": false, "disableStitch": false, "autoAddMusic": false, "isAigc": true, "commercialContentThirdParty": false, "commercialContentOwnBrand": false}`.
 
 If Metricool refuses (for example the free plan's 20 posts a month), keep the video and report the exact error.
