@@ -207,6 +207,10 @@ again.** Log the video as spare instead.
 
 `createScheduledPost`, blogId `8340054`:
 - **date:** today **17:00 America/Chicago**. If that's already past, use now + 15 minutes.
+  Why 17:00: YouTube Studio's "When your viewers are on" (last 28 days, checked 2026-12-18) peaks **5–8 PM Chicago
+  every day**. The brightest hours are 5–7 PM, strongest on Tue and Fri. Posting at 5 PM puts the first, most important
+  hours inside that peak. If the run is late, posting any time up to **7:30 PM** is still fine. After 8 PM, schedule
+  it for **5 PM the next day** instead, unless that day already has a post (then post now).
 - **media:** `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/$N.mp4` (check it returns 200 with `curl -sI`).
 - **providers:** `[{"network":"youtube"}, {"network":"tiktok"}]`.
 - **text:** the caption from step 1e.
