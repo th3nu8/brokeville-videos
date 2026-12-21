@@ -1,0 +1,2327 @@
+{
+ "cast": {
+  "leo": "red",
+  "tess": "tess",
+  "mom": "mom",
+  "dad": "dad",
+  "grandma": "grandma",
+  "fogg": "fogg",
+  "principal": "principal",
+  "kai": "kai",
+  "zoe": "zoe",
+  "ben": "ben",
+  "nora": "nora",
+  "theo": "theo",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "text": "In this town, bug someone and you become a bug.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -5.5,
+     0.5,
+     -90
+    ],
+    "zoe": [
+     2.0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      2.0,
+      0.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "furious"
+    },
+    {
+     "who": "kai",
+     "do": "bug",
+     "at": "w5",
+     "to": 3
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w6",
+     "h": 1.4,
+     "dur": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "at": "w9",
+     "id": "hk"
+    }
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": 0,
+     "follow": true,
+     "punch": 0.3
+    },
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "bugs": {
+    "kai": 2
+   },
+   "turkeys": [
+    {
+     "id": "hk",
+     "at": "kai",
+     "style": "beetle:#eab308",
+     "scale": 0.8,
+     "z_keys": [
+      [
+       "w9",
+       1.4
+      ],
+      [
+       "w9+0.3",
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Every time they say stop bugging me, it gets worse.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -2.2,
+     1.0,
+     40
+    ],
+    "nora": [
+     2.2,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "point",
+     "at": 0.1,
+     "xy": [
+      2.2,
+      1.0
+     ],
+     "face": "grin"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "furious"
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w7",
+     "to": 1,
+     "dur": 0.7
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Spots. Antennae. Then wings.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w1",
+     "to": 2
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "bug",
+     "at": "w3",
+     "to": 3
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w3+0.1",
+     "h": 1.0,
+     "dur": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "ben": 1
+   }
+  },
+  {
+   "text": "At sunset, anyone with wings turns into a real bug. Forever.",
+   "set": "park",
+   "place": {
+    "ben": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "at": "w7",
+     "id": "bb"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "ben": 3
+   },
+   "flying": {
+    "ben": 1.5
+   },
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "bb",
+     "at": "ben",
+     "style": "beetle:#f97316",
+     "scale": 0.8,
+     "z_keys": [
+      [
+       "w7",
+       1.5
+      ],
+      [
+       "w7+0.3",
+       0
+      ]
+     ],
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Our mailman knocked three times. He's a beetle now.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag"
+    },
+    {
+     "who": "fogg",
+     "do": "loop",
+     "at": "w2",
+     "kind": "swat",
+     "until": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "fogg",
+     "do": "turkey",
+     "at": "w6",
+     "id": "mb"
+    }
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "fogg",
+     "show": "w3",
+     "z": 6.6
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "at": "fogg",
+     "style": "beetle:#2563eb",
+     "scale": 0.85,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Our principal said it to the fifth grade three times. Forty ladybugs.",
+   "set": "school_front",
+   "place": {
+    "principal": [
+     -6,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      10,
+      0.5
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 11,
+      "y": 0.9,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w10"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "lb0",
+     "at": [
+      6.0,
+      -1.5,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb1",
+     "at": [
+      8.6,
+      -1.5,
+      -30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb2",
+     "at": [
+      11.2,
+      -1.5,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb3",
+     "at": [
+      13.8,
+      -1.5,
+      -30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb4",
+     "at": [
+      16.4,
+      -1.5,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb5",
+     "at": [
+      6.0,
+      0.8999999999999999,
+      -30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb6",
+     "at": [
+      8.6,
+      0.8999999999999999,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb7",
+     "at": [
+      11.2,
+      0.8999999999999999,
+      -30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb8",
+     "at": [
+      13.8,
+      0.8999999999999999,
+      30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb9",
+     "at": [
+      16.4,
+      0.8999999999999999,
+      -30
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I ask a lot of questions.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "leo",
+     "show": "w6",
+     "z": 7.0
+    }
+   ]
+  },
+  {
+   "text": "This morning I asked my sister Tess eleven of them before breakfast.",
+   "set": "dining_room",
+   "place": {
+    "tess": [
+     0,
+     -10,
+     0
+    ],
+    "leo": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "face": "talk"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w8",
+     "pose": "facepalm",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "tess",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "breakfast",
+     "on": "dining_table",
+     "x": 0,
+     "y": -5.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "over": "leo",
+     "show": "w7",
+     "z": 8.8
+    }
+   ]
+  },
+  {
+   "text": "She yelled, stop bugging me!",
+   "set": "dining_room",
+   "place": {
+    "tess": [
+     0,
+     -10,
+     0
+    ],
+    "leo": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "bowl",
+     "on": "dining_table",
+     "x": 0,
+     "y": -5.0
+    }
+   ]
+  },
+  {
+   "text": "Green spots crawled up my arm.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": 0.1,
+     "to": 0.6,
+     "dur": 1.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said sorry. Sorry doesn't count. The spots reached my neck.",
+   "set": "dining_room",
+   "place": {
+    "tess": [
+     0,
+     -10,
+     0
+    ],
+    "leo": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "chair4"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "teary"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w7",
+     "to": 1,
+     "dur": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 0.6
+   }
+  },
+  {
+   "text": "The only way back? Someone has to ask you to bug them.",
+   "set": "park",
+   "place": {
+    "theo": [
+     2.4,
+     1.0,
+     -40
+    ],
+    "lily": [
+     -2.4,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "cure",
+     "at": "w10"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w10+0.2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w10"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "bugs": {
+    "theo": 1
+   }
+  },
+  {
+   "text": "Nobody ever asks that.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 1
+   }
+  },
+  {
+   "text": "Except Grandma. Every phone call, she says, come over and bug me!",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w7",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Grandma lives across town.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      30,
+      -20
+     ],
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "bugs": {
+    "leo": 1
+   },
+   "not_shown": {
+    "grandma": "Leo points across town toward her house"
+   }
+  },
+  {
+   "text": "So I asked Mom for a ride. Then I asked again. And again.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.3,
+     1.0,
+     40
+    ],
+    "mom": [
+     2.3,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "mug"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.3,
+      1.0
+     ],
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w9",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w11",
+     "xy": [
+      2.3,
+      1.0
+     ],
+     "face": "talk"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w11",
+     "pose": "facepalm",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w8"
+    },
+    {
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 1
+   },
+   "not_shown": {
+    "ride": "he only asks for a ride; Mom says no"
+   }
+  },
+  {
+   "text": "Stop bugging me! Antennae popped out of my head.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.3,
+     1.0,
+     40
+    ],
+    "mom": [
+     2.3,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w4",
+     "to": 2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 1
+   }
+  },
+  {
+   "text": "The sun was already going down. I'd never make it on foot.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -6,
+     2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      2,
+      2.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_head",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w5",
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 2
+   },
+   "look": "dusk"
+  },
+  {
+   "text": "That's when I looked at Dad.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": -40
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "think",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 2
+   }
+  },
+  {
+   "text": "He was playing video games. I asked for a turn. Five times.",
+   "set": "bedroom",
+   "place": {
+    "dad": [
+     -1.5,
+     -0.5,
+     15
+    ],
+    "leo": [
+     2.5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -1.5,
+      -0.5
+     ],
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w8",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "video games",
+     "pos": [
+      2.0,
+      -5.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "over": "leo",
+     "show": "w9",
+     "z": 6.6
+    }
+   ],
+   "bugs": {
+    "leo": 2
+   }
+  },
+  {
+   "text": "Stop bugging me! Wings.",
+   "set": "bedroom",
+   "place": {
+    "dad": [
+     -1.5,
+     -0.5,
+     15
+    ],
+    "leo": [
+     2.5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": "w3",
+     "to": 3
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 2
+   }
+  },
+  {
+   "text": "Exactly what I needed.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "flex_r",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2",
+     "h": 1.2,
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   }
+  },
+  {
+   "text": "I buzzed off the driveway and over the whole town.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w1",
+     "h": 10,
+     "dur": 1.6
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 0.8
+   },
+   "look": "dusk",
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I flew over the park and waved at forty ladybugs.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -12,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8,
+      1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 3.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 6
+   },
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "lb0",
+     "at": [
+      -8.0,
+      2.0,
+      40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb1",
+     "at": [
+      -4.8,
+      2.0,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb2",
+     "at": [
+      -1.5999999999999996,
+      2.0,
+      40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb3",
+     "at": [
+      1.6000000000000014,
+      2.0,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb4",
+     "at": [
+      4.800000000000001,
+      2.0,
+      40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb5",
+     "at": [
+      8.0,
+      2.0,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb6",
+     "at": [
+      -8.0,
+      4.6,
+      40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb7",
+     "at": [
+      -4.8,
+      4.6,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb8",
+     "at": [
+      -1.5999999999999996,
+      4.6,
+      40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    },
+    {
+     "id": "lb9",
+     "at": [
+      1.6000000000000014,
+      4.6,
+      -40
+     ],
+     "style": "ladybug",
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Grandma was on her porch.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": "w2",
+     "nod": -20
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "The sun was touching the rooftops.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -12,
+     2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      2.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 7
+   },
+   "look": "dusk"
+  },
+  {
+   "text": "I yelled, Grandma, it's me!",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 4
+   },
+   "look": "dusk"
+  },
+  {
+   "text": "She smiled and said, come here and bug me.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Poof. No spots. No antennae. No wings.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "cure",
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "tada",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bugs": {
+    "leo": 3
+   },
+   "flying": {
+    "leo": 2.0
+   },
+   "look": "dusk",
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I landed right in her hug.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     1.0,
+     60
+    ],
+    "grandma": [
+     1.6,
+     1.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "land",
+     "at": 0,
+     "dur": 0.4
+    },
+    {
+     "who": "grandma",
+     "do": "hug",
+     "at": "w3",
+     "to": "leo",
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "leo": 1.2
+   },
+   "look": "dusk"
+  },
+  {
+   "text": "Now Tess wants to visit too. She asked me eleven times.",
+   "set": "dining_room",
+   "place": {
+    "tess": [
+     -2.3,
+     -1.0,
+     40
+    ],
+    "leo": [
+     2.3,
+     -1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      2.3,
+      -1.0
+     ],
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w4"
+    },
+    {
+     "on": "tess",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "over": "tess",
+     "show": "w9",
+     "z": 6.6
+    }
+   ]
+  },
+  {
+   "text": "So I told her, stop bugging me.",
+   "set": "dining_room",
+   "place": {
+    "tess": [
+     -2.3,
+     -1.0,
+     40
+    ],
+    "leo": [
+     2.3,
+     -1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2.3,
+      -1.0
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "bug",
+     "at": "w5",
+     "to": 1,
+     "dur": 0.7
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
