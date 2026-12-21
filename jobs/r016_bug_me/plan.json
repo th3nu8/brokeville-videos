@@ -664,7 +664,7 @@
    ]
   },
   {
-   "text": "This morning I asked my sister Tess eleven of them before breakfast.",
+   "text": "I asked my sister Tess eleven before breakfast.",
    "set": "dining_room",
    "place": {
     "tess": [
@@ -694,20 +694,20 @@
     {
      "who": "leo",
      "do": "pose",
-     "at": "w3",
+     "at": "w1",
      "pose": "point",
      "face": "talk"
     },
     {
      "who": "tess",
      "do": "face",
-     "at": "w5",
+     "at": "w3",
      "face": "sus"
     },
     {
      "who": "tess",
      "do": "pose",
-     "at": "w8",
+     "at": "w6",
      "pose": "facepalm",
      "face": "angry"
     }
@@ -729,7 +729,7 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w7"
+     "at": "w4"
     }
    ],
    "life": [
@@ -749,7 +749,7 @@
     {
      "text": "11",
      "over": "leo",
-     "show": "w7",
+     "show": "w5",
      "z": 8.8
     }
    ]
@@ -1322,7 +1322,7 @@
    }
   },
   {
-   "text": "The sun was already going down. I'd never make it on foot.",
+   "text": "The sun was going down. I'd never make it on foot.",
    "set": "driveway",
    "place": {
     "leo": [
@@ -1350,7 +1350,7 @@
     {
      "who": "leo",
      "do": "pose",
-     "at": "w10",
+     "at": "w9",
      "pose": "hands_on_head",
      "face": "sad"
     }
@@ -1641,7 +1641,7 @@
    }
   },
   {
-   "text": "I buzzed off the driveway and over the whole town.",
+   "text": "I buzzed off the driveway and over the town.",
    "set": "driveway",
    "place": {
     "leo": [
@@ -2004,7 +2004,7 @@
    "look": "dusk"
   },
   {
-   "text": "She smiled and said, come here and bug me.",
+   "text": "She smiled. Come here and bug me.",
    "set": "driveway",
    "place": {
     "grandma": [
@@ -2023,13 +2023,13 @@
     {
      "who": "grandma",
      "do": "wave",
-     "at": "w4",
+     "at": "w2",
      "face": "joy"
     },
     {
      "who": "grandma",
      "do": "pose",
-     "at": "w6",
+     "at": "w4",
      "pose": "hold_forward",
      "face": "love"
     }
@@ -2047,7 +2047,7 @@
      "size": "close",
      "height": "chest",
      "az": 15,
-     "at": "w4"
+     "at": "w2"
     }
    ],
    "life": [
@@ -2186,7 +2186,7 @@
    "look": "dusk"
   },
   {
-   "text": "Now Tess wants to visit too. She asked me eleven times.",
+   "text": "Now Tess wants to visit too. She asked eleven times.",
    "set": "dining_room",
    "place": {
     "tess": [
@@ -2218,7 +2218,7 @@
     {
      "who": "tess",
      "do": "point",
-     "at": "w7",
+     "at": "w6",
      "xy": [
       2.3,
       -1.0
@@ -2246,7 +2246,7 @@
      "size": "medium",
      "height": "chest",
      "az": -15,
-     "at": "w9"
+     "at": "w8"
     }
    ],
    "life": [
@@ -2257,7 +2257,7 @@
     {
      "text": "11",
      "over": "tess",
-     "show": "w9",
+     "show": "w8",
      "z": 6.6
     }
    ]
