@@ -25,7 +25,7 @@
      -90
     ],
     "zoe": [
-     2.0,
+     3.2,
      0.5,
      60
     ]
@@ -36,7 +36,7 @@
      "do": "run",
      "at": 0,
      "to": [
-      -1.2,
+      -1.6,
       0.5
      ]
     },
@@ -51,7 +51,7 @@
      "do": "point",
      "at": "w3",
      "xy": [
-      2.0,
+      3.2,
       0.5
      ],
      "face": "evil"
@@ -83,6 +83,12 @@
     },
     {
      "who": "kai",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -15
+    },
+    {
+     "who": "kai",
      "do": "fly",
      "at": "w6",
      "h": 1.4,
@@ -100,17 +106,19 @@
      "on": "kai",
      "size": "medium",
      "height": "chest",
-     "az": 35,
+     "az": -30,
      "at": 0,
      "follow": true,
-     "punch": 0.3
+     "punch": 0.3,
+     "world_az": true
     },
     {
      "on": "kai",
      "size": "medium",
      "height": "ground",
-     "az": 20,
-     "at": "w5"
+     "az": -15,
+     "at": "w5",
+     "world_az": true
     }
    ],
    "life": [
@@ -509,7 +517,7 @@
     }
    ],
    "life": [
-    2,
+    0,
     0
    ],
    "turkeys": [
@@ -668,7 +676,7 @@
    "set": "dining_room",
    "place": {
     "tess": [
-     0,
+     -4,
      -10,
      0
     ],
@@ -683,7 +691,7 @@
      "who": "tess",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "leo",
@@ -741,7 +749,7 @@
      "prop": "cereal_bowl",
      "name": "breakfast",
      "on": "dining_table",
-     "x": 0,
+     "x": -1.8,
      "y": -5.0
     }
    ],
@@ -759,7 +767,7 @@
    "set": "dining_room",
    "place": {
     "tess": [
-     0,
+     -4,
      -10,
      0
     ],
@@ -774,7 +782,7 @@
      "who": "tess",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "leo",
@@ -814,7 +822,7 @@
      "prop": "cereal_bowl",
      "name": "bowl",
      "on": "dining_table",
-     "x": 0,
+     "x": -1.8,
      "y": -5.0
     }
    ]
@@ -824,17 +832,19 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     4,
-     -10,
+     0,
+     -1.0,
      0
     ]
    },
    "do": [
     {
      "who": "leo",
-     "do": "sit",
+     "do": "pose",
      "at": 0,
-     "on": "chair4"
+     "pose": "hold_forward",
+     "face": "worried",
+     "keep": true
     },
     {
      "who": "leo",
@@ -853,9 +863,9 @@
    "shots": [
     {
      "on": "leo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
-     "az": -10,
+     "az": -15,
      "at": 0
     }
    ],
@@ -869,7 +879,7 @@
    "set": "dining_room",
    "place": {
     "tess": [
-     0,
+     -4,
      -10,
      0
     ],
@@ -884,7 +894,7 @@
      "who": "tess",
      "do": "sit",
      "at": 0,
-     "on": "chair3"
+     "on": "chair2"
     },
     {
      "who": "leo",
@@ -1107,7 +1117,10 @@
    "life": [
     0,
     0
-   ]
+   ],
+   "not_shown": {
+    "bug": "Grandma asks to be bugged; nobody turns into a bug here"
+   }
   },
   {
    "text": "But Grandma lives across town.",
@@ -1134,9 +1147,9 @@
    "shots": [
     {
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -20,
      "at": 0
     }
    ],
@@ -1327,7 +1340,7 @@
    "place": {
     "leo": [
      -6,
-     2.0,
+     1.0,
      -90
     ]
    },
@@ -1344,7 +1357,7 @@
      "at": "w5",
      "to": [
       2,
-      2.0
+      1.0
      ]
     },
     {
@@ -2054,7 +2067,10 @@
     0,
     0
    ],
-   "look": "dusk"
+   "look": "dusk",
+   "not_shown": {
+    "bug": "Grandma asks to be bugged; Leo with wings is in the next shots"
+   }
   },
   {
    "text": "Poof. No spots. No antennae. No wings.",
@@ -2291,14 +2307,14 @@
     {
      "who": "tess",
      "do": "bug",
-     "at": "w5",
+     "at": "w4",
      "to": 1,
-     "dur": 0.7
+     "dur": 0.6
     },
     {
      "who": "tess",
      "do": "face",
-     "at": "w5",
+     "at": "w4",
      "face": "shock"
     }
    ],
@@ -2315,7 +2331,7 @@
      "size": "close",
      "height": "chest",
      "az": -15,
-     "at": "w5"
+     "at": "w3"
     }
    ],
    "life": [
