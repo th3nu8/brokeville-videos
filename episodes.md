@@ -1,12 +1,16 @@
 ## Performance (rewritten by every run, step 1a)
 
-As of 2026-12-18 (TikTok views; Metricool returned no YouTube numbers):
-- **Top 3:** r002 Don't Get Picked LAST, 1,098 (school moment everyone knows + turns into a pigeon); r004 Don't Fake
-  SICK, 903 (relatable + turns into a bug); r001 Don't Compliment MIA, 664 (floats away).
-- **Bottom 3:** r012 Don't Get HIT, 277 (falls asleep: nothing to see); r011 Stop Copying ME, 282 (follows in a line:
-  abstract); r010 Don't Hide Too WELL, 429 (vanishes: invisible).
-- **Also:** every video used the same story shape and the same "Don't ___ 😱" title; views slid from about 600 to
-  about 280 over the last week.
+As of 2026-12-21 (TikTok views from Metricool; YouTube still returns no numbers; r015 left out, under 3 days old):
+- **Top 3:** r002 Don't Get Picked LAST, 1,098 (school moment everyone knows + poofs into a pigeon); r004 Don't Fake
+  SICK, 918 (faking sick + spots, antennae, wings); r008 Past BEDTIME, 665 (bedtime + poofs into a firefly), with r001
+  Don't Compliment MIA right behind at 664 (floats away).
+- **Bottom 3:** r011 Stop Copying ME, 286 (follows in a line: abstract); r013 Don't Sit STILL, 323 (a chair carries
+  you off: no body change); r005 Don't Be NAUGHTY, 494 (shipped to the North Pole: no body change, rare situation).
+- **Common thread:** all three winners turn a kid into a creature on screen, triggered by something every kid does
+  (picked last, faking sick, staying up). All three losers have no transformation at all.
+- **Also:** r012 (ball nap) climbed from 277 to 513 since 2026-12-18, so late growth happens; r014 (dog) 524 and r015
+  (balloon) 329 so far. Every video through r015 used the same story shape and a "Don't ___" style title; r016 is the
+  first with a rotated shape (A) and a non-template title.
 
 # Leo's Town (current format, from 2026-11-30)
 
@@ -27,6 +31,7 @@ As of 2026-12-18 (TikTok views; Metricool returned no YouTube numbers):
 | r013 | 2026-12-16 | Don't Sit STILL | sit in Grandpa's chair and it rocks you away forever (it's too comfy to get up, everybody goes perfectly still); the chair hates wiggling, one wiggle and it throws you out. Leo, who can't sit still for four seconds ('Jelly Legs', has fallen off every chair in his house), can't save Mia after Jax tells her it's a normal chair and it rocks her down the street toward the town gate at sunset; Leo runs six blocks, Grandpa yells, nothing works; Leo realizes he's never been comfy in his life, jumps into the chair with her and wiggles everything until it bucks them both into the grass; the chair rocks home empty; Jax sits in it to prove it's fake: very, very still. Bye, Jax | a screaming kid in a runaway rocking chair rocks down the sidewalk past the school | videos/r013_rocking_chair.mp4 | 471697053 (17:00 America/Chicago) |
 | r014 | 2026-12-17 | Don't BEG | beg for anything and you turn into a dog; still a dog at sunset = a dog forever; you turn back only when someone gives you exactly what you begged for. Leo, the biggest beggar in town (a dog 300 times, Mom always gives in), can't save Mia after Jax, the stingiest kid in town, takes her skateboard and she begs for it back: poof; Jax won't trade for a controller or pizza; Leo realizes dogs don't have to ask, begs on purpose, and as the fastest dog in town grabs the board in his mouth and drops it at Mia's paws, she's back and slides it to him, he's back; Jax begs them not to tell his mom: poof, Leo finally got his puppy | a kid begs for one more cookie and poofs into a dog; the mailman and a dog chase the bus together | videos/r014_beg_dog.mp4 | 473503511 (17:00 America/Chicago; rendered by the morning run, verified and posted by the 14:51 run) |
 | r015 | 2026-12-18 | Don't Steal a BITE | steal someone's food and you puff up like a balloon and float away; still a balloon at sunset = the wind takes you forever; food someone gives you does the opposite (one bite and you sink back down). Leo, the worst cook in town (broccoli cookies nobody eats, not even the pigeons), can't save Mia after Jax leaves a pizza slice on a bench as a trap and she floats over the park; jumping and begging kids fail; Leo snatches Jax's last bite to float up after her, realizes up there you'll eat anything, gives her a broccoli cookie, she eats half and gives him the rest, both thud into the grass; Jax won't touch Leo's cookies, so Leo leaves one on a bench, Jax steals it: bye, Jax | a kid bites a stolen pizza slice, his belly balloons on frame 6 and he lifts off the sidewalk as the owner lunges for it | videos/r015_balloon_bite.mp4 | 475098448 (17:00 America/Chicago; ElevenLabs Adam 1.4x; re-rendered once to fix a camera under the park shelter and the ending shot) |
+| r016 | 2026-12-21 | My Sister Turned Me Into a BUG | [shape A] [idea 9/10] bug someone and you become a bug: every "stop bugging me" adds a stage (spots, antennae, wings) and at sunset anyone with wings becomes a real bug forever; the only way back is someone asking you to bug them. Leo, who asks too many questions, gets spots from his sister Tess at breakfast and antennae from Mom (asking for a ride to Grandma's); with the sun going down he bugs Dad on purpose for wings, flies across town to Grandma (the only person who ever says "come bug me"), she says it, poof; Tess asks to visit too, eleven times: "stop bugging me", spots | a spotted kid with antennae runs up and pokes a girl at the lockers, sprouts wings, lifts off and poofs into a beetle | videos/r016_bug_me.mp4 | 479144268 (17:00 America/Chicago; ElevenLabs Adam 1.4x; 66.4 s) |
 
 # Brokeville episode log
 
