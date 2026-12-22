@@ -1,0 +1,4299 @@
+{
+ "cast": {
+  "leo": "red",
+  "jax": "jax",
+  "lunchlady": "lunchlady",
+  "dad": "dad",
+  "ben": "ben",
+  "zoe": "zoe",
+  "theo": "theo",
+  "nora": "nora",
+  "kai": "kai",
+  "lily": "lily",
+  "remy": "remy",
+  "tess": "tess",
+  "skye": "skye",
+  "rosa": "rosa"
+ },
+ "beats": [
+  {
+   "text": "In this town, gobble your food and you're a turkey.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     0,
+     0.8,
+     10,
+     1.04
+    ],
+    "theo": [
+     4.0,
+     0.8,
+     50
+    ]
+   },
+   "flying": {
+    "ben": 1.34
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0,
+     "until": "w7"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 2.25,
+     "dur": 0.35,
+     "at": 0.12
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 1.95,
+     "dur": 0.35,
+     "at": 0.12
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 2.9,
+     "dur": 0.35,
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "id": "t0",
+     "at": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": 0.3
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "t0",
+     "at": "ben",
+     "style": "turkey",
+     "scale": 0.85,
+     "pecks": [
+      "w9+0.15"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.12,
+     0.6
+    ],
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": "w7",
+     "punch": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Three fast bites, and your belly puffs up.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 1.86,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 1.56,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "zoe",
+     "show": "w1",
+     "z": 6.6
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": "w4",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Four, and poof. Gobble gobble.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     1.0,
+     0,
+     1.56
+    ]
+   },
+   "flying": {
+    "zoe": 1.86
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0,
+     "until": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 2.9,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "turkey",
+     "id": "tz",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tz",
+     "at": "zoe",
+     "style": "turkey",
+     "scale": 0.85,
+     "pecks": [
+      "w3",
+      "w4"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "over": "zoe",
+     "show": 0,
+     "hide": "w2",
+     "z": 6.6
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "Dad swallowed a cookie whole. Turkey.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": "w1",
+     "until": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "fly",
+     "h": 2.38,
+     "dur": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "to": 2.08,
+     "dur": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "turkey",
+     "id": "td",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "td",
+     "at": "dad",
+     "style": "turkey",
+     "scale": 1.0,
+     "pecks": [
+      "w5+0.3"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w5-0.05"
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady tasted her own pizza too fast. Turkey.",
+   "set": "cafeteria",
+   "place": {
+    "lunchlady": [
+     3.0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w9"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lunchlady",
+     "do": "eat",
+     "at": "w3",
+     "until": "w9"
+    },
+    {
+     "who": "lunchlady",
+     "do": "fly",
+     "h": 2.38,
+     "dur": 0.35,
+     "at": "w7"
+    },
+    {
+     "who": "lunchlady",
+     "do": "sink",
+     "to": 2.08,
+     "dur": 0.35,
+     "at": "w7"
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "lunchlady",
+     "do": "turkey",
+     "id": "tl",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tl",
+     "at": "lunchlady",
+     "style": "turkey",
+     "scale": 1.0,
+     "pecks": [
+      "w9+0.3"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": "lunchlady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 3.0,
+      "y": -3.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w9-0.05"
+    }
+   ]
+  },
+  {
+   "text": "And if you're still a turkey when the bell rings, you stay a turkey forever.",
+   "set": "school_hall",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "h1",
+     "at": [
+      -2.6,
+      0.5,
+      30
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w3",
+      "w11"
+     ]
+    },
+    {
+     "id": "h2",
+     "at": [
+      1.0,
+      -0.5,
+      -20
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "h3",
+     "at": [
+      4.4,
+      1.0,
+      -60
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "walk": [
+      [
+       "w2",
+       6.5,
+       2.0
+      ]
+     ],
+     "pecks": [
+      "w12"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      1.0,
+      -0.5,
+      6.8
+     ],
+     "show": "w13",
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w8",
+     0.45
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.0,
+      "y": 0.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -2.6,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    },
+    {
+     "on": {
+      "x": 1.0,
+      "y": 0.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -10,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, the slowest eater in town.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "I chew every bite thirty times.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "30",
+     "over": "leo",
+     "show": "w4",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One cookie takes me all of lunch.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ],
+    "lunchlady": [
+     8.0,
+     -3.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lunchlady",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 3.0,
+      "y": 0.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "But here's the trick nobody remembers.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "A turkey turns back if you pat it on the back.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -4.6,
+     1.2,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      -1.7,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "yaw": -75,
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "loop",
+     "kind": "swat",
+     "at": "w6",
+     "until": "w10+0.3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tp",
+     "at": [
+      0.4,
+      1.0,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -0.6,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Like burping a baby. One burp, and you're a kid again.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -1.7,
+     1.2,
+     -75
+    ],
+    "nora": [
+     0.4,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "unturkey",
+     "id": "tn",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tn",
+     "at": [
+      0.4,
+      1.0,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -0.6,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Jax hates sharing.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     -10
+    ],
+    "theo": [
+     3.6,
+     1.2,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 20,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So at the school pizza party, he jumped up and yelled,",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.0,
+     0
+    ],
+    "ben": [
+     -5.0,
+     2.5,
+     -30
+    ],
+    "zoe": [
+     5.0,
+     2.5,
+     30
+    ],
+    "nora": [
+     -2.6,
+     3.6,
+     -15
+    ],
+    "kai": [
+     2.8,
+     3.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "height": 2.2,
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -1.5,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      1.5,
+      -5.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "last one done cleans the whole cafeteria!",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.0,
+     0
+    ],
+    "ben": [
+     -5.0,
+     2.5,
+     -30
+    ],
+    "zoe": [
+     5.0,
+     2.5,
+     30
+    ],
+    "nora": [
+     -2.6,
+     3.6,
+     -15
+    ],
+    "kai": [
+     2.8,
+     3.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -5,
+      2.5
+     ],
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "ben",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Everybody gobbled.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -6.0,
+     1.0,
+     0
+    ],
+    "zoe": [
+     -3.0,
+     1.0,
+     0
+    ],
+    "theo": [
+     0,
+     1.0,
+     0
+    ],
+    "nora": [
+     3.0,
+     1.0,
+     0
+    ],
+    "kai": [
+     6.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0.0
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0.03
+    },
+    {
+     "who": "theo",
+     "do": "eat",
+     "at": 0.06
+    },
+    {
+     "who": "nora",
+     "do": "eat",
+     "at": 0.09
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "at": 0.12
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 1.47,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 1.17,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 1.47,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 1.17,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "h": 1.47,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 1.17,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "h": 1.47,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 1.17,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 1.47,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 1.17,
+     "dur": 0.35,
+     "at": "w1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tg",
+     "at": [
+      9.0,
+      1.5,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w0",
+      "w1"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "theo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Puff. Puff. Poof.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -6.0,
+     1.0,
+     0,
+     1.17
+    ],
+    "zoe": [
+     -3.0,
+     1.0,
+     0,
+     1.17
+    ],
+    "theo": [
+     0,
+     1.0,
+     0,
+     1.17
+    ],
+    "nora": [
+     3.0,
+     1.0,
+     0,
+     1.17
+    ],
+    "kai": [
+     6.0,
+     1.0,
+     0,
+     1.17
+    ]
+   },
+   "flying": {
+    "ben": 1.47,
+    "zoe": 1.47,
+    "theo": 1.47,
+    "nora": 1.47,
+    "kai": 1.47
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 2.38,
+     "dur": 0.35,
+     "at": "w0"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 2.08,
+     "dur": 0.35,
+     "at": "w0"
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 2.38,
+     "dur": 0.35,
+     "at": "w0"
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 2.08,
+     "dur": 0.35,
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "h": 2.64,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "sink",
+     "to": 2.34,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "h": 2.64,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 2.34,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 2.64,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 2.34,
+     "dur": 0.35,
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "ben",
+     "do": "turkey",
+     "id": "pben",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "turkey",
+     "id": "pzoe",
+     "at": "w2+0.08"
+    },
+    {
+     "who": "theo",
+     "do": "turkey",
+     "id": "ptheo",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "turkey",
+     "id": "pnora",
+     "at": "w2+0.08"
+    },
+    {
+     "who": "kai",
+     "do": "turkey",
+     "id": "pkai",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pben",
+     "at": "ben",
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2+0.4"
+     ]
+    },
+    {
+     "id": "pzoe",
+     "at": "zoe",
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2+0.4"
+     ]
+    },
+    {
+     "id": "ptheo",
+     "at": "theo",
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2+0.4"
+     ]
+    },
+    {
+     "id": "pnora",
+     "at": "nora",
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2+0.4"
+     ]
+    },
+    {
+     "id": "pkai",
+     "at": "kai",
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2+0.4"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ],
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "zoe",
+      "theo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w2-0.05"
+    }
+   ]
+  },
+  {
+   "text": "In ten seconds, twenty kids were turkeys.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g0",
+     "at": [
+      -9.3,
+      -1.6,
+      -60
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "g1",
+     "at": [
+      -5.6,
+      -1.6,
+      -13
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "g2",
+     "at": [
+      -3.3,
+      -1.6,
+      34
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "g4",
+     "at": [
+      2.7,
+      -1.6,
+      8
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "g5",
+     "at": [
+      6.4,
+      -1.6,
+      55
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "g6",
+     "at": [
+      8.7,
+      -1.6,
+      -18
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "g7",
+     "at": [
+      -8.6,
+      1.0,
+      29
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "g8",
+     "at": [
+      -6.3,
+      1.0,
+      -44
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "g9",
+     "at": [
+      -2.6,
+      1.0,
+      3
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "g10",
+     "at": [
+      -0.3,
+      1.0,
+      50
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "g11",
+     "at": [
+      3.4,
+      1.0,
+      -23
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "g12",
+     "at": [
+      5.7,
+      1.0,
+      24
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "g13",
+     "at": [
+      9.4,
+      1.0,
+      -49
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "g14",
+     "at": [
+      -9.3,
+      3.6,
+      -2
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "g15",
+     "at": [
+      -5.6,
+      3.6,
+      45
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "g16",
+     "at": [
+      -3.3,
+      3.6,
+      -28
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "g17",
+     "at": [
+      0.4,
+      3.6,
+      19
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "g18",
+     "at": [
+      2.7,
+      3.6,
+      -54
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "g19",
+     "at": [
+      6.4,
+      3.6,
+      -7
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "g20",
+     "at": [
+      8.7,
+      3.6,
+      40
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "20",
+     "pos": [
+      0,
+      1.0,
+      7.4
+     ],
+     "show": "w3",
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -3.0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Everyone but me. I was still chewing my first bite.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -35,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": 35,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "e1",
+     "at": [
+      -3.2,
+      0.6,
+      40
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1",
+      "w6"
+     ]
+    },
+    {
+     "id": "e2",
+     "at": [
+      3.2,
+      0.6,
+      -40
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "e3",
+     "at": [
+      -1.6,
+      -2.2,
+      10
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "e4",
+     "at": [
+      2.0,
+      -2.2,
+      -10
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Jax grabbed every pizza box. More for me, he said.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     2.0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      0.0,
+      0.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -1.0,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "pos": [
+      5.0,
+      -5.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And the bell was two minutes away.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2:00",
+     "over": "leo",
+     "show": "w4",
+     "z": 6.6,
+     "color": "#ef4444"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "b1",
+     "at": [
+      -3.4,
+      -1.0,
+      30
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "b2",
+     "at": [
+      3.6,
+      -1.0,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "So I started patting.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -5.0,
+     1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -1.8,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -70,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": "w3",
+     "until": "w3+0.6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "s1",
+     "at": [
+      0.3,
+      1.0,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    },
+    {
+     "id": "s2",
+     "at": [
+      4.0,
+      -1.5,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": -0.8,
+      "y": 1.1,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Pat. Burp. Kid. Pat. Burp. Kid.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.4,
+     60
+    ],
+    "ben": [
+     -2.4,
+     0.4,
+     30
+    ],
+    "zoe": [
+     2.4,
+     0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "unturkey",
+     "id": "k1",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -60,
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": "w3",
+     "until": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "unturkey",
+     "id": "k2",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "k1",
+     "at": [
+      -2.4,
+      0.4,
+      30
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    },
+    {
+     "id": "k2",
+     "at": [
+      2.4,
+      0.4,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.6
+    ],
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Five kids back. Then ten.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -6.0,
+     2.0,
+     -20
+    ],
+    "zoe": [
+     -3.0,
+     2.6,
+     -10
+    ],
+    "theo": [
+     0.0,
+     2.8,
+     0
+    ],
+    "nora": [
+     3.0,
+     2.6,
+     10
+    ],
+    "kai": [
+     6.0,
+     2.0,
+     20
+    ],
+    "lily": [
+     -4.5,
+     -0.8,
+     -10
+    ],
+    "remy": [
+     -1.5,
+     -1.2,
+     0
+    ],
+    "tess": [
+     1.5,
+     -1.2,
+     0
+    ],
+    "skye": [
+     4.5,
+     -0.8,
+     10
+    ],
+    "rosa": [
+     7.5,
+     -0.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.15000000000000002,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "id": "mlily",
+     "at": "w3+0.00"
+    },
+    {
+     "who": "remy",
+     "do": "unturkey",
+     "id": "mremy",
+     "at": "w3+0.07"
+    },
+    {
+     "who": "tess",
+     "do": "unturkey",
+     "id": "mtess",
+     "at": "w3+0.14"
+    },
+    {
+     "who": "skye",
+     "do": "unturkey",
+     "id": "mskye",
+     "at": "w3+0.21"
+    },
+    {
+     "who": "rosa",
+     "do": "unturkey",
+     "id": "mrosa",
+     "at": "w3+0.28"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mlily",
+     "at": [
+      -4.5,
+      -0.8,
+      -10
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    },
+    {
+     "id": "mremy",
+     "at": [
+      -1.5,
+      -1.2,
+      0
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    },
+    {
+     "id": "mtess",
+     "at": [
+      1.5,
+      -1.2,
+      0
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    },
+    {
+     "id": "mskye",
+     "at": [
+      4.5,
+      -0.8,
+      10
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    },
+    {
+     "id": "mrosa",
+     "at": [
+      7.5,
+      -0.4,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.75
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "pos": [
+      0,
+      2.8,
+      7.0
+     ],
+     "show": "w0",
+     "hide": "w3"
+    },
+    {
+     "text": "10",
+     "pos": [
+      0,
+      2.8,
+      7.0
+     ],
+     "show": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But Jax was eating all eleven pizzas by himself.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 1.34,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 1.04,
+     "dur": 0.35,
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "over": "jax",
+     "show": "w5",
+     "z": 6.8
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -3.0,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -1.3,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      0.3999999999999999,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      2.0999999999999996,
+      -5.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "He ate four slices at a time.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -2.6,
+     0,
+     1.04
+    ]
+   },
+   "flying": {
+    "jax": 1.34
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 1.86,
+     "dur": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 1.56,
+     "dur": 0.35,
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "over": "jax",
+     "show": "w2",
+     "z": 7.0
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -3.0,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -1.3,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      0.3999999999999999,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      2.0999999999999996,
+      -5.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "His belly got bigger. And bigger.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -2.6,
+     0,
+     1.56
+    ]
+   },
+   "flying": {
+    "jax": 1.86
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 2.51,
+     "dur": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.21,
+     "dur": 0.35,
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 2.9,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.35,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ],
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -3.0,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      -1.3,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      0.3999999999999999,
+      -5.6,
+      3.4
+     ]
+    },
+    {
+     "prop": "pizza_box",
+     "name": "pizza",
+     "pos": [
+      2.0999999999999996,
+      -5.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "at": "w4",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Thirty seconds left. Fifteen kids.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.1,
+     1.4,
+     -70
+    ],
+    "lily": [
+     0.1,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "unturkey",
+     "id": "q1",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3+0.2",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "q1",
+     "at": [
+      0.1,
+      1.0,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    },
+    {
+     "id": "q2",
+     "at": [
+      3.8,
+      -1.2,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.75,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "0:30",
+     "over": "leo",
+     "show": 0,
+     "hide": "w3",
+     "z": 6.6,
+     "color": "#ef4444"
+    },
+    {
+     "text": "15",
+     "pos": [
+      0.1,
+      1.0,
+      6.4
+     ],
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Then, poof.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0,
+     2.6
+    ]
+   },
+   "flying": {
+    "jax": 2.9
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "id": "tj",
+     "at": "w1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tj",
+     "at": "jax",
+     "style": "turkey",
+     "scale": 3.0,
+     "scale_keys": [
+      [
+       "w1",
+       0.35
+      ],
+      [
+       "w1+0.45",
+       1.0
+      ]
+     ],
+     "pecks": [
+      "w1+0.7"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w1-0.05",
+     "kick": "w1+0.3"
+    }
+   ]
+  },
+  {
+   "text": "Jax turned into the biggest turkey this town has ever seen.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -7.0,
+     4.0,
+     -35
+    ],
+    "zoe": [
+     7.0,
+     4.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "nod": -25,
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tj2",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "style": "turkey",
+     "scale": 3.0,
+     "pecks": [
+      "w5",
+      "w9"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w6"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": -25,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Ten seconds left. Eighteen. Nineteen.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     1.4,
+     60
+    ],
+    "remy": [
+     -2.4,
+     0.4,
+     30
+    ],
+    "tess": [
+     2.4,
+     0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tess",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0.1,
+     "until": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "unturkey",
+     "id": "n1",
+     "at": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3+0.2",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -60,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": "w3+0.25",
+     "until": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "unturkey",
+     "id": "n2",
+     "at": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4+0.2",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "n1",
+     "at": [
+      -2.4,
+      0.4,
+      30
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    },
+    {
+     "id": "n2",
+     "at": [
+      2.4,
+      0.4,
+      -30
+     ],
+     "style": "turkey",
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "0:10",
+     "over": "leo",
+     "show": 0,
+     "hide": "w3",
+     "z": 6.6,
+     "color": "#ef4444"
+    },
+    {
+     "text": "18",
+     "pos": [
+      -2.4,
+      0.4,
+      6.4
+     ],
+     "show": "w3",
+     "hide": "w4"
+    },
+    {
+     "text": "19",
+     "pos": [
+      2.4,
+      0.4,
+      6.4
+     ],
+     "show": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ],
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "I patted the last turkey just as the bell rang.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.1,
+     1.4,
+     -70
+    ],
+    "skye": [
+     0.1,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "unturkey",
+     "id": "lt",
+     "at": "w5"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "lt",
+     "at": [
+      0.1,
+      1.0,
+      20
+     ],
+     "style": "turkey",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ],
+    [
+     "fire_alarm",
+     "w8",
+     0.45
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Twenty kids, safe.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     3.2,
+     0
+    ],
+    "ben": [
+     -3.0,
+     2.6,
+     -15
+    ],
+    "zoe": [
+     3.0,
+     2.6,
+     15
+    ],
+    "nora": [
+     -6.0,
+     1.8,
+     -25
+    ],
+    "kai": [
+     6.0,
+     1.8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.15000000000000002,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2,
+     "face": "joy"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "leo",
+     "n": 15,
+     "cols": 5,
+     "gap": 2.4,
+     "back": 3.4,
+     "row": 2.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "20",
+     "pos": [
+      0,
+      3.2,
+      7.2
+     ],
+     "show": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And Jax? Nobody can reach his back.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -5.0,
+     4.0,
+     -35
+    ],
+    "ben": [
+     5.0,
+     4.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 2.4,
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "height": 2.0,
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tj3",
+     "at": [
+      0,
+      0.0,
+      0
+     ],
+     "style": "turkey",
+     "scale": 3.0,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Now he's our school mascot.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -5.5,
+     3.0,
+     -30
+    ],
+    "zoe": [
+     5.5,
+     3.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tm",
+     "at": [
+      0,
+      -1.0,
+      0
+     ],
+     "style": "turkey",
+     "scale": 3.0,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "GO TURKEYS!",
+     "pos": [
+      0,
+      -1.0,
+      12.8
+     ],
+     "show": "w3",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And every lunch, he watches me chew. Thirty times. Because in this town,",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w5",
+     "until": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "tw",
+     "at": [
+      0,
+      -1.6,
+      0
+     ],
+     "style": "turkey",
+     "scale": 3.0,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "30",
+     "over": "leo",
+     "show": "w7",
+     "hide": "w9",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w9"
+    }
+   ]
+  }
+ ]
+}
