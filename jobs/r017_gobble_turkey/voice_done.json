@@ -3,7 +3,8 @@
   "provider": "elevenlabs",
   "voice": "pNInz6obpgDQGcFmaJgB",
   "speed": 1.1,
-  "pitch_ratio": 1.4
+  "pitch_ratio": 1.4,
+  "rev": 2
  },
  "provider": "elevenlabs",
  "pitch_ratio": 1.4,
@@ -12,5 +13,5 @@
  "files": [
   "vo_raw.mp3"
  ],
- "finished": "2026-12-22 17:33:05 UTC"
+ "finished": "2026-12-22 17:39:08 UTC"
 }
