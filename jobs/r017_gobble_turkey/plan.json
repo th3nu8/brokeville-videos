@@ -558,7 +558,7 @@
    ]
   },
   {
-   "text": "And if you're still a turkey when the bell rings, you stay a turkey forever.",
+   "text": "Still a turkey when the bell rings? Turkey forever.",
    "set": "school_hall",
    "place": {},
    "turkeys": [
@@ -573,7 +573,7 @@
      "scale": 0.8,
      "pecks": [
       "w3",
-      "w11"
+      "w7"
      ]
     },
     {
@@ -586,7 +586,7 @@
      "style": "turkey",
      "scale": 0.8,
      "pecks": [
-      "w6"
+      "w5"
      ]
     },
     {
@@ -606,7 +606,7 @@
       ]
      ],
      "pecks": [
-      "w12"
+      "w8"
      ]
     }
    ],
@@ -618,14 +618,14 @@
       -0.5,
       6.8
      ],
-     "show": "w13",
+     "show": "w7",
      "color": "#ef4444"
     }
    ],
    "sfx": [
     [
      "fire_alarm",
-     "w8",
+     "w5",
      0.45
     ]
    ],
@@ -654,7 +654,7 @@
      "size": "medium",
      "height": "chest",
      "az": 30,
-     "at": "w6"
+     "at": "w4"
     },
     {
      "on": {
@@ -665,7 +665,7 @@
      "size": "wide",
      "height": "chest",
      "az": -10,
-     "at": "w11"
+     "at": "w7"
     }
    ]
   },
@@ -837,7 +837,7 @@
    ]
   },
   {
-   "text": "But here's the trick nobody remembers.",
+   "text": "But here's the trick.",
    "set": "school_hall",
    "place": {
     "leo": [
@@ -858,7 +858,7 @@
      "who": "leo",
      "do": "pose",
      "pose": "point",
-     "at": "w3",
+     "at": "w2",
      "face": "smug"
     }
    ],
@@ -1115,7 +1115,7 @@
    ]
   },
   {
-   "text": "So at the school pizza party, he jumped up and yelled,",
+   "text": "So at the pizza party, he yelled,",
    "set": "cafeteria",
    "place": {
     "jax": [
@@ -1203,13 +1203,13 @@
      "who": "jax",
      "do": "jump",
      "height": 2.2,
-     "at": "w7"
+     "at": "w4"
     },
     {
      "who": "jax",
      "do": "face",
      "face": "scream",
-     "at": "w9"
+     "at": "w5"
     }
    ],
    "props": [
@@ -1253,7 +1253,7 @@
      "size": "medium",
      "height": "ground",
      "az": 10,
-     "at": "w6"
+     "at": "w4-0.1"
     }
    ]
   },
@@ -2350,7 +2350,7 @@
    ]
   },
   {
-   "text": "Jax grabbed every pizza box. More for me, he said.",
+   "text": "Jax grabbed every pizza box. More for me.",
    "set": "cafeteria",
    "place": {
     "jax": [
@@ -3015,7 +3015,7 @@
    ]
   },
   {
-   "text": "But Jax was eating all eleven pizzas by himself.",
+   "text": "But Jax was eating all eleven pizzas.",
    "set": "cafeteria",
    "place": {
     "jax": [
@@ -3579,7 +3579,7 @@
    ]
   },
   {
-   "text": "Jax turned into the biggest turkey this town has ever seen.",
+   "text": "The biggest turkey this town has ever seen.",
    "set": "cafeteria",
    "place": {
     "ben": [
@@ -3604,19 +3604,19 @@
      "who": "zoe",
      "do": "pose",
      "pose": "hands_on_face",
-     "at": "w2",
+     "at": "w1",
      "face": "shock"
     },
     {
      "who": "ben",
      "do": "look",
      "nod": -25,
-     "at": "w4"
+     "at": "w2"
     },
     {
      "who": "ben",
      "do": "shock",
-     "at": "w6"
+     "at": "w4"
     }
    ],
    "turkeys": [
@@ -3630,8 +3630,8 @@
      "style": "turkey",
      "scale": 3.0,
      "pecks": [
-      "w5",
-      "w9"
+      "w3",
+      "w6"
      ]
     }
    ],
@@ -3656,7 +3656,7 @@
      "size": "medium",
      "height": "chest",
      "az": 20,
-     "at": "w6"
+     "at": "w4"
     },
     {
      "on": {
@@ -3667,7 +3667,7 @@
      "size": "wide",
      "height": "ground",
      "az": -25,
-     "at": "w8"
+     "at": "w6"
     }
    ]
   },
