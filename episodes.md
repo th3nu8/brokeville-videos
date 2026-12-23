@@ -1,6 +1,7 @@
 ## Performance (rewritten by every run, step 1a)
 
-As of 2026-12-22 (TikTok views from Metricool; YouTube still returns no numbers; r016 left out, under 3 days old):
+As of 2026-12-23 (TikTok views from Metricool; YouTube still returns no numbers; r016 left out, under 3 days old and
+not in the TikTok data yet; r017 posts today):
 - **Top 3:** r002 Don't Get Picked LAST, 1,098 (school moment everyone knows + poofs into a pigeon); r004 Don't Fake
   SICK, 918 (faking sick + spots, antennae, wings); r008 Past BEDTIME, 665 (bedtime + poofs into a firefly), with r001
   Don't Compliment MIA right behind at 664 (floats away).
@@ -10,9 +11,9 @@ As of 2026-12-22 (TikTok views from Metricool; YouTube still returns no numbers;
 - **Common thread:** all three winners turn a kid into a creature on screen, triggered by something every kid does
   (picked last, faking sick, staying up). Two losers have no transformation; r015 shows a body change alone isn't
   enough when the shape and the consequence (floating away) are repeats.
-- **Also:** numbers didn't move since 2026-12-21 (r012 513, r014 524, r015 329). Every video through r015 used the same
-  story shape and a "Don't ___" title; r016 (shape A, non-template title) and r017 (shape B, creature poof) are the
-  test of the new rotation.
+- **Also:** no numbers moved since 2026-12-21 (r012 513, r014 524, r015 329); the API may only be refreshing
+  weekly. Every video through r015 used the same story shape and a "Don't ___" title; r016 (shape A), r017 (shape B)
+  and r018 (shape A again, pigeon POV: the #1 creature) are the test of the new rotation and titles.
 
 # Leo's Town (current format, from 2026-11-30)
 
