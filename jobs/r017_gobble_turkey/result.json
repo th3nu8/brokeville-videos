@@ -1,0 +1,16 @@
+{
+ "video": "videos/r017_gobble_turkey.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 39.49,
+ "max_shard_sec": 3578.8,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6,
+  "rev": 2
+ },
+ "finished": "2026-12-23 02:57:59 UTC"
+}
