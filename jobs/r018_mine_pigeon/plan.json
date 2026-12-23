@@ -1118,7 +1118,7 @@
    ]
   },
   {
-   "text": "I tried to say, it's me, Leo! It came out, coo.",
+   "text": "I tried to say, it's me! It came out, coo.",
    "set": "driveway",
    "place": {
     "mom": [
@@ -1149,13 +1149,13 @@
      "who": "dad",
      "do": "pose",
      "pose": "think",
-     "at": "w7"
+     "at": "w6"
     },
     {
      "who": "mom",
      "do": "pose",
      "pose": "shrug",
-     "at": "w9"
+     "at": "w8"
     }
    ],
    "turkeys": [
@@ -1170,16 +1170,16 @@
      "scale": 0.8,
      "pecks": [
       "w3",
+      "w4",
       "w5",
-      "w6",
-      "w10"
+      "w9"
      ]
     }
    ],
    "sfx": [
     [
      "boing",
-     "w10",
+     "w9",
      0.3
     ]
    ],
@@ -1207,7 +1207,7 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": "w7"
+     "at": "w6"
     }
    ]
   },
@@ -1354,59 +1354,6 @@
      "size": "close",
      "height": "chest",
      "az": -40,
-     "at": 0
-    }
-   ]
-  },
-  {
-   "text": "He says that to everybody.",
-   "set": "school_front",
-   "place": {
-    "fogg": [
-     -2.0,
-     0.5,
-     -60
-    ],
-    "zoe": [
-     2.0,
-     0.5,
-     60
-    ]
-   },
-   "do": [
-    {
-     "who": "fogg",
-     "do": "face",
-     "face": "joy",
-     "at": 0
-    },
-    {
-     "who": "fogg",
-     "do": "give",
-     "to": "zoe",
-     "item": "ticket",
-     "at": "w1"
-    },
-    {
-     "who": "zoe",
-     "do": "face",
-     "face": "happy",
-     "at": "w3"
-    }
-   ],
-   "life": [
-    3,
-    1
-   ],
-   "shots": [
-    {
-     "on": [
-      "fogg",
-      "zoe"
-     ],
-     "size": "medium",
-     "height": "chest",
-     "az": 0,
      "at": 0
     }
    ]
@@ -2698,7 +2645,7 @@
    ]
   },
   {
-   "text": "The sun was going down, and crumbs were starting to look delicious.",
+   "text": "Crumbs started looking delicious.",
    "set": "park",
    "look": "dusk",
    "place": {},
@@ -2713,12 +2660,11 @@
      "style": "pigeon",
      "scale": 0.8,
      "pecks": [
-      "w6",
-      "w7",
-      "w8",
-      "w9",
-      "w10",
-      "w11"
+      "w0",
+      "w1",
+      "w2",
+      "w3",
+      "w3+0.5"
      ]
     },
     {
@@ -2731,7 +2677,7 @@
      "style": "pigeon",
      "scale": 0.6,
      "pecks": [
-      "w3"
+      "w1"
      ]
     },
     {
@@ -2744,59 +2690,59 @@
      "style": "pigeon",
      "scale": 0.6,
      "pecks": [
-      "w10"
+      "w0"
      ]
     },
     {
      "id": "q2",
      "at": [
-      -3.67,
-      3.53,
-      -10
-     ],
-     "style": "pigeon",
-     "scale": 0.6,
-     "pecks": [
-      "w11"
-     ]
-    },
-    {
-     "id": "q3",
-     "at": [
-      -1.95,
-      4.19,
-      -40
-     ],
-     "style": "pigeon",
-     "scale": 0.6,
-     "pecks": [
-      "w7"
-     ]
-    },
-    {
-     "id": "q4",
-     "at": [
-      -0.29,
-      3.38,
+      1.85,
+      4.49,
       200
      ],
      "style": "pigeon",
      "scale": 0.6,
      "pecks": [
-      "w1"
+      "w2"
      ]
     },
     {
-     "id": "q5",
+     "id": "q3",
      "at": [
-      -4.25,
-      1.17,
+      2.02,
+      3.56,
       60
      ],
      "style": "pigeon",
      "scale": 0.6,
      "pecks": [
-      "w11"
+      "w3"
+     ]
+    },
+    {
+     "id": "q4",
+     "at": [
+      3.29,
+      4.45,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "q5",
+     "at": [
+      0.15,
+      4.33,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w3"
      ]
     }
    ],
@@ -2825,8 +2771,8 @@
      "size": "medium",
      "height": "chest",
      "az": -10,
-     "at": "w6",
-     "punch": "w9"
+     "at": "w1",
+     "punch": "w3"
     }
    ]
   },
@@ -3137,7 +3083,7 @@
    ]
   },
   {
-   "text": "Mr. Fogg was walking up our driveway with one last letter.",
+   "text": "Mr. Fogg was walking up with one last letter.",
    "set": "driveway",
    "look": "dusk",
    "place": {
@@ -3188,13 +3134,13 @@
      "size": "medium",
      "height": "chest",
      "az": 200,
-     "at": "w8",
+     "at": "w6",
      "follow": true
     }
    ]
   },
   {
-   "text": "I landed right in front of him and held out my foot.",
+   "text": "I landed right in front of him.",
    "set": "driveway",
    "look": "dusk",
    "place": {
@@ -3253,7 +3199,7 @@
       ]
      ],
      "pecks": [
-      "w9"
+      "w6"
      ]
     }
    ],
@@ -3288,7 +3234,7 @@
      "size": "medium",
      "height": "chest",
      "az": 20,
-     "at": "w7"
+     "at": "w5"
     }
    ]
   },
