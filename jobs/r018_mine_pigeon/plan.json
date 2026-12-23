@@ -1,0 +1,3830 @@
+{
+ "cast": {
+  "leo": "red",
+  "jax": "jax",
+  "mom": "mom",
+  "dad": "dad",
+  "fogg": "fogg",
+  "lily": "lily",
+  "ben": "ben",
+  "zoe": "zoe",
+  "theo": "theo",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, say mine and you're a pigeon.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -5.0,
+     1.0,
+     -90
+    ],
+    "jax": [
+     1.2,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "dx": 3.0,
+     "height": 1.8,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "pl",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": "leo",
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w7",
+      "w8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": -2.0,
+      "y": 1.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And I just said it.",
+   "set": "park",
+   "place": {
+    "jax": [
+     1.2,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -2.0,
+      1.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -2.0,
+      1.0,
+      30
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2.0,
+      "y": 1.0,
+      "yaw": 30
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Over one cookie. Coo.",
+   "set": "park",
+   "place": {
+    "jax": [
+     1.2,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -2.0,
+      1.0,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.3
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -2.0,
+      "y": 1.0,
+      "yaw": -20
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3",
+     "punch": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Still a pigeon when the streetlights come on? Pigeon forever.",
+   "set": "school_front",
+   "look": "dusk",
+   "place": {
+    "theo": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "turkey",
+     "id": "pt",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pt",
+     "at": "theo",
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w9+0.2"
+     ]
+    },
+    {
+     "id": "f0",
+     "at": [
+      -3.31,
+      1.31,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w9"
+     ]
+    },
+    {
+     "id": "f1",
+     "at": [
+      -2.13,
+      1.39,
+      160
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "f2",
+     "at": [
+      0.04,
+      1.13,
+      160
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "f3",
+     "at": [
+      -3.54,
+      1.72,
+      160
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      0.0,
+      1.0,
+      6.2
+     ],
+     "show": "w9",
+     "color": "#f87171"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.2,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w7",
+     "punch": "w8"
+    }
+   ]
+  },
+  {
+   "text": "That's why our town has so many pigeons.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     -8.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "walk",
+     "to": [
+      3.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m0",
+     "at": [
+      -4.75,
+      -1.17,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w7"
+     ]
+    },
+    {
+     "id": "m1",
+     "at": [
+      -6.21,
+      -1.47,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m2",
+     "at": [
+      5.41,
+      4.12,
+      -10
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w5"
+     ]
+    },
+    {
+     "id": "m3",
+     "at": [
+      -4.02,
+      -0.62,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m4",
+     "at": [
+      -5.14,
+      5.42,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m5",
+     "at": [
+      5.41,
+      -0.45,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m6",
+     "at": [
+      2.29,
+      3.86,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "m7",
+     "at": [
+      6.21,
+      0.7,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "m8",
+     "at": [
+      -5.8,
+      1.79,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m9",
+     "at": [
+      -8.87,
+      0.34,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "m10",
+     "at": [
+      6.26,
+      2.07,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w6"
+     ]
+    },
+    {
+     "id": "m11",
+     "at": [
+      1.78,
+      1.45,
+      -10
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "m12",
+     "at": [
+      -3.51,
+      4.5,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "m13",
+     "at": [
+      -8.17,
+      3.01,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w7"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "wide",
+     "height": "high",
+     "az": 10,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "There's only one way back.",
+   "set": "park",
+   "place": {
+    "lily": [
+     1.5,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pb",
+     "at": [
+      -1.5,
+      1.2,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 WAY BACK",
+     "pos": [
+      0.0,
+      1.0,
+      6.4
+     ],
+     "show": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Someone has to hand you something and say, it's yours.",
+   "set": "park",
+   "place": {
+    "lily": [
+     1.5,
+     1.0,
+     60
+    ],
+    "ben": [
+     -1.5,
+     1.2,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "item": "controller",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "unturkey",
+     "id": "pb",
+     "at": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "give",
+     "to": "ben",
+     "item": "controller",
+     "at": "w8+0.3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": "w8+0.1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pb",
+     "at": [
+      -1.5,
+      1.2,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.75,
+     "pecks": [
+      "w2",
+      "w5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": [
+      "lily",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Jax did not hand me anything.",
+   "set": "park",
+   "place": {
+    "jax": [
+     1.2,
+     1.0,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": -40,
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 40,
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -1.6,
+      1.4,
+      -60
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w1",
+      "w4"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He ate my cookie. Slowly.",
+   "set": "park",
+   "place": {
+    "jax": [
+     1.2,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1",
+     "until": "w4+0.8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -1.8,
+      1.6,
+      -50
+     ],
+     "style": "pigeon",
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -1.8,
+      "y": 1.6,
+      "yaw": -50
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "So I flew home.",
+   "set": "driveway",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -9.0,
+      4.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "z": 6.0,
+     "speed": 10,
+     "walk": [
+      [
+       0,
+       0.0,
+       2.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       6.0
+      ],
+      [
+       "w3",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "flew": "Leo is a pigeon here: the pigeon flies in from the sky and lands (z_keys)"
+   },
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom screamed and chased me around the yard.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     4.0,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      -4.0,
+      4.0
+     ],
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      2.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "speed": 8.0,
+     "walk": [
+      [
+       "w2",
+       -7.0,
+       5.0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w3",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Dad thought I was a new hat.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": "dad",
+     "style": "pigeon",
+     "scale": 0.6,
+     "trail": "dad",
+     "z": 5.3,
+     "pecks": [
+      "w4"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I tried to say, it's me, Leo! It came out, coo.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     2.5,
+     0.0,
+     -30
+    ],
+    "dad": [
+     -2.5,
+     0.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "think",
+     "at": "w7"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      3.0,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w3",
+      "w5",
+      "w6",
+      "w10"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 3.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Then Mr. Fogg, our mailman, handed a letter to our dog.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     6.0,
+     3.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "walk",
+     "to": [
+      2.2,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "keep": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dg",
+     "at": [
+      -0.8,
+      1.6,
+      -70
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w10"
+     ]
+    }
+   ],
+   "not_shown": {
+    "handed": "Fogg holds the letter out to the dog (give only works between people)"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "fogg",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "It's yours, buddy.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     2.2,
+     2.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dg",
+     "at": [
+      -0.8,
+      1.6,
+      -70
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He says that to everybody.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     -2.0,
+     0.5,
+     -60
+    ],
+    "zoe": [
+     2.0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "give",
+     "to": "zoe",
+     "item": "ticket",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "fogg",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Two hours until the streetlights.",
+   "set": "school_front",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      1.5,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w1",
+      "w4"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HOURS",
+     "pos": [
+      0.0,
+      1.5,
+      4.6
+     ],
+     "show": "w0"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 20
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I flew to the park.",
+   "set": "park",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      10.0,
+      6.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "z": 7.0,
+     "speed": 9,
+     "walk": [
+      [
+       0,
+       0.0,
+       2.0
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       7.0
+      ],
+      [
+       "w4",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "flew": "Leo is a pigeon here: he swoops down out of the sky into the park (z_keys)"
+   },
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The forever pigeons found me.",
+   "set": "park",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      2.0,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "c0",
+     "at": [
+      8.98,
+      1.58,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w0",
+       2.59,
+       1.86
+      ]
+     ]
+    },
+    {
+     "id": "c1",
+     "at": [
+      7.95,
+      4.82,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w1",
+       2.3,
+       2.94
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "at": [
+      2.26,
+      7.81,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w2",
+       0.65,
+       3.94
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "at": [
+      -1.28,
+      7.94,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w0",
+       -0.37,
+       3.98
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "at": [
+      -7.36,
+      5.46,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w1",
+       -2.13,
+       3.15
+      ]
+     ]
+    },
+    {
+     "id": "c5",
+     "at": [
+      -8.99,
+      2.32,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w2",
+       -2.6,
+       2.11
+      ]
+     ]
+    },
+    {
+     "id": "c6",
+     "at": [
+      -8.1,
+      -0.62,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w0",
+       -2.34,
+       1.13
+      ]
+     ]
+    },
+    {
+     "id": "c7",
+     "at": [
+      -2.76,
+      -3.71,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w1",
+       -0.8,
+       0.1
+      ]
+     ]
+    },
+    {
+     "id": "c8",
+     "at": [
+      1.16,
+      -3.95,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w2",
+       0.33,
+       0.02
+      ]
+     ]
+    },
+    {
+     "id": "c9",
+     "at": [
+      7.14,
+      -1.65,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 6.0,
+     "walk": [
+      [
+       "w0",
+       2.06,
+       0.78
+      ]
+     ]
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Twenty of them.",
+   "set": "park",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      2.0,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8
+    },
+    {
+     "id": "c0",
+     "at": [
+      2.8,
+      2.0,
+      270
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "c1",
+     "at": [
+      2.52,
+      2.95,
+      296
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "c2",
+     "at": [
+      1.75,
+      3.72,
+      321
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "c3",
+     "at": [
+      0.62,
+      4.14,
+      347
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "c4",
+     "at": [
+      -0.62,
+      4.14,
+      13
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "c5",
+     "at": [
+      -1.75,
+      3.72,
+      39
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "c6",
+     "at": [
+      -2.52,
+      2.95,
+      64
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "c7",
+     "at": [
+      -2.8,
+      2.0,
+      90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "c8",
+     "at": [
+      -2.52,
+      1.05,
+      116
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "c9",
+     "at": [
+      -1.75,
+      0.28,
+      141
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "c10",
+     "at": [
+      -0.62,
+      -0.14,
+      167
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "c11",
+     "at": [
+      0.62,
+      -0.14,
+      193
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "c12",
+     "at": [
+      1.75,
+      0.28,
+      219
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "c13",
+     "at": [
+      2.52,
+      1.05,
+      244
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "20",
+     "pos": [
+      0.0,
+      2.0,
+      5.0
+     ],
+     "show": "w0"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 2.0,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "They made me their leader.",
+   "set": "park",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -8.0,
+      0.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "speed": 4.0,
+     "walk": [
+      [
+       0,
+       2.0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "m0",
+     "at": [
+      -10.0,
+      -1.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.05,
+       0.0,
+       -1.0
+      ]
+     ]
+    },
+    {
+     "id": "m1",
+     "at": [
+      -10.0,
+      0.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.09,
+       0.0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "m2",
+     "at": [
+      -10.0,
+      2.2,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.13,
+       0.0,
+       2.2
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "at": [
+      -12.0,
+      -1.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.16999999999999998,
+       -2.0,
+       -1.0
+      ]
+     ]
+    },
+    {
+     "id": "m4",
+     "at": [
+      -12.0,
+      0.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.21000000000000002,
+       -2.0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "m5",
+     "at": [
+      -12.0,
+      2.2,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.25,
+       -2.0,
+       2.2
+      ]
+     ]
+    },
+    {
+     "id": "m6",
+     "at": [
+      -14.0,
+      -1.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.29,
+       -4.0,
+       -1.0
+      ]
+     ]
+    },
+    {
+     "id": "m7",
+     "at": [
+      -14.0,
+      0.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.33,
+       -4.0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "m8",
+     "at": [
+      -14.0,
+      2.2,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.37,
+       -4.0,
+       2.2
+      ]
+     ]
+    },
+    {
+     "id": "m9",
+     "at": [
+      -16.0,
+      -1.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.41,
+       -6.0,
+       -1.0
+      ]
+     ]
+    },
+    {
+     "id": "m10",
+     "at": [
+      -16.0,
+      0.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.45,
+       -6.0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "id": "m11",
+     "at": [
+      -16.0,
+      2.2,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.0,
+     "walk": [
+      [
+       0.49,
+       -6.0,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -4.0,
+      "y": 0.6,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "We marched right past Jax.",
+   "set": "park",
+   "place": {
+    "jax": [
+     5.0,
+     -0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0.0,
+      3.0
+     ],
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      7.2,
+      -0.8,
+      0
+     ],
+     "yaw": 10
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -6.0,
+      3.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "speed": 4.5,
+     "walk": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ]
+    },
+    {
+     "id": "m0",
+     "at": [
+      -8.0,
+      1.4,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.05,
+       1.0,
+       1.4
+      ]
+     ]
+    },
+    {
+     "id": "m1",
+     "at": [
+      -8.0,
+      3.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.09,
+       1.0,
+       3.0
+      ]
+     ]
+    },
+    {
+     "id": "m2",
+     "at": [
+      -8.0,
+      4.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.13,
+       1.0,
+       4.6
+      ]
+     ]
+    },
+    {
+     "id": "m3",
+     "at": [
+      -10.0,
+      1.4,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.16999999999999998,
+       -1.0,
+       1.4
+      ]
+     ]
+    },
+    {
+     "id": "m4",
+     "at": [
+      -10.0,
+      3.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.21000000000000002,
+       -1.0,
+       3.0
+      ]
+     ]
+    },
+    {
+     "id": "m5",
+     "at": [
+      -10.0,
+      4.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.25,
+       -1.0,
+       4.6
+      ]
+     ]
+    },
+    {
+     "id": "m6",
+     "at": [
+      -12.0,
+      1.4,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.29,
+       -3.0,
+       1.4
+      ]
+     ]
+    },
+    {
+     "id": "m7",
+     "at": [
+      -12.0,
+      3.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.33,
+       -3.0,
+       3.0
+      ]
+     ]
+    },
+    {
+     "id": "m8",
+     "at": [
+      -12.0,
+      4.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.37,
+       -3.0,
+       4.6
+      ]
+     ]
+    },
+    {
+     "id": "m9",
+     "at": [
+      -14.0,
+      1.4,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.41,
+       -5.0,
+       1.4
+      ]
+     ]
+    },
+    {
+     "id": "m10",
+     "at": [
+      -14.0,
+      3.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.45,
+       -5.0,
+       3.0
+      ]
+     ]
+    },
+    {
+     "id": "m11",
+     "at": [
+      -14.0,
+      4.6,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "speed": 4.5,
+     "walk": [
+      [
+       0.49,
+       -5.0,
+       4.6
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He laughed so hard he fell off his bike.",
+   "set": "park",
+   "place": {
+    "jax": [
+     -6.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "ride",
+     "to": [
+      4.0,
+      0.5
+     ],
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "at": "w5",
+     "kick": "w6"
+    }
+   ]
+  },
+  {
+   "text": "One hour left.",
+   "set": "park",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      1.5,
+      10
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "q0",
+     "at": [
+      3.4,
+      4.29,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "q1",
+     "at": [
+      0.74,
+      2.19,
+      160
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "q2",
+     "at": [
+      -2.96,
+      1.27,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "q3",
+     "at": [
+      -2.23,
+      2.32,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    },
+    {
+     "id": "q4",
+     "at": [
+      -3.31,
+      3.34,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HOUR",
+     "pos": [
+      0.0,
+      1.5,
+      4.6
+     ],
+     "show": "w0",
+     "color": "#fb923c"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 10
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The sun was going down, and crumbs were starting to look delicious.",
+   "set": "park",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      1.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w6",
+      "w7",
+      "w8",
+      "w9",
+      "w10",
+      "w11"
+     ]
+    },
+    {
+     "id": "q0",
+     "at": [
+      1.91,
+      3.86,
+      -10
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "q1",
+     "at": [
+      4.48,
+      1.28,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w10"
+     ]
+    },
+    {
+     "id": "q2",
+     "at": [
+      -3.67,
+      3.53,
+      -10
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w11"
+     ]
+    },
+    {
+     "id": "q3",
+     "at": [
+      -1.95,
+      4.19,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w7"
+     ]
+    },
+    {
+     "id": "q4",
+     "at": [
+      -0.29,
+      3.38,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "q5",
+     "at": [
+      -4.25,
+      1.17,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w11"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w6",
+     "punch": "w9"
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered.",
+   "set": "park",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      1.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "!",
+     "pos": [
+      0.0,
+      1.5,
+      4.2
+     ],
+     "show": "w3",
+     "size": 1.4
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "punch": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Mr. Fogg says it's yours to everybody. Even dogs.",
+   "set": "school_front",
+   "place": {
+    "fogg": [
+     -3.0,
+     0.5,
+     -60
+    ],
+    "kai": [
+     1.0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "give",
+     "to": "kai",
+     "item": "ticket",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "fogg",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": "w7"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w7",
+     "keep": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dg",
+     "at": [
+      -3.0,
+      3.5,
+      180
+     ],
+     "style": "dog",
+     "scale": 0.8,
+     "show": "w6",
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "fogg",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "So why not pigeons?",
+   "set": "park",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      1.5,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w3"
+     ]
+    },
+    {
+     "id": "q0",
+     "at": [
+      1.19,
+      3.6,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "q1",
+     "at": [
+      -3.41,
+      2.26,
+      160
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "q2",
+     "at": [
+      -1.98,
+      4.0,
+      60
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w1"
+     ]
+    },
+    {
+     "id": "q3",
+     "at": [
+      -2.02,
+      2.22,
+      -40
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w0"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "pos": [
+      0.0,
+      1.5,
+      4.2
+     ],
+     "show": "w1",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I flew home faster than any pigeon in history.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {},
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      -14.0,
+      6.0,
+      -90
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "z": 4.0,
+     "speed": 11,
+     "walk": [
+      [
+       0,
+       14.0,
+       6.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "flew": "Leo is a pigeon: he zooms across the street at roof height (walk + z)"
+   },
+   "shots": [
+    {
+     "on": {
+      "x": 0.0,
+      "y": 6.0,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mr. Fogg was walking up our driveway with one last letter.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "fogg": [
+     0.0,
+     10.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "walk",
+     "to": [
+      0.0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "wide",
+     "height": "chest",
+     "az": 180,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 200,
+     "at": "w8",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I landed right in front of him and held out my foot.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "fogg": [
+     0.0,
+     2.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "fogg",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      4.0,
+      -3.0,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "z": 5.0,
+     "speed": 6,
+     "walk": [
+      [
+       0,
+       0.0,
+       -1.2
+      ]
+     ],
+     "z_keys": [
+      [
+       0,
+       5.0
+      ],
+      [
+       "w1",
+       0.0
+      ]
+     ],
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "landed": "Leo is a pigeon: he swoops down and lands at Fogg's feet (z_keys)"
+   },
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 210,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.0,
+      "y": -1.2,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "He blinked. He shrugged.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "fogg": [
+     0.0,
+     2.0,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      -1.2,
+      0
+     ],
+     "style": "pigeon",
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": 200,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Well, it's yours, little guy. Poof.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "fogg": [
+     0.0,
+     2.0,
+     180
+    ],
+    "leo": [
+     0.0,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "unturkey",
+     "id": "pl",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": 180,
+     "at": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "give",
+     "to": "leo",
+     "item": "ticket",
+     "at": "w5+0.25"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "shock",
+     "at": "w5+0.1"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pl",
+     "at": [
+      0.0,
+      -1.5,
+      180
+     ],
+     "style": "pigeon",
+     "scale": 0.8,
+     "pecks": [
+      "w2"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 200,
+     "at": 0
+    },
+    {
+     "on": [
+      "leo",
+      "fogg"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 90,
+     "at": "w5",
+     "punch": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I was me again, holding a birthday card from Grandma.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "height": 1.2,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ten bucks inside.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$10",
+     "over": "leo",
+     "show": "w0",
+     "color": "#4ade80"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0,
+     "punch": "w0"
+    }
+   ]
+  },
+  {
+   "text": "One second later, the streetlights came on.",
+   "set": "school_front",
+   "look": "night",
+   "place": {
+    "leo": [
+     0.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "n0",
+     "at": [
+      4.19,
+      2.5,
+      200
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w2"
+     ]
+    },
+    {
+     "id": "n1",
+     "at": [
+      5.46,
+      1.57,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w4"
+     ]
+    },
+    {
+     "id": "n2",
+     "at": [
+      2.25,
+      2.05,
+      20
+     ],
+     "style": "pigeon",
+     "scale": 0.6,
+     "pecks": [
+      "w5"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Then Jax ran up and said, ooh, can I see?",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "leo": [
+     -1.5,
+     1.0,
+     40
+    ],
+    "jax": [
+     7.0,
+     3.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      1.8,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -1.5,
+      1.0
+     ],
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "And I clutched it and yelled, mine.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "leo": [
+     -1.5,
+     1.0,
+     20
+    ],
+    "jax": [
+     1.8,
+     1.2,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "turkey",
+     "id": "pe",
+     "at": "w6+0.15"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w6+0.2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pe",
+     "at": "leo",
+     "style": "pigeon",
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "punch": "w5"
+    }
+   ]
+  }
+ ]
+}
