@@ -1,0 +1,2166 @@
+{
+ "cast": {
+  "fogg": "fogg",
+  "leo": "red",
+  "jax": "jax",
+  "lily": "lily",
+  "theo": "theo",
+  "zoe": "zoe",
+  "ben": "ben",
+  "kai": "kai",
+  "teacher": "teacher",
+  "mom": "mom",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "In this town, rage-quit and you turn to stone.",
+   "set": "park",
+   "place": {
+    "jax": [
+     0.5,
+     1.5,
+     0
+    ],
+    "leo": [
+     -3.5,
+     3.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "height": 1.2,
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "turkey",
+     "id": "gk",
+     "at": 0.25
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "dist": 2.0,
+     "dur": 0.5,
+     "at": 0.35
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": "jax",
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.75
+      ]
+     ],
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.8
+    ],
+    [
+     "sparkle",
+     0.28,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "move": "push",
+     "amount": 0.45
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Every angry stomp makes you bigger.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -4.0,
+     5.0,
+     30
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.75
+      ],
+      [
+       "w2",
+       0.75
+      ],
+      [
+       "w3",
+       1.1
+      ],
+      [
+       "w4",
+       1.1
+      ],
+      [
+       "w5",
+       1.5
+      ]
+     ],
+     "pecks": [
+      "w2",
+      "w4"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "size": [
+      6.0,
+      3.75,
+      11.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ],
+    [
+     "thud",
+     "w4",
+     0.9
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "punch": "w2"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w4",
+     "punch": "w4"
+    }
+   ]
+  },
+  {
+   "text": "And Jax did it on purpose.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.5,
+     5.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "size": [
+      6.0,
+      3.75,
+      11.1
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      0.0,
+      -1.5
+     ],
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He wanted to be the biggest kid in school, so he picked a fight with the one kid who always wins. Me.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -5.0,
+     3.0,
+     -60
+    ],
+    "leo": [
+     3.0,
+     3.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -0.5,
+      3.2
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w20"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w20"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w20",
+     0.4
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w10"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w19"
+    }
+   ]
+  },
+  {
+   "text": "He lost one game of tag to me, and boom. Stomp. Stomp. Stomp.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -4.0,
+     4.0,
+     20
+    ],
+    "lily": [
+     4.0,
+     4.5,
+     -20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "w9",
+       1.5
+      ],
+      [
+       "w10",
+       2.0
+      ],
+      [
+       "w11",
+       2.5
+      ],
+      [
+       "w12",
+       3.0
+      ]
+     ],
+     "pecks": [
+      "w9",
+      "w10",
+      "w11"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "size": [
+      12.0,
+      7.5,
+      22.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.9
+    ],
+    [
+     "thud",
+     "w10",
+     0.9
+    ],
+    [
+     "thud",
+     "w11",
+     1.0
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w8",
+     "punch": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Now he's three houses tall, and he says he's the boss of recess.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -2.0,
+     5.5,
+     10
+    ],
+    "theo": [
+     3.5,
+     5.0,
+     -10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       3.0
+      ]
+     ],
+     "pecks": [
+      "w9"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "size": [
+      12.0,
+      7.5,
+      22.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Every time someone said no, he got madder, and every time he got madder, he got bigger.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "theo": [
+     -3.0,
+     5.5,
+     15
+    ],
+    "lily": [
+     3.5,
+     5.5,
+     -15
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       3.0
+      ],
+      [
+       "w12",
+       3.0
+      ],
+      [
+       "w13",
+       3.2
+      ],
+      [
+       "w16",
+       3.4
+      ]
+     ],
+     "pecks": [
+      "w12",
+      "w16"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "size": [
+      13.6,
+      8.5,
+      25.16
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": "w12"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w12",
+     0.9
+    ],
+    [
+     "thud",
+     "w16",
+     1.0
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w9",
+     "punch": "w12"
+    }
+   ]
+  },
+  {
+   "text": "He took the swings. He took the slide. He even took my cookie.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "zoe": [
+     -6.0,
+     1.0,
+     40
+    ],
+    "ben": [
+     6.0,
+     1.5,
+     -40
+    ],
+    "leo": [
+     0.0,
+     5.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "name": "swing",
+     "pos": [
+      -9.0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      9.0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       3.0
+      ]
+     ],
+     "pecks": [
+      "w2",
+      "w6",
+      "w11"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "size": [
+      12.0,
+      7.5,
+      22.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "zoe",
+     "do": "run",
+     "to": [
+      -12.0,
+      6.0
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      12.0,
+      6.0
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.4
+    ],
+    [
+     "whoosh",
+     "w6",
+     0.4
+    ],
+    [
+     "pop",
+     "w11",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w4"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Teachers couldn't stop him. Moms couldn't stop him. Even the mailman ran.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     -3.0,
+     1.5,
+     20
+    ],
+    "mom": [
+     3.0,
+     1.5,
+     -20
+    ],
+    "fogg": [
+     7.0,
+     2.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "backwards",
+     "dist": 2.5,
+     "dur": 0.6,
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w5"
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "run",
+     "to": [
+      14.0,
+      3.0
+     ],
+     "at": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.8
+    ],
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "punch": "w1"
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w4",
+     "punch": "w5"
+    },
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "But every kid in this town knows one trick.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Say good game to a stone giant, and he shrinks one size. Every single time.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -3.5,
+     5.0,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       2.0
+      ],
+      [
+       "w9",
+       2.0
+      ],
+      [
+       "w10",
+       1.5
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "size": [
+      8.0,
+      5.0,
+      14.8
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOOD GAME = SHRINK",
+     "pos": [
+      0.0,
+      4.0,
+      8.5
+     ],
+     "show": "w1",
+     "color": "#facc15"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Jax has never said good game. Not once. Not even to his grandma. He thinks it means you lost.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     1.0,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     -2.5,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sad",
+     "at": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "So I got the whole school together. Two hundred kids. One plan.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0.0,
+     2.0,
+     0
+    ]
+   },
+   "followers": [
+    {
+     "leader": "leo",
+     "n": 14,
+     "cols": 5,
+     "gap": 3.4,
+     "back": 3.2,
+     "row": 3.2,
+     "appear": "w2",
+     "appear_step": 0.04
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "On three. One, two, three. Good game!",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.0,
+     6.0,
+     0
+    ],
+    "kai": [
+     -4.0,
+     6.5,
+     0
+    ],
+    "lily": [
+     2.5,
+     6.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       3.0
+      ],
+      [
+       "w5",
+       3.0
+      ],
+      [
+       "w6",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -2.5,
+      0
+     ],
+     "size": [
+      12.0,
+      7.5,
+      22.2
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w6",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "leo",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": "w5",
+     "punch": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Jax shrank. He stomped. We yelled louder. Good game! Good game!",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.0,
+     6.0,
+     0
+    ],
+    "kai": [
+     -4.0,
+     6.5,
+     0
+    ],
+    "lily": [
+     2.5,
+     6.5,
+     0
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       2.2
+      ],
+      [
+       "w3",
+       2.4
+      ],
+      [
+       "w7",
+       2.4
+      ],
+      [
+       "w8",
+       1.8
+      ],
+      [
+       "w9",
+       1.8
+      ],
+      [
+       "w10",
+       1.3
+      ]
+     ],
+     "pecks": [
+      "w3"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      -1.5,
+      0
+     ],
+     "size": [
+      8.8,
+      5.5,
+      16.28
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.9
+    ],
+    [
+     "pop",
+     "w8",
+     0.6
+    ],
+    [
+     "pop",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": 0,
+     "punch": "w3"
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    },
+    {
+     "on": "prop:giant",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "A minivan. A mailbox. A normal kid. We should have stopped there.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.5,
+     5.5,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      1.5,
+      0.5,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       1.3
+      ],
+      [
+       "w2",
+       1.0
+      ],
+      [
+       "w4",
+       0.75
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      1.5,
+      0.5,
+      0
+     ],
+     "size": [
+      5.2,
+      3.25,
+      9.62
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w2",
+     0.6
+    ],
+    [
+     "pop",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "punch": "w2"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "But nobody told us what happens if you keep going.",
+   "set": "school_front",
+   "look": "dusk",
+   "place": {
+    "leo": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "turn": -25,
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Good game. Good game. Good game!",
+   "set": "park",
+   "place": {
+    "kai": [
+     -3.0,
+     5.0,
+     10
+    ],
+    "lily": [
+     3.0,
+     5.0,
+     -10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.0,
+      1.0,
+      0
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.75
+      ],
+      [
+       "w1",
+       0.5
+      ],
+      [
+       "w3",
+       0.3
+      ],
+      [
+       "w5",
+       0.15
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.0,
+      1.0,
+      0
+     ],
+     "size": [
+      3.0,
+      1.88,
+      5.55
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w1",
+     0.5
+    ],
+    [
+     "pop",
+     "w3",
+     0.5
+    ],
+    [
+     "pop",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Now Jax is the size of my thumb. And he is really mad.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.2,
+     3.0,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.5,
+      1.5,
+      20
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.12
+      ]
+     ],
+     "pecks": [
+      "w9",
+      "w10"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.5,
+      1.5,
+      0
+     ],
+     "size": [
+      0.48,
+      0.3,
+      0.89
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "nod": 35,
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w9",
+     0.3
+    ],
+    [
+     "boing",
+     "w10",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Fine by me, honestly. Tiny Jax can't take my cookie.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.2,
+     3.0,
+     10
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.5,
+      1.5,
+      20
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.12
+      ]
+     ],
+     "pecks": [
+      "w6"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.5,
+      1.5,
+      0
+     ],
+     "size": [
+      0.48,
+      0.3,
+      0.89
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "w8",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Which is bad, because tiny stomps still count.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.2,
+     3.5,
+     20
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      0.5,
+      1.5,
+      20
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.12
+      ],
+      [
+       "w5",
+       0.12
+      ],
+      [
+       "w6",
+       0.25
+      ],
+      [
+       "w7",
+       0.45
+      ]
+     ],
+     "pecks": [
+      "w5",
+      "w6",
+      "w7"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      0.5,
+      1.5,
+      0
+     ],
+     "size": [
+      1.8,
+      1.12,
+      3.33
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "backwards",
+     "dist": 1.5,
+     "dur": 0.5,
+     "at": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.7
+    ],
+    [
+     "thud",
+     "w7",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0,
+     "punch": "w6"
+    }
+   ]
+  },
+  {
+   "text": "And somebody just beat him at rock, paper, scissors.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     -2.0,
+     4.0,
+     30
+    ]
+   },
+   "turkeys": [
+    {
+     "id": "gk",
+     "at": [
+      1.0,
+      0.5,
+      -10
+     ],
+     "style": "gatekeeper",
+     "scale": 1.0,
+     "scale_keys": [
+      [
+       0,
+       0.45
+      ],
+      [
+       "w7",
+       0.45
+      ],
+      [
+       "w8",
+       0.8
+      ]
+     ],
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "giant",
+     "pos": [
+      1.0,
+      0.5,
+      0
+     ],
+     "size": [
+      3.2,
+      2.0,
+      5.92
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "terror",
+     "at": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "prop:giant",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w7",
+     "punch": "w8"
+    }
+   ]
+  }
+ ]
+}
