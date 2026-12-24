@@ -1,19 +1,22 @@
 ## Performance (rewritten by every run, step 1a)
 
-As of 2026-12-23 (TikTok views from Metricool; YouTube still returns no numbers; r016 left out, under 3 days old and
-not in the TikTok data yet; r017 posts today):
-- **Top 3:** r002 Don't Get Picked LAST, 1,098 (school moment everyone knows + poofs into a pigeon); r004 Don't Fake
-  SICK, 918 (faking sick + spots, antennae, wings); r008 Past BEDTIME, 665 (bedtime + poofs into a firefly), with r001
-  Don't Compliment MIA right behind at 664 (floats away).
-- **Bottom 3:** r011 Stop Copying ME, 286 (follows in a line: abstract); r013 Don't Sit STILL, 323 (a chair carries
-  you off: no body change); r015 Don't Steal a BITE, 329 (balloon belly + float: a visible change, but a repeat of
-  r001's float-away and the 15th "Mia in danger" shape in a row).
-- **Common thread:** all three winners turn a kid into a creature on screen, triggered by something every kid does
-  (picked last, faking sick, staying up). Two losers have no transformation; r015 shows a body change alone isn't
-  enough when the shape and the consequence (floating away) are repeats.
-- **Also:** no numbers moved since 2026-12-21 (r012 513, r014 524, r015 329); the API may only be refreshing
-  weekly. Every video through r015 used the same story shape and a "Don't ___" title; r016 (shape A), r017 (shape B)
-  and r018 (shape A again, pigeon POV: the #1 creature) are the test of the new rotation and titles.
+As of 2026-12-24 (TikTok views from Metricool; YouTube still returns no numbers; r017 left out, 1 day old; r018 is
+a spare and was never posted; median of all posted videos ~565):
+- **Hit:** r016 My Sister Turned Me Into a BUG, **5,492** in under 3 days (5x the old record, ~10x the median),
+  476 likes, 4 comments. First-person family title (not "Don't ___"), shape A (Leo breaks it), bug stages on Leo
+  himself, a sibling trigger every kid knows, and a caption ending in a question ("Who bugs YOU the most?"). Over the
+  2x bar, so r019 is its Part 2 (shape E2).
+- **Top 3 (3+ days old):** r002 Don't Get Picked LAST, 1,098 (school moment + poofs into a pigeon); r004 Don't Fake
+  SICK, 1,026 (faking sick + spots, antennae, wings); r008 Past BEDTIME, 668 (bedtime + poofs into a firefly), with
+  r001 Don't Compliment MIA at 666 (floats away).
+- **Bottom 3:** r011 Stop Copying ME, 290 (follows in a line: abstract); r015 Don't Steal a BITE, 382 (a repeat of
+  r001's float-away and the 15th "Mia in danger" in a row); r005 Don't Be NAUGHTY, 498 (North Pole: not an
+  everyday moment, crash-land instead of a body change).
+- **Common thread:** the top 4 all put a visible bug or creature change on a kid, triggered by an everyday kid or
+  family moment. The bug stages (spots, antennae, wings) have now won twice (r004, r016). The losers have no body
+  change or repeat an old consequence and shape.
+- **Also:** the first non-"Don't" title with a family member (r016) beat every "Don't" title by 5x; keep titles in
+  "My ___ / The ___ / One ___" curiosity form. r017 (shape B, turkeys) is only at 247 after one day.
 
 # Leo's Town (current format, from 2026-11-30)
 
@@ -37,6 +40,7 @@ not in the TikTok data yet; r017 posts today):
 | r016 | 2026-12-21 | My Sister Turned Me Into a BUG | [shape A] [idea 9/10] bug someone and you become a bug: every "stop bugging me" adds a stage (spots, antennae, wings) and at sunset anyone with wings becomes a real bug forever; the only way back is someone asking you to bug them. Leo, who asks too many questions, gets spots from his sister Tess at breakfast and antennae from Mom (asking for a ride to Grandma's); with the sun going down he bugs Dad on purpose for wings, flies across town to Grandma (the only person who ever says "come bug me"), she says it, poof; Tess asks to visit too, eleven times: "stop bugging me", spots | a spotted kid with antennae runs up and pokes a girl at the lockers, sprouts wings, lifts off and poofs into a beetle | videos/r016_bug_me.mp4 | 479144268 (17:00 America/Chicago; ElevenLabs Adam 1.4x; 66.4 s) |
 | r017 | 2026-12-22 | My Whole School Turned Into TURKEYS | [shape B] [idea 9/10] gobble your food and you're a turkey (belly puffs, then poof); still a turkey when the bell rings = turkey forever; a pat on the back (like burping a baby) turns you back. Leo, the slowest eater in town (chews every bite thirty times), is the only kid left human after Jax turns the school pizza party into a race (last one done cleans the cafeteria) and twenty kids gobble into turkeys; Leo pats them back one by one with seconds to the bell while Jax eats all eleven pizzas himself and becomes the biggest turkey in town, too big for anyone to reach his back; now he's the school mascot | a kid stuffing pizza in the cafeteria, belly ballooning, poofs into a turkey | videos/r017_gobble_turkey.mp4 | 481661297 (2026-12-23 17:00 America/Chicago; rendered after 8 PM: first render's finish step timed out, retried; ElevenLabs Adam 1.4x; 64.0 s; script trimmed to 241 words because the voice ran long) |
 | r018 | 2026-12-23 | One Word Made Me a PIGEON | [shape A] [idea 9/10] say "mine" and you're a pigeon; still a pigeon when the streetlights come on = pigeon forever; the only way back is someone handing you something and saying "it's yours". Leo yells "mine" over Jax's last cookie and poofs; Jax eats the cookie, Mom chases him round the yard, Dad thinks he's a hat, the forever pigeons make him their leader; Leo remembers Mr. Fogg the mailman says "it's yours" to everybody, even the dog, lands at his feet: "well, it's yours, little guy", poof, holding Grandma's birthday card ($10) a second before the streetlights; Jax asks to see it and Leo yells "mine" (poof, loops to the opening) | Leo leaps for Jax's cookie screaming and poofs into a pigeon at 0.4 s while Jax staggers back | videos/r018_mine_pigeon.mp4 | SPARE, not scheduled (2026-12-23 already had r017 at 17:00); ElevenLabs Adam 1.4x; 64.0 s; caption: In this town, say mine and you're a pigeon. Could you go a whole day without saying it? 👇 #roblox #robloxstory #inthistown #leostown |
+| r019 | 2026-12-24 | My Sister Became a BUG (Part 2) | [shape E2] [idea 10/10] Part 2 of r016 (5,492 views): same rule (bug someone and you become a bug; every "stop bugging me" adds a stage; wings at sunset = bug forever; cure = someone asks you to bug them). Recap: Leo told Tess "stop bugging me", so she has spots; she begs Mom to "ask me to bug you" (begging is bugging: antennae), then Dad at his bike (wings); she buzzes off toward the setting sun because bugs fly to the brightest light (planted ~28 s); Leo sets his 200-watt lamp on the driveway, every bug in town comes (fireflies, beetles, ladybugs, the mailman beetle), Tess lands, and with ten seconds left Leo says what no big brother says, "Tess, come bug me": wings, antennae, spots gone in 3 stages; now she bugs him forever and he can't say stop, "because in this town," (loops) | Tess stumbles back from Leo at breakfast as green spots race up her arms (close push-in) | videos/r019_bug_me_part2.mp4 | 484671573 (17:00 America/Chicago; ElevenLabs Adam 1.4x; 64.6 s; script cut from 268 to 244 words because the voice ran long) |
 
 # Brokeville episode log
 
