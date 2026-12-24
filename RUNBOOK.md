@@ -1,7 +1,7 @@
 # Leo's Town: daily Roblox story Short (runbook)
 
 Follow this top to bottom to make **one new "In this town..." Roblox story Short** and schedule it on YouTube and
-TikTok. Expect about 1.5–2 hours, most of it waiting for GitHub to render. Work in the foreground and poll with
+TikTok. Expect about 2–2.5 hours, most of it waiting for GitHub to render. Work in the foreground and poll with
 `sleep` calls under 10 minutes each. Background jobs stop when the session goes idle.
 
 Archived formats (don't make these any more): `RUNBOOK-explainers.md` (3D explainers), `RUNBOOK-roblox-stories.md`
@@ -11,19 +11,26 @@ Archived formats (don't make these any more): `RUNBOOK-explainers.md` (3D explai
 
 - **Channel:** **Leo's Town** (formerly Brokeville) on YouTube + TikTok, both through Metricool (blogId **8340054**,
   timezone America/Chicago). Logo and banner: `brand/`.
-- **What:** vertical **"In this town, ..."** Roblox-style story Shorts, **62–68 s** (TikTok Creator Rewards only pays
-  on videos over 1 minute). They're made with **Town Story Engine** (github.com/CocajolaOffical/town-story-engine, MIT),
+- **What:** vertical **"In this town, ..."** Roblox-style **twist thrillers**, **95–110 s** (Shorts allow up to 3 min;
+  TikTok Creator Rewards pays over 1 minute). Since 2026-12-24 the owner wants the style of the reference Short
+  "The Twins" (butter blox, 155K likes): a creepy town rule with a deadline, told first person, with a twist and an
+  ending that loops into the hook. See `jobs/ex02_forgotten/` for the worked example (script, plan, style, music). They're made with **Town Story Engine** (github.com/CocajolaOffical/town-story-engine, MIT),
   pinned to the commit in `tse/ENGINE_SHA`. Real Roblox catalogue clothing, spring animation, a cut every 1–2 s,
   one-word captions, music and foley are all automatic.
 - **Narrator:** first person, **"I" = Leo** (cast `red`). Recurring friends: Mia (`mia`), Jax (`jax`). Give each video
   its own premise and at most 4 named characters.
 - **Voice:** ElevenLabs **"Adam - Dominant, Firm"** (voice id `pNInz6obpgDQGcFmaJgB`, the engine's ElevenLabs
-  provider, model eleven_multilingual_v2, speed 1.1), then **pitched up 1.4x** (pitch and formants together, same
-  speed), chosen by the owner on 2026-12-14. It runs on GitHub (step 2) with the repo secret `ELEVENLABS_API_KEY`.
+  provider, model eleven_multilingual_v2, speed 1.1), then **pitched up 1.6x with the formants kept**
+  (`"pitch_ratio": 1.6, "formant": "preserved"`). That lands on the reference narrator's pitch (~175 Hz) while keeping
+  a natural voice (owner chose Adam on 2026-12-14; matched to the reference voice on 2026-12-24). It runs on GitHub (step 2) with the repo secret `ELEVENLABS_API_KEY`.
   Never print or commit the key. If ElevenLabs fails (no key, out of credits, blocked), the voice job stops rather
   than quietly switching voices. Then re-run step 2 once with the fallback voice.json below, finish the video, and
   say in the summary that ElevenLabs failed and why (from `voice_done.json` or the ci-logs log).
-- **Audience:** NOT made for kids (YouTube setting), but everything is kid-safe. Cartoon peril only. No gore, no
+- **Look and sound (automatic):** flat classic Roblox faces (`tse/faces_rbx`, put into the engine by
+  `tse/apply_faces.py` on every render), a dark music bed (`tse/make_music.py`, step 1f), a church bell sound
+  (`"sfx": [["bell", "w0", 0.9]]`, from `tse/sfx/`).
+- **Audience:** NOT made for kids (YouTube setting), but everything is kid-safe. Creepy, never gory: people get
+  forgotten, swapped, locked out, turned to stone; nobody is hurt on screen and no blood. No
   realistic weapons on people, no real tragedies, no real brands or creators' names inside the story. Original
   stories only. Never copy another creator's script.
 - **Engine code:** the owner approved running the pinned Town Story Engine commit (2026-11-30). Only run that commit.
@@ -47,7 +54,7 @@ pip `bpy` module. The engine's own docs are your reference. Read them before sta
 - `~/tse/.claude/skills/make-town-video/SKILL.md`: the workflow
 - `~/tse/bounce/STORY_PIPELINE.md`: sets, props, verbs, checks
 - the docstring at the top of `~/tse/bounce/tools/plan_story.py` (plan.json format), plus `~/tse/examples/demo/plan.json`
-- `~/bv/jobs/r001_compliment_float/plan.json`: a full 64 s plan that passed every check
+- `~/bv/jobs/ex02_forgotten/`: a full ~100 s twist-thriller (plan.json, style.json, make_plan.py) that passed every check
 
 ## 1. Idea + script (read this whole section; it's where views are won or lost)
 
@@ -57,72 +64,71 @@ Call Metricool `getAnalyticsDataByMetrics` (brandId `8340054`, from the first Le
 with TikTok metrics `["TKPO01","TKPO05","TKPO07","TKPO08","TKPO10","TKPO13","TKPO15"]`. YouTube
 `["YTVP01","YTVP17","YTVP06","YTVP08"]` too, when it returns numbers. Ignore videos under 3 days old because they're
 still growing. Rewrite the **Performance** section at the top of `episodes.md`: the top 3 and bottom 3 videos by views,
-each with one line on why (premise type, transformation, story shape), plus anything new you notice. **Copy what the
+each with one line on why (premise, cost, twist, story shape), plus anything new you notice. **Copy what the
 top 3 have in common; avoid what the bottom 3 share.** **Ride a hit:** if any video from the last 7 days has at least 2x
 the median views of all Leo's Town videos, today's video is its **Part 2** (same rule, same cast, shape E2, title
 "... (Part 2)", first line a one-sentence recap). Do at most one Part 2 per hit; a Part 3 only if Part 2 also hits. As of 2026-12-18 the lesson was:
-- **Winners:** an everyday kid moment everyone has lived (getting picked last, faking sick, being complimented) plus
-  a **visible, funny body change** (pigeon 1,098 views, bug 903, floating 664).
+- **Winners (old comedy format):** an everyday kid moment plus a visible, funny body change (pigeon 1,098 views,
+  bug 903, floating 664). The comedy format stalled around 1k, so the owner switched to twist thrillers on 2026-12-24;
+  compare the new videos against each other, not against the comedy ones.
 - **Losers:** abstract or invisible consequences (falling asleep 277, following someone in a line 282, vanishing 429),
   plus the same story shape every day.
 
 ### 1b. Pick the premise (score it before writing)
 
-Brainstorm 30 rules (town-story-scripts skill), then **score the top 5 out of 10** and only write one that scores 8+:
-- **+3 relatable trigger:** something nearly every kid does every week (school, lunch, siblings, chores, bedtime,
-  phones and games, parents, pets, homework, birthdays, sports). Not a rare situation.
-- **+3 visible transformation:** the rule-breaker turns into an animal, object, food, giant or tiny person, a color, or
-  floats or flies. The change happens on screen and gets worse in stages. Never "falls asleep", "vanishes",
-  "follows someone" or "is stuck", or anything the camera can't show changing.
-- **+2 "wait, what happens if...?":** viewers instantly imagine breaking the rule themselves, and could argue a loophole
-  in the comments.
-- **+2 animatable today** with existing sets, props and verbs (STORY_PIPELINE). Don't build new sets in a scheduled run.
+Brainstorm 20 creepy town rules, then **score the top 5 out of 10** and only write one that scores 8+:
+- **+3 a rule with a deadline and a cost:** something happens to someone at a set time unless they do something
+  ("every night at 3 AM, somebody gets forgotten"; "on your 13th birthday, your reflection gets one day to replace you").
+  The cost is creepy, not violent: forgotten, swapped, replaced, locked in, turned to stone, frozen, erased from photos.
+- **+3 a twist hiding in the rules:** a hidden or misread rule that flips the ending (ex02: rule four, "every name given
+  back is a name taken"). The viewer should want to rewatch to catch it.
+- **+2 "what would I do?":** viewers instantly plan their own trick and want to argue it in the comments.
+- **+2 animatable today** with existing sets, props, verbs and looks (STORY_PIPELINE). Don't build new sets in a
+  scheduled run.
 
-Don't repeat a premise, a transformation used in the last 10 videos, or a hook action (check the Leo's Town table).
+Don't repeat a premise or a twist used before (check the Leo's Town table).
 
-### 1c. Story shape: rotate, never the same shape twice in a row
+### 1c. Story shape (the reference's structure, in this order)
 
-The old shape ("Leo is the worst at X, Mia is in danger, Leo's flaw saves her") ran 15 times in a row and views fell.
-Pick one of these, and log which one in the table's Premise column as `[shape A]` etc.:
-- **A, Leo breaks it:** Leo breaks the rule by accident in the first 5 s and spends the video trying to undo it.
-- **B, backfire:** Jax tries to use the rule to get ahead or bully someone, and it backfires on him in a big, funny way.
-- **C, the reason:** everyone obeys a weird rule; Leo finds out *why* it exists, and the last line reveals it as a twist.
-- **D, escalation:** a whole crowd breaks it (a class, a party, the whole school) and chaos spreads. Show counts
-  ("by lunch, 40 pigeons").
-- **E, Part 1 (at most once a week):** end on a real cliffhanger ("...and that's when my mom walked in. Part 2
-  tomorrow."). The next run must make Part 2 (`[shape E2]`), titled "... (Part 2)", which opens with a one-line recap.
-Mia is the one in danger **at most 2 days in 5**. Leo isn't always "the worst at X" either. Vary the characters.
+1. **Hook, 0–4 s:** "In this town, <the rule and its cost>." then a 2–3 word punch ("Not killed. Forgotten.").
+2. **The rules, 4–15 s:** where they're written, then 3 numbered rules, each shown on a sign.
+3. **The catch, one line:** why the rules are harder than they sound.
+4. **How the town copes, 15–30 s:** 3 named townspeople and their oddly specific tricks, one line each.
+5. **The personal stake, 30–50 s:** it happens to Leo's family or friend. Small, eerie clues (an extra plate, an
+   empty desk, a jacket that fits nobody).
+6. **The deadline, 50–70 s:** a clock time on screen, Leo searching, a discovery.
+7. **The reversal, 70–90 s:** Leo wins, then the hidden rule flips it (planted in step 2 or 4 so it feels fair).
+8. **The loop, last 5 s:** an unsettling final image, then the last line repeats the hook line word for word so the
+   replay is seamless. A line that invites comments fits here (ex02: "So if you're watching this, say it.").
+Rotate who the stake is about (a sibling, a parent, Mia, Jax, Leo himself) and the cost; never two days the same.
 
 ### 1d. Script rules
 
-- **First frame and first sentence = the payoff of the rule.** The video opens on the transformation already
-  happening (a kid mid-poof into a pigeon), never a wide establishing shot or a calm walk. The first sentence starts
-  "In this town," and has the rule AND its consequence in **10 words or fewer**.
-- **By 3 s** the viewer must know the rule, see it, and see that it's about to happen to someone.
-- **Something visibly changes every 2–3 s.** Every beat moves the story; cut any line that only describes.
-- **Escalate with specific numbers and stakes** ("three bites and you float away", "the sun sets in one minute").
-- **Plant the loophole by ~30 s**, so the clever ending feels fair.
-- **Last line = a loop.** End on a short line that flows back into the opening rule, so the replay feels continuous
-  (end on "...which is why, in this town," or a callback that repeats the first sentence's key word). Never end on a
-  moral or a "thanks for watching".
-- **Aim for 255–285 words** (the voice step fits it to 64 s).
+- **First person, Leo telling it**, past tense, calm and matter-of-fact. Creepy comes from the details, not from
+  shouting. Short sentences. Fragments are fine ("Pink backpack. My eyes.").
+- **Specific details** beat general ones: names (Mrs. Pike, the Brooks brothers), times (2:58), counts (four plates).
+- **Write numbers so the voice reads them right:** "3 AM", "two fifty-eight". No "a.m." (it breaks the timings).
+- **Every line must be stageable** (sets, props, verbs, signs) or carry a `not_shown` waiver in plan.json.
+- **Aim for 380–420 words** (the voice step fits it to ~100 s).
 
 ### 1e. Title and caption (decide them now, while the idea is fresh)
 
-- **Title:** 3–6 words that tease the transformation or the twist, with one CAPS word and no "Don't ___" template.
+- **Title:** 3–6 words that tease the rule or the twist, with one CAPS word and no "Don't ___" template.
   Use at most one "Don't" title in any 5 days. Good: "My Brother Turned Into a PIGEON", "Why We Can't Say BORED",
   "The Whole School Became BALLOONS". Then add ` #roblox #shorts`.
 - **Caption (TikTok and the post text):** the first sentence of the script, then a question that gets comments
-  ("Would you survive this town? 👇" / "What rule should my town have next?"), then
+  ("What would your trick be? 👇" / "Would you have said the name?"), then
   `#roblox #robloxstory #inthistown #leostown`.
 
 ### 1f. Files
 
 Folder name: `r<NNN>_<slug>` (lowercase, underscores, next number). Write `jobs/<name>/script.txt` (one paragraph)
 and `jobs/<name>/plan.json` (one beat per sentence or short group; beat texts joined with spaces must equal the
-script). In plan.json, **beat 1's first shot must be a close or medium shot of the transformation**, not a wide one.
-Also write `jobs/<name>/style.json`: `{"hook_text": "<the rule in 4-9 words, CAPS, e.g. SAY MINE = YOU'RE A PIGEON>",
-"punch": ["<3-8 key words to show in yellow: the transformation, the trigger word, numbers>"]}`. The render's
+script). In plan.json, **beat 1's first shot must be a medium shot of the threat happening**, not a wide one.
+Also write `jobs/<name>/style.json`: `{"hook_text": "<the rule in 4-9 words, CAPS, e.g. EVERY NIGHT AT 3 AM, SOMEBODY GETS FORGOTTEN>",
+"punch": ["<6-12 key words to show in yellow: the threat, names, numbers, the twist word>"], "music_db": 13}`.
+Then make the music bed (a new seed each video, e.g. the episode number, so tracks differ):
+`python3 tse/make_music.py jobs/$N/audio/music.wav 120 --seed <NNN>` (use `--no-tick` if a clock tick doesn't fit). The render's
 final pass (`tse/post_style.py`) shows hook_text as a big yellow headline at the top while the first sentence is
 spoken, and draws the one-word captions bigger with those words in yellow.
 
@@ -130,13 +136,13 @@ spoken, and draws the one-word captions bigger with those words in yellow.
 
 ```bash
 N=r<NNN>_<slug>; cd ~/bv
-echo '{"provider": "elevenlabs", "voice": "pNInz6obpgDQGcFmaJgB", "speed": 1.1, "pitch_ratio": 1.4}' > jobs/$N/voice.json
-# fallback ONLY if the ElevenLabs job failed: {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1, "pitch_ratio": 1.4}
+echo '{"provider": "elevenlabs", "voice": "pNInz6obpgDQGcFmaJgB", "speed": 1.1, "pitch_ratio": 1.6, "formant": "preserved"}' > jobs/$N/voice.json
+# fallback ONLY if the ElevenLabs job failed: {"provider": "edge", "voice": "en-US-AndrewNeural", "speed": 1.1, "pitch_ratio": 1.3, "formant": "preserved"}
 git add jobs/$N && git commit -qm "Voice job $N" && git pull -q --rebase && git push -q
 S=$(git rev-parse HEAD)
 # poll (Actions API is blocked here, but check-runs works):
 gh api repos/th3nu8/brokeville-videos/commits/$S/check-runs --jq '.check_runs[] | [.name,.status,.conclusion] | @tsv'
-git pull -q --rebase; cat jobs/$N/voice_done.json      # "provider" must be "elevenlabs" (or "edge" only for the fallback), "pitch_ratio" 1.4
+git pull -q --rebase; cat jobs/$N/voice_done.json      # "provider" must be "elevenlabs" (or "edge" only for the fallback), "pitch_ratio" 1.6
 # if the voice job failed: git fetch -q origin ci-logs:refs/remotes/origin/ci-logs; git show origin/ci-logs:logs/<sha7>/voice-$N.log | tail -40
 ```
 
@@ -144,22 +150,30 @@ The workflow `.github/workflows/roblox-voice.yml` runs the engine's `audio_tools
 `jobs/$N/audio/vo_raw.mp3`. Then tighten and time it here:
 
 ```bash
-D=~/tse/bounce/clips/$N; mkdir -p $D/audio; cp ~/bv/jobs/$N/{script.txt,plan.json} $D/; cp ~/bv/jobs/$N/audio/vo_raw.* $D/audio/
+D=~/tse/bounce/clips/$N; mkdir -p $D/audio; cp ~/bv/jobs/$N/{script.txt,plan.json,style.json} $D/; cp ~/bv/jobs/$N/audio/vo_raw.* ~/bv/jobs/$N/audio/music.wav $D/audio/
+python3 ~/bv/tse/apply_faces.py ~/tse          # the flat classic faces + bell sound, so previews match the final
 python3 - <<EOF
 import re; s=open('$HOME/tse/make_video.py').read(); open('$D/story.py','w').write(re.search(r"STUB = '''(.*?)'''", s, re.S).group(1))
 EOF
-cd ~/tse && python3 make_video.py voice $N --target 64
+cd ~/tse && python3 make_video.py voice $N --target 100
 ```
 
-It prints `raw … tidy … final 64.0s`. If `tidy` is under 60 s, add a sentence; if it's over 72 s, cut words. After a
+It prints `raw … tidy … final 100.0s`. If `speed` is over 1.25, cut words; if `tidy` is under 92 s, add a line. After a
 script change, re-record: update `script.txt` and `plan.json`, delete `jobs/$N/audio/vo_raw.*`, change any byte in
 `voice.json`, and push again.
 
 ## 3. Stage, check, preview
 
 **Animation rules (from what top "In this town" channels do; follow them when you write plan.json):**
-- **Hero readable within 1.5 s:** beat 1 is a close or medium shot of the transformation happening, with a big push-in
-  (`"move": "push", "amount": 0.45`). Never open on scenery.
+- **Hero readable within 1.5 s:** beat 1 shows the threat happening (someone vanishing, the clock striking, Leo
+  running) in a medium shot with a big push-in (`"move": "push", "amount": 0.45`). Never open on scenery.
+- **Moody light is the default:** most beats at `"look": "night"` or `"dusk"`, bedrooms at night `"look": "hall_night"`.
+  Daytime only for the "how the town copes" montage and normal-life contrast. Never `"look": "interior"` on
+  `dining_room` (it blows out to white); leave the dining room on its own look.
+- **Signs carry the rules and clues** (`"signs"`): short text only, about `chars x size <= 9` (e.g. "1. THE BELL"
+  size 0.6, "MIA CARTER" size 0.5). Put them above and behind the actors (`"pos": [0, -7, 9.6]`), not over a
+  close-up's head, or they get cut off.
+- **Close-ups for faces:** the flat classic faces only read in close and medium shots. Use them for every reaction.
 - **Cut every 1.5–2.5 s and vary the angle every cut:** wide, then medium, then close, from different `az`. About 70%
   of shots are wide or medium (the story must read on mute); save close-ups for shock, reactions and the payoff.
 - **No empty "toy town":** other people (named cast, `life` extras or `followers` crowds) are in about half the shots.
@@ -169,8 +183,8 @@ script change, re-record: update `script.txt` and `plan.json`, delete `jobs/$N/a
   spooky or desperate moment, or sunset for the ending.
 - **Faces and framing:** the speaker's face is visible in every shot (no backs; `check` flags BACK). Keep heads inside
   the frame and the subject centered, since phones crop the sides.
-- **The transformation gets its own beats:** show it in at least 3 stages over the video (first sign, halfway, full),
-  each with an `sfx` and a shock face on someone watching.
+- **The threat gets its own beats:** every time the rule strikes (someone vanishes, the bell rings), give it a beat with
+  `vanish`/`show`, an `sfx` (bell, sparkle) and a shock face on someone watching.
 
 ```bash
 cd ~/tse && python3 make_video.py check $N        # repeat until "0 problem(s)"
@@ -196,10 +210,10 @@ rm -rf stage bakes
 Check every beat: the place the line names, the named object or action visible, faces visible, the hook moving,
 nobody tiny or cut off, and no camera inside a wall. Fix, re-check, and re-preview the beats you changed.
 
-## 4. Render on GitHub (about 45–55 minutes)
+## 4. Render on GitHub (about 70–95 minutes for ~100 s)
 
 ```bash
-cd ~/bv && cp $D/plan.json $D/timings.json jobs/$N/ && cp $D/audio/vo.wav jobs/$N/audio/
+cd ~/bv && cp $D/plan.json $D/timings.json jobs/$N/ && cp $D/audio/vo.wav jobs/$N/audio/   # music.wav and style.json are already in jobs/$N
 echo '{"res": "720x1280", "samples": 12, "quality": "final", "shards": 16, "out": "1080x1920", "chunk": 6}' > jobs/$N/render.json
 git add jobs/$N && git commit -qm "Render $N" && git pull -q --rebase && git push -q
 S=$(git rev-parse HEAD)   # poll check-runs as in step 2 until "finish completed success"
@@ -215,11 +229,11 @@ Transient failures: change any byte in `render.json` and push again. Never push 
 
 ```bash
 cd ~/bv && git pull -q --rebase
-ffprobe -v error -show_entries stream=width,height -show_entries format=duration -of compact videos/$N.mp4   # 1080x1920, 62–68 s, has audio
+ffprobe -v error -show_entries stream=width,height -show_entries format=duration -of compact videos/$N.mp4   # 1080x1920, 95–110 s, has audio
 ```
 
 Read `jobs/$N/sheet_*.jpg` and extract 8–10 frames across the video. Look at them. Never post a broken video, one
-under 61.5 s or over 70 s, or one with a frozen or black stretch.
+under 90 s or over 120 s, or one with a frozen or black stretch.
 
 ## 6. Post (one Metricool post to both networks)
 
