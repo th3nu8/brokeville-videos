@@ -12,8 +12,8 @@ import cairocffi as cairo
 S = 512
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "faces_rbx")
 INK = (0.07, 0.07, 0.08)
-EX, EY, RX, RY = (0.385, 0.615), 0.335, 0.043, 0.072     # eye centres and radii (fractions of the decal)
-MY = 0.60                                                   # mouth line height
+EX, EY, RX, RY = (0.38, 0.62), 0.455, 0.05, 0.082     # eye centres and radii (fractions of the decal; matches the head UV)
+MY = 0.705                                                  # mouth line height
 
 
 def ctx():
@@ -79,10 +79,10 @@ def brows(c, kind):
 
 
 def mouth(c, kind, w=0.085):
-    c.set_source_rgb(*INK); c.set_line_width(0.014)
+    c.set_source_rgb(*INK); c.set_line_width(0.018)
     x0, x1 = 0.5 - w, 0.5 + w
     if kind == "line":
-        c.move_to(0.5 - w * 0.6, MY + 0.01); c.line_to(0.5 + w * 0.6, MY + 0.01); c.stroke()
+        c.move_to(0.5 - w * 0.75, MY + 0.01); c.line_to(0.5 + w * 0.75, MY + 0.01); c.stroke()
     elif kind == "smile":
         c.move_to(x0, MY - 0.005); c.curve_to(0.5 - w * 0.5, MY + 0.07, 0.5 + w * 0.5, MY + 0.07, x1, MY - 0.005); c.stroke()
     elif kind == "smirk":

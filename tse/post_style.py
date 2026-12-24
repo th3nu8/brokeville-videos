@@ -55,5 +55,5 @@ def _captions(fdir, data):
 
 post._draw_caps, post.captions = _draw, _captions
 print("post_style: hook %.1fs %r, punch %s" % (t_hook, hook_text, sorted(punch)))
-sys.argv = [os.path.join(ENG_TOOLS, "story_render.py"), clip, "--only-post"]
+sys.argv = [os.path.join(ENG_TOOLS, "story_render.py"), clip, "--only-post"] + (["--music-db", str(style["music_db"])] if "music_db" in style else [])
 runpy.run_path(sys.argv[0], run_name="__main__")

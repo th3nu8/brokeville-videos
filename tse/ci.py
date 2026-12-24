@@ -104,6 +104,7 @@ def render(name, spec):
     json.dump(stats, open(os.path.join(REPO, "stage", "stats_%s.json" % os.environ.get("SHARD", "0")), "w"))
 def finish(name):
     d = clip(name)
+    subprocess.run([sys.executable, os.path.join(REPO, "tse", "apply_faces.py"), ENG], check=True)   # extra sfx for the mix
     for i in sorted(glob.glob(os.path.join(REPO, "bakes", "*"))):
         os.makedirs(os.path.join(d, "segs", os.path.basename(i)), exist_ok=True)
         shutil.copy(os.path.join(i, "bake.json"), os.path.join(d, "segs", os.path.basename(i), "bake.json"))

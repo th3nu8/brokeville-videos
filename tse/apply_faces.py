@@ -4,7 +4,7 @@
 
 Overwrites <engine>/assets/generated/faces/<expr>.png (the per-frame expression swaps) and every
 <engine>/assets/avatars_classic/*/face.png (the resting face baked into the head) with the flat
-classic-Roblox-style decals. Idempotent; the original engine faces are kept as *.orig.png once.
+classic-Roblox-style decals, and adds tse/sfx/*.wav to <engine>/assets/sfx. Idempotent; the original engine faces are kept as *.orig.png once.
 """
 import glob, os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,4 +20,6 @@ for f in glob.glob(os.path.join(ENG, "assets", "avatars_classic", "*", "face.png
     if not os.path.exists(f[:-4] + ".orig.png"):
         shutil.copy(f, f[:-4] + ".orig.png")
     shutil.copy(os.path.join(SRC, "neutral.png"), f); n += 1
+for p in glob.glob(os.path.join(HERE, "sfx", "*.wav")):          # extra story sounds (bell, ...)
+    shutil.copy(p, os.path.join(ENG, "assets", "sfx", os.path.basename(p))); n += 1
 print("apply_faces: %d files" % n)
