@@ -58,7 +58,9 @@ with TikTok metrics `["TKPO01","TKPO05","TKPO07","TKPO08","TKPO10","TKPO13","TKP
 `["YTVP01","YTVP17","YTVP06","YTVP08"]` too, when it returns numbers. Ignore videos under 3 days old because they're
 still growing. Rewrite the **Performance** section at the top of `episodes.md`: the top 3 and bottom 3 videos by views,
 each with one line on why (premise type, transformation, story shape), plus anything new you notice. **Copy what the
-top 3 have in common; avoid what the bottom 3 share.** As of 2026-12-18 the lesson was:
+top 3 have in common; avoid what the bottom 3 share.** **Ride a hit:** if any video from the last 7 days has at least 2x
+the median views of all Leo's Town videos, today's video is its **Part 2** (same rule, same cast, shape E2, title
+"... (Part 2)", first line a one-sentence recap). Do at most one Part 2 per hit; a Part 3 only if Part 2 also hits. As of 2026-12-18 the lesson was:
 - **Winners:** an everyday kid moment everyone has lived (getting picked last, faking sick, being complimented) plus
   a **visible, funny body change** (pigeon 1,098 views, bug 903, floating 664).
 - **Losers:** abstract or invisible consequences (falling asleep 277, following someone in a line 282, vanishing 429),
@@ -119,6 +121,10 @@ Mia is the one in danger **at most 2 days in 5**. Leo isn't always "the worst at
 Folder name: `r<NNN>_<slug>` (lowercase, underscores, next number). Write `jobs/<name>/script.txt` (one paragraph)
 and `jobs/<name>/plan.json` (one beat per sentence or short group; beat texts joined with spaces must equal the
 script). In plan.json, **beat 1's first shot must be a close or medium shot of the transformation**, not a wide one.
+Also write `jobs/<name>/style.json`: `{"hook_text": "<the rule in 4-9 words, CAPS, e.g. SAY MINE = YOU'RE A PIGEON>",
+"punch": ["<3-8 key words to show in yellow: the transformation, the trigger word, numbers>"]}`. The render's
+final pass (`tse/post_style.py`) shows hook_text as a big yellow headline at the top while the first sentence is
+spoken, and draws the one-word captions bigger with those words in yellow.
 
 ## 2. Voice on GitHub (staging needs its word timings) (about 2 minutes)
 
@@ -150,6 +156,21 @@ script change, re-record: update `script.txt` and `plan.json`, delete `jobs/$N/a
 `voice.json`, and push again.
 
 ## 3. Stage, check, preview
+
+**Animation rules (from what top "In this town" channels do; follow them when you write plan.json):**
+- **Hero readable within 1.5 s:** beat 1 is a close or medium shot of the transformation happening, with a big push-in
+  (`"move": "push", "amount": 0.45`). Never open on scenery.
+- **Cut every 1.5–2.5 s and vary the angle every cut:** wide, then medium, then close, from different `az`. About 70%
+  of shots are wide or medium (the story must read on mute); save close-ups for shock, reactions and the payoff.
+- **No empty "toy town":** other people (named cast, `life` extras or `followers` crowds) are in about half the shots.
+  Every outdoor beat gets at least `"life": [2, 1]` unless the check says CLIP.
+- **2–3 locations per video, not 6.** Fewer, richer places read better than a tour of every set.
+- **Mood through light:** at least one beat changes the look for the turn of the story: a `"look": "night"` beat for a
+  spooky or desperate moment, or sunset for the ending.
+- **Faces and framing:** the speaker's face is visible in every shot (no backs; `check` flags BACK). Keep heads inside
+  the frame and the subject centered, since phones crop the sides.
+- **The transformation gets its own beats:** show it in at least 3 stages over the video (first sign, halfway, full),
+  each with an `sfx` and a shock face on someone watching.
 
 ```bash
 cd ~/tse && python3 make_video.py check $N        # repeat until "0 problem(s)"

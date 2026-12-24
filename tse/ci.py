@@ -108,7 +108,8 @@ def finish(name):
     for f in glob.glob(os.path.join(REPO, "stage", "segs", "*", "frames", "*.png")):
         seg = f.split(os.sep)[-3]; dst = os.path.join(d, "segs", seg, "frames"); os.makedirs(dst, exist_ok=True)
         shutil.copy(f, dst)
-    subprocess.run([sys.executable, os.path.join(B, "tools", "story_render.py"), d, "--only-post"], check=True)
+    # engine post pass (grade, captions, foley, music, encode) with the Leo's Town caption look (tse/post_style.py)
+    subprocess.run([sys.executable, os.path.join(REPO, "tse", "post_style.py"), d, os.path.join(REPO, "jobs", name)], check=True)
     os.makedirs(os.path.join(REPO, "videos"), exist_ok=True)
     c = cfg(name); W, H = c.get("out", "1080x1920").split("x")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(d, "out.mp4"), "-vf",
