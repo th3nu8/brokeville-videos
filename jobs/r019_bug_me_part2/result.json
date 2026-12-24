@@ -1,0 +1,15 @@
+{
+ "video": "videos/r019_bug_me_part2.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 28.1,
+ "max_shard_sec": 3123.8,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-24 19:05:29 UTC"
+}
