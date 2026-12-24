@@ -324,7 +324,7 @@
    ]
   },
   {
-   "text": "So Tess did the worst thing possible. She bugged people to fix it.",
+   "text": "So Tess did the worst thing possible.",
    "set": "dining_room",
    "place": {
     "tess": [
@@ -352,13 +352,13 @@
     {
      "who": "tess",
      "do": "face",
-     "at": "w7",
+     "at": "w5",
      "face": "evil"
     },
     {
      "who": "tess",
      "do": "pose",
-     "at": "w8",
+     "at": "w6",
      "pose": "flex_r",
      "face": "grin"
     }
@@ -376,7 +376,7 @@
      "size": "medium",
      "height": "chest",
      "az": -20,
-     "at": "w7"
+     "at": "w4"
     }
    ],
    "life": [
@@ -393,7 +393,7 @@
    ]
   },
   {
-   "text": "She ran to Mom. Please ask me to bug you! Please. Please. Please.",
+   "text": "She begged Mom. Ask me to bug you! Please. Please.",
    "set": "dining_room",
    "place": {
     "mom": [
@@ -429,35 +429,30 @@
     {
      "who": "tess",
      "do": "pose",
-     "at": "w4",
+     "at": "w3",
      "pose": "both_arms_up",
      "face": "cry"
     },
     {
      "who": "mom",
      "do": "face",
-     "at": "w6",
+     "at": "w5",
      "face": "sus"
     },
     {
      "who": "tess",
      "do": "hop",
-     "at": "w10"
+     "at": "w8"
     },
     {
      "who": "tess",
      "do": "hop",
-     "at": "w11"
-    },
-    {
-     "who": "tess",
-     "do": "hop",
-     "at": "w12"
+     "at": "w9"
     },
     {
      "who": "mom",
      "do": "face",
-     "at": "w11",
+     "at": "w9",
      "face": "angry"
     }
    ],
@@ -475,14 +470,14 @@
      "size": "medium",
      "height": "chest",
      "az": -25,
-     "at": "w4"
+     "at": "w3"
     },
     {
      "on": "mom",
      "size": "medium",
      "height": "chest",
      "az": 20,
-     "at": "w10"
+     "at": "w8"
     }
    ],
    "life": [
@@ -659,7 +654,7 @@
    ]
   },
   {
-   "text": "Please, please, please, ask me!",
+   "text": "Please, please, please!",
    "set": "driveway",
    "place": {
     "dad": [
@@ -697,13 +692,13 @@
     {
      "who": "dad",
      "do": "face",
-     "at": "w2",
+     "at": "w1",
      "face": "sus"
     },
     {
      "who": "dad",
      "do": "face",
-     "at": "w4",
+     "at": "w2",
      "face": "angry"
     }
    ],
@@ -720,7 +715,7 @@
      "size": "medium",
      "height": "chest",
      "az": -15,
-     "at": "w3"
+     "at": "w2"
     }
    ],
    "life": [
@@ -1005,7 +1000,7 @@
    ]
   },
   {
-   "text": "She flew over the park, straight toward the setting sun.",
+   "text": "She flew over the park, toward the setting sun.",
    "set": "park",
    "look": "dusk",
    "place": {
@@ -1081,7 +1076,7 @@
      "size": "wide",
      "height": "ground",
      "az": 0,
-     "at": "w6"
+     "at": "w5"
     }
    ],
    "life": [
@@ -1411,7 +1406,7 @@
    ]
   },
   {
-   "text": "Then I had an idea. I needed something brighter than the sun.",
+   "text": "I needed something brighter than the sun.",
    "set": "park",
    "look": "dusk",
    "place": {
@@ -1432,13 +1427,13 @@
     {
      "who": "leo",
      "do": "face",
-     "at": "w3",
+     "at": "w2",
      "face": "smug"
     },
     {
      "who": "leo",
      "do": "pose",
-     "at": "w5",
+     "at": "w4",
      "pose": "point",
      "face": "grin"
     }
@@ -1456,7 +1451,7 @@
      "size": "wide",
      "height": "ground",
      "az": 20,
-     "at": "w5"
+     "at": "w4"
     }
    ],
    "life": [
@@ -1530,7 +1525,7 @@
    ]
   },
   {
-   "text": "Two hundred watts. I switched it on, and the whole street glowed.",
+   "text": "Two hundred watts. The whole street glowed.",
    "set": "driveway",
    "look": "night",
    "place": {
@@ -1550,7 +1545,7 @@
     {
      "who": "leo",
      "do": "pose",
-     "at": "w4",
+     "at": "w3",
      "pose": "tada",
      "face": "joy"
     }
@@ -1564,14 +1559,14 @@
       5.0
      ],
      "show": "w0",
-     "hide": "w4",
+     "hide": "w3",
      "color": "#facc15"
     }
    ],
    "sfx": [
     [
      "ding",
-     "w4",
+     "w3",
      0.5
     ]
    ],
@@ -1594,7 +1589,7 @@
      "size": "wide",
      "height": "ground",
      "az": -25,
-     "at": "w7"
+     "at": "w3"
     }
    ],
    "life": [
@@ -2086,7 +2081,7 @@
    ]
   },
   {
-   "text": "I had to say the three words no big brother ever says.",
+   "text": "I had to say what no big brother ever says.",
    "set": "driveway",
    "look": "night",
    "place": {
@@ -2138,7 +2133,7 @@
      "size": "medium",
      "height": "chest",
      "az": 15,
-     "at": "w7"
+     "at": "w6"
     }
    ],
    "life": [
