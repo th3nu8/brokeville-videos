@@ -65,6 +65,8 @@ def plan(name):
     return mat
 def render(name, spec):
     d = clip(name); st = nseg(d); c = cfg(name)
+    if c.get("faces", "rbx") == "rbx":   # Leo's Town flat classic faces (tse/faces_rbx)
+        subprocess.run([sys.executable, os.path.join(REPO, "tse", "apply_faces.py"), ENG], check=True)
     sys.path.insert(0, os.path.join(B, "tools")); import post
     blender = os.path.join(REPO, "tse", "bin", "blender")
     stats = []

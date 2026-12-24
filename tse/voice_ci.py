@@ -41,7 +41,8 @@ if abs(ratio - 1.0) > 1e-3:
     # pitch the whole voice up/down by `ratio` (pitch and formants together, tempo unchanged)
     src = got[0]; pitched = os.path.join(clip, "audio", "vo_pitched.mp3")
     filters = subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout
-    af = ("rubberband=pitch=%s" % ratio) if " rubberband " in filters else \
+    fm = ":formant=preserved" if v.get("formant") == "preserved" else ""     # keep the voice's own timbre, only raise pitch
+    af = ("rubberband=pitch=%s%s" % (ratio, fm)) if " rubberband " in filters else \
          ("asetrate=44100*%s,aresample=44100,atempo=%s" % (ratio, round(1.0 / ratio, 6)))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ar", "44100", "-af", af, "-c:a", "libmp3lame", "-q:a", "2", pitched], check=True)
     os.rename(src, os.path.join(clip, "audio", "vo_unpitched" + os.path.splitext(src)[1]))
@@ -50,6 +51,7 @@ if abs(ratio - 1.0) > 1e-3:
 os.makedirs(os.path.join(job, "audio"), exist_ok=True)
 for f in glob.glob(os.path.join(job, "audio", "vo_raw.*")): os.remove(f)
 for f in got: shutil.copy(f, os.path.join(job, "audio"))
+for f in glob.glob(os.path.join(clip, "audio", "vo_unpitched.*")): shutil.copy(f, os.path.join(job, "audio"))   # for re-pitching later
 json.dump({"requested": v, "provider": used, "pitch_ratio": ratio, "voice": m.group(2) if m else "?", "log": (r.stdout + r.stderr)[-600:], "files": [os.path.basename(f) for f in got],
            "finished": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())}, open(os.path.join(job, "voice_done.json"), "w"), indent=1)
 print("voice ok:", got)
