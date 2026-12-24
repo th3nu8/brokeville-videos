@@ -25,7 +25,7 @@
     ]
    },
    "bugs": {
-    "tess": 0.3
+    "tess": 0.45
    },
    "do": [
     {
@@ -82,17 +82,18 @@
    "shots": [
     {
      "on": "tess",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
      "az": 15,
      "at": 0,
      "move": "push",
      "amount": 0.45,
-     "punch": "w3"
+     "punch": "w3",
+     "follow": true
     },
     {
      "on": "tess",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": -20,
      "at": "w7"
@@ -375,8 +376,9 @@
      "on": "tess",
      "size": "medium",
      "height": "chest",
-     "az": -20,
-     "at": "w4"
+     "az": 0,
+     "at": "w4",
+     "world_az": true
     }
    ],
    "life": [
@@ -397,14 +399,14 @@
    "set": "dining_room",
    "place": {
     "mom": [
-     3.0,
+     2.6,
      -1.0,
      40
     ],
     "tess": [
-     -7.0,
+     -1.6,
      -0.5,
-     -90
+     -40
     ]
    },
    "bugs": {
@@ -416,15 +418,6 @@
      "do": "hold",
      "at": 0,
      "item": "mug"
-    },
-    {
-     "who": "tess",
-     "do": "run",
-     "at": 0,
-     "to": [
-      0.3,
-      -0.5
-     ]
     },
     {
      "who": "tess",
@@ -458,26 +451,31 @@
    ],
    "shots": [
     {
-     "on": "tess",
+     "on": [
+      "tess",
+      "mom"
+     ],
      "size": "wide",
      "height": "chest",
-     "az": 20,
+     "az": 0,
      "at": 0,
-     "follow": true
+     "world_az": true
     },
     {
      "on": "tess",
      "size": "medium",
      "height": "chest",
-     "az": -25,
-     "at": "w3"
+     "az": 0,
+     "at": "w3",
+     "world_az": true
     },
     {
      "on": "mom",
      "size": "medium",
      "height": "chest",
-     "az": 20,
-     "at": "w8"
+     "az": 0,
+     "at": "w8",
+     "world_az": true
     }
    ],
    "life": [
@@ -584,9 +582,9 @@
      30
     ],
     "tess": [
-     -9.0,
-     1.0,
-     -90
+     -1.8,
+     -10.0,
+     0
     ]
    },
    "bugs": {
@@ -598,8 +596,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      -1.2,
-      1.0
+      -1.6,
+      0.6
      ]
     },
     {
@@ -621,9 +619,10 @@
      "on": "tess",
      "size": "wide",
      "height": "chest",
-     "az": 25,
+     "az": 0,
      "at": 0,
-     "follow": true
+     "follow": true,
+     "world_az": true
     },
     {
      "on": [
@@ -1210,7 +1209,7 @@
    "look": "dusk",
    "place": {
     "kai": [
-     -3.0,
+     -4.5,
      2.0,
      0
     ],
@@ -1220,7 +1219,7 @@
      0
     ],
     "ben": [
-     3.0,
+     4.5,
      2.0,
      0
     ],
@@ -1552,11 +1551,11 @@
    ],
    "signs": [
     {
-     "text": "200 WATTS",
+     "text": "200W",
      "pos": [
-      1.2,
-      -0.6,
-      5.0
+      0.0,
+      0.3,
+      6.6
      ],
      "show": "w0",
      "hide": "w3",
@@ -1586,8 +1585,8 @@
       "leo",
       "prop:lamp"
      ],
-     "size": "wide",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "az": -25,
      "at": "w3"
     }
@@ -1615,8 +1614,8 @@
    "look": "night",
    "place": {
     "leo": [
-     -2.8,
-     1.6,
+     -1.4,
+     2.4,
      -20
     ]
    },
@@ -1644,7 +1643,7 @@
       0
      ],
      "style": "firefly",
-     "scale": 0.6,
+     "scale": 0.45,
      "z": 3.8,
      "hover": 0.3
     },
@@ -1656,7 +1655,7 @@
       30
      ],
      "style": "firefly",
-     "scale": 0.6,
+     "scale": 0.45,
      "z": 3.2,
      "hover": 0.3
     },
@@ -1668,7 +1667,7 @@
       60
      ],
      "style": "firefly",
-     "scale": 0.6,
+     "scale": 0.45,
      "z": 4.4,
      "hover": 0.3
     },
@@ -1680,15 +1679,15 @@
       90
      ],
      "style": "firefly",
-     "scale": 0.6,
+     "scale": 0.45,
      "z": 2.8,
      "hover": 0.3
     },
     {
      "id": "bt0",
      "at": [
-      -7.0,
-      3.0,
+      -7.5,
+      -1.5,
       0
      ],
      "style": "beetle:#ef4444",
@@ -1696,8 +1695,8 @@
      "walk": [
       [
        "w3",
-       -3.15,
-       1.8
+       -1.4000000000000001,
+       -1.6
       ]
      ],
      "speed": 3.0
@@ -1706,7 +1705,7 @@
      "id": "bt1",
      "at": [
       7.5,
-      3.0,
+      -1.5,
       0
      ],
      "style": "beetle:#22c55e",
@@ -1714,8 +1713,8 @@
      "walk": [
       [
        "w3",
-       3.375,
-       1.8
+       3.5999999999999996,
+       -1.6
       ]
      ],
      "speed": 3.0
@@ -1723,8 +1722,8 @@
     {
      "id": "lb0",
      "at": [
-      -3.5,
-      2.6,
+      -4.5,
+      -2.6,
       0
      ],
      "style": "ladybug",
@@ -1733,8 +1732,8 @@
     {
      "id": "lb1",
      "at": [
-      -2.2,
-      3.4,
+      -3.0,
+      -3.4,
       0
      ],
      "style": "ladybug",
@@ -1743,8 +1742,8 @@
     {
      "id": "lb2",
      "at": [
-      3.6,
-      2.8,
+      4.2,
+      -2.4,
       0
      ],
      "style": "ladybug",
@@ -1753,8 +1752,8 @@
     {
      "id": "lb3",
      "at": [
-      4.8,
-      3.6,
+      5.6,
+      -3.2,
       0
      ],
      "style": "ladybug",
@@ -1763,8 +1762,8 @@
     {
      "id": "lb4",
      "at": [
-      -4.6,
-      3.8,
+      -5.8,
+      -3.6,
       0
      ],
      "style": "ladybug",
@@ -1773,8 +1772,8 @@
     {
      "id": "lb5",
      "at": [
-      2.4,
-      3.9,
+      6.8,
+      -2.0,
       0
      ],
      "style": "ladybug",
@@ -1784,7 +1783,7 @@
      "id": "mm",
      "at": [
       8.0,
-      1.6,
+      0.2,
       -90
      ],
      "style": "beetle:#2563eb",
@@ -1792,8 +1791,8 @@
      "walk": [
       [
        "w9",
-       4.0,
-       1.6
+       4.2,
+       0.2
       ]
      ],
      "speed": 4.0
@@ -1824,9 +1823,19 @@
      "world_az": true
     },
     {
+     "on": [
+      "leo",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": "w4"
+    },
+    {
      "on": {
-      "x": 4.0,
-      "y": 1.6,
+      "x": 4.2,
+      "y": 0.2,
       "yaw": 0
      },
      "size": "medium",
@@ -1889,8 +1898,8 @@
    "shots": [
     {
      "on": "tess",
-     "size": "wide",
-     "height": "ground",
+     "size": "medium",
+     "height": "chest",
      "az": 20,
      "at": 0,
      "follow": true
@@ -2579,8 +2588,9 @@
      "on": "tess",
      "size": "medium",
      "height": "chest",
-     "az": -20,
-     "at": "w5"
+     "az": 0,
+     "at": "w5",
+     "world_az": true
     }
    ],
    "life": [
@@ -2601,9 +2611,9 @@
    "set": "dining_room",
    "place": {
     "tess": [
+     -3.2,
      -0.5,
-     -0.5,
-     -60
+     -50
     ],
     "leo": [
      3.2,
@@ -2623,7 +2633,7 @@
      "do": "point",
      "at": "w1",
      "xy": [
-      -0.5,
+      -3.2,
       -0.5
      ],
      "face": "angry"
@@ -2634,8 +2644,9 @@
      "on": "tess",
      "size": "medium",
      "height": "chest",
-     "az": 15,
-     "at": 0
+     "az": 0,
+     "at": 0,
+     "world_az": true
     }
    ],
    "life": [

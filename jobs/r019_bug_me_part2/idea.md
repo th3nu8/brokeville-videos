@@ -31,3 +31,6 @@ Loop: ends "Because in this town," on Leo pointing at Tess in the same dining-ro
 
 Title: My Sister Became a BUG (Part 2)
 Caption: In this town, bug someone and you become a bug. Would you ever tell YOUR sibling "come bug me"? 👇
+
+Voice: ElevenLabs Adam ran long (rev 1, 268 words: tidy 86 s, final 69 s), so the script was cut to 244 words (rev 2:
+tidy 80.7 s, speed 1.25, final 64.6 s).
