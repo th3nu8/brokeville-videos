@@ -1,22 +1,19 @@
 ## Performance (rewritten by every run, step 1a)
 
-As of 2026-12-24 (TikTok views from Metricool; YouTube still returns no numbers; r017 left out, 1 day old; r018 is
-a spare and was never posted; median of all posted videos ~565):
-- **Hit:** r016 My Sister Turned Me Into a BUG, **5,492** in under 3 days (5x the old record, ~10x the median),
-  476 likes, 4 comments. First-person family title (not "Don't ___"), shape A (Leo breaks it), bug stages on Leo
-  himself, a sibling trigger every kid knows, and a caption ending in a question ("Who bugs YOU the most?"). Over the
-  2x bar, so r019 is its Part 2 (shape E2).
-- **Top 3 (3+ days old):** r002 Don't Get Picked LAST, 1,098 (school moment + poofs into a pigeon); r004 Don't Fake
-  SICK, 1,026 (faking sick + spots, antennae, wings); r008 Past BEDTIME, 668 (bedtime + poofs into a firefly), with
-  r001 Don't Compliment MIA at 666 (floats away).
-- **Bottom 3:** r011 Stop Copying ME, 290 (follows in a line: abstract); r015 Don't Steal a BITE, 382 (a repeat of
-  r001's float-away and the 15th "Mia in danger" in a row); r005 Don't Be NAUGHTY, 498 (North Pole: not an
-  everyday moment, crash-land instead of a body change).
-- **Common thread:** the top 4 all put a visible bug or creature change on a kid, triggered by an everyday kid or
-  family moment. The bug stages (spots, antennae, wings) have now won twice (r004, r016). The losers have no body
-  change or repeat an old consequence and shape.
-- **Also:** the first non-"Don't" title with a family member (r016) beat every "Don't" title by 5x; keep titles in
-  "My ___ / The ___ / One ___" curiosity form. r017 (shape B, turkeys) is only at 247 after one day.
+As of 2026-12-25 (TikTok views from Metricool; YouTube still returns no numbers; r017 (2 days) and r019 (1 day, not
+in the TikTok data yet) left out as too new; r018 is a spare; median of the 16 posted videos 3+ days old ~563):
+- **Twist thrillers (new format from 2026-12-24):** none posted yet. r020 (today) is the first, so there is no
+  twist-thriller baseline and no Part 2 to ride. Compare r020 onward against each other, not against the comedy ones.
+- **Hit (old comedy format):** r016 My Sister Turned Me Into a BUG, **5,492** (~10x the median; same number as
+  yesterday, so it has plateaued), 476 likes, 4 comments. Its Part 2 (r019) already ran on 2026-12-24.
+- **Top 3 (3+ days old):** r016 BUG 5,492 (first-person family title, a sibling trigger, caption question);
+  r002 Picked LAST 1,098 (school moment + pigeon); r004 Fake SICK 1,026 (bug stages on a kid).
+- **Bottom 3:** r011 Stop Copying ME 290 (abstract follow-the-line cost); r015 Steal a BITE 382 (repeat of r001's
+  float-away, Mia in danger again); r005 Be NAUGHTY 498 (North Pole, not an everyday moment).
+- **Common thread:** the top 3 have a cost you can SEE on a kid, an everyday trigger, and (r016) a question that
+  invites comments; the losers are abstract or repeats. For twist thrillers: keep the cost visible (vanish beats,
+  signs with counts) and end on a question viewers can argue about.
+- **Also:** r017 (turkeys) is at only 247 after 2 days; the comedy format has stalled around 500-1,000 apart from r016.
 
 # Leo's Town (current format, from 2026-11-30)
 
@@ -41,6 +38,7 @@ a spare and was never posted; median of all posted videos ~565):
 | r017 | 2026-12-22 | My Whole School Turned Into TURKEYS | [shape B] [idea 9/10] gobble your food and you're a turkey (belly puffs, then poof); still a turkey when the bell rings = turkey forever; a pat on the back (like burping a baby) turns you back. Leo, the slowest eater in town (chews every bite thirty times), is the only kid left human after Jax turns the school pizza party into a race (last one done cleans the cafeteria) and twenty kids gobble into turkeys; Leo pats them back one by one with seconds to the bell while Jax eats all eleven pizzas himself and becomes the biggest turkey in town, too big for anyone to reach his back; now he's the school mascot | a kid stuffing pizza in the cafeteria, belly ballooning, poofs into a turkey | videos/r017_gobble_turkey.mp4 | 481661297 (2026-12-23 17:00 America/Chicago; rendered after 8 PM: first render's finish step timed out, retried; ElevenLabs Adam 1.4x; 64.0 s; script trimmed to 241 words because the voice ran long) |
 | r018 | 2026-12-23 | One Word Made Me a PIGEON | [shape A] [idea 9/10] say "mine" and you're a pigeon; still a pigeon when the streetlights come on = pigeon forever; the only way back is someone handing you something and saying "it's yours". Leo yells "mine" over Jax's last cookie and poofs; Jax eats the cookie, Mom chases him round the yard, Dad thinks he's a hat, the forever pigeons make him their leader; Leo remembers Mr. Fogg the mailman says "it's yours" to everybody, even the dog, lands at his feet: "well, it's yours, little guy", poof, holding Grandma's birthday card ($10) a second before the streetlights; Jax asks to see it and Leo yells "mine" (poof, loops to the opening) | Leo leaps for Jax's cookie screaming and poofs into a pigeon at 0.4 s while Jax staggers back | videos/r018_mine_pigeon.mp4 | SPARE, not scheduled (2026-12-23 already had r017 at 17:00); ElevenLabs Adam 1.4x; 64.0 s; caption: In this town, say mine and you're a pigeon. Could you go a whole day without saying it? 👇 #roblox #robloxstory #inthistown #leostown |
 | r019 | 2026-12-24 | My Sister Became a BUG (Part 2) | [shape E2] [idea 10/10] Part 2 of r016 (5,492 views): same rule (bug someone and you become a bug; every "stop bugging me" adds a stage; wings at sunset = bug forever; cure = someone asks you to bug them). Recap: Leo told Tess "stop bugging me", so she has spots; she begs Mom to "ask me to bug you" (begging is bugging: antennae), then Dad at his bike (wings); she buzzes off toward the setting sun because bugs fly to the brightest light (planted ~28 s); Leo sets his 200-watt lamp on the driveway, every bug in town comes (fireflies, beetles, ladybugs, the mailman beetle), Tess lands, and with ten seconds left Leo says what no big brother says, "Tess, come bug me": wings, antennae, spots gone in 3 stages; now she bugs him forever and he can't say stop, "because in this town," (loops) | Tess stumbles back from Leo at breakfast as green spots race up her arms (close push-in) | videos/r019_bug_me_part2.mp4 | 484671573 (17:00 America/Chicago; ElevenLabs Adam 1.4x; 64.6 s; script cut from 268 to 244 words because the voice ran long) |
+| r020 | 2026-12-25 | Our Class Had One EXTRA Kid | [twist thriller] [idea 9/10] every class has one extra kid; by Friday's last bell they take somebody's place. Rules: count your class every morning; one too many = the extra takes a place at Friday's last bell; point and say "you're not from here" and they're gone. Tricks: Mr. Hale only counts in photos (the extra never shows up in pictures), Miss June makes exactly 25 trays, Grandma Dot counts by name and by hugs. Stake: Jax (best friend) fading (his mom walks past him, name scratched off his locker, no tray). Leo points at Remy, the quiet new kid, at 3:14; Remy looks sorry for him and vanishes; count 25, Jax saved. TWIST: Monday's class photo has 24 faces and no Leo; rule two never says the extra kid knows: Leo is the extra and just picked whose place to take (Mom's 11 Christmas photos: he's in none). Loops to the hook | an extra kid sparkles into the class line in a dark hallway and runs into the gap (medium push-in), bell | videos/r020_extra_kid.mp4 | 485947837 (17:00 America/Chicago; ElevenLabs Adam 1.6x formant-kept; 100.8 s; 392 words; music seed 20) |
 
 # Brokeville episode log
 
