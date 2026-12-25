@@ -1,0 +1,3487 @@
+{
+ "cast": {
+  "leo": "red",
+  "jax": "jax",
+  "remy": "remy",
+  "hale": "teacher",
+  "june": "lunchlady",
+  "dot": "grandma",
+  "jmom": "mom",
+  "dex": "dex",
+  "milo": "milo",
+  "lily": "lily",
+  "kai": "kai",
+  "nora": "nora",
+  "zoe": "zoe",
+  "theo": "theo",
+  "ivy": "ivy",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, every class has one extra kid.",
+   "set": "school_hall_night",
+   "place": {
+    "ben": [
+     -8.25,
+     -2.0,
+     0
+    ],
+    "lily": [
+     -4.95,
+     -2.0,
+     0
+    ],
+    "kai": [
+     -1.65,
+     -2.0,
+     0
+    ],
+    "nora": [
+     1.65,
+     -2.0,
+     0
+    ],
+    "dex": [
+     7.5,
+     -5.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "show",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "run",
+     "at": 0,
+     "to": [
+      5.4,
+      -2.0
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.45,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "on": [
+      "kai",
+      "nora",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "bell",
+     0,
+     0.9
+    ],
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "class": "the class lined up in the dark school hallway (school_hall_night)"
+   }
+  },
+  {
+   "text": "By Friday, they take somebody's place.",
+   "set": "school_hall_night",
+   "place": {
+    "lily": [
+     -4.95,
+     -2.0,
+     0
+    ],
+    "kai": [
+     -1.65,
+     -2.0,
+     0
+    ],
+    "nora": [
+     1.65,
+     -2.0,
+     0
+    ],
+    "dex": [
+     4.95,
+     -2.0,
+     0
+    ],
+    "milo": [
+     8.25,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "vanish",
+     "at": "w3"
+    },
+    {
+     "who": "dex",
+     "do": "walk",
+     "at": "w3+0.3",
+     "to": [
+      8.25,
+      -2.0
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w4",
+     "face": "blank"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "dex",
+      "milo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "bell",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Nobody knows who.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "move": "push",
+     "amount": 0.35
+    }
+   ]
+  },
+  {
+   "text": "The rules are on a sign by the school doors.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ],
+    "ivy": [
+     -5,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": 10
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": "w6"
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "THE RULES",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "text": "One: count your class every morning.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -1.5,
+     -1.0,
+     0
+    ],
+    "nora": [
+     1.8,
+     -1.0,
+     0
+    ],
+    "lily": [
+     5.1,
+     -1.0,
+     0
+    ],
+    "ben": [
+     8.4,
+     -1.0,
+     0
+    ],
+    "leo": [
+     -6.0,
+     2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -1.5,
+      -1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      1.8,
+      -1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      5.1,
+      -1.0
+     ],
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": [
+      "kai",
+      "nora",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w4",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "1. COUNT",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Two: if there's one too many, the extra kid takes somebody's place at Friday's last bell.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -6.6,
+     -1.0,
+     0
+    ],
+    "nora": [
+     -3.3,
+     -1.0,
+     0
+    ],
+    "lily": [
+     0.0,
+     -1.0,
+     0
+    ],
+    "dex": [
+     3.3,
+     -1.0,
+     0
+    ],
+    "theo": [
+     6.6,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "dex",
+     "do": "walk",
+     "at": "w10+0.3",
+     "to": [
+      6.6,
+      -1.0
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hands_on_face",
+     "face": "terror"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w12",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "lily",
+      "dex",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w6"
+    },
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "bell",
+     "w14",
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "2. ONE TOO MANY",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Three: point at them and say, you're not from here, and they're gone.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -3.0,
+     1.0,
+     40
+    ],
+    "dex": [
+     3.0,
+     0.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      3.0,
+      0.0
+     ],
+     "face": "angry"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "talk"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "dex",
+     "do": "vanish",
+     "at": "w12"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w12+0.3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "at": "w6",
+     "world_az": true
+    },
+    {
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 40,
+     "at": "w11",
+     "world_az": true
+    },
+    {
+     "on": [
+      "kai",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w12",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.7
+    ]
+   ],
+   "signs": [
+    {
+     "text": "3. POINT. SAY IT.",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Sounds easy.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Except the extra kid has a desk, a locker, and a mom who loves them.",
+   "set": "school_hall",
+   "place": {
+    "dex": [
+     0,
+     -4.5,
+     0
+    ],
+    "jmom": [
+     3.3,
+     -3.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jmom",
+     "do": "face",
+     "at": "w11",
+     "face": "love"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w11",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": [
+      "dex",
+      "prop:desk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w5"
+    },
+    {
+     "on": [
+      "dex",
+      "jmom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w10"
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_desk",
+     "name": "desk",
+     "pos": [
+      -3.5,
+      -4.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobody can tell.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So everybody here has a trick.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.5,
+     0
+    ],
+    "ben": [
+     -6,
+     0.5,
+     30
+    ],
+    "kai": [
+     6,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "ben",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mr. Hale, our teacher, only counts us in photos, because the extra kid never shows up in pictures.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     -5.7,
+     -3.5,
+     0
+    ],
+    "lily": [
+     -1.9,
+     -3.5,
+     0
+    ],
+    "kai": [
+     1.9,
+     -3.5,
+     0
+    ],
+    "nora": [
+     5.7,
+     -3.5,
+     0
+    ],
+    "hale": [
+     6.5,
+     4.5,
+     135
+    ]
+   },
+   "do": [
+    {
+     "who": "hale",
+     "do": "photo",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hale",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": [
+      "ben",
+      "lily",
+      "kai",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5",
+     "world_az": true
+    },
+    {
+     "on": "hale",
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "text": "Miss June, the lunch lady, makes exactly twenty-five trays, and watches who goes hungry.",
+   "set": "cafeteria",
+   "place": {
+    "june": [
+     0,
+     1.0,
+     0
+    ],
+    "ivy": [
+     -4.5,
+     2.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "face": "sus"
+    },
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "june",
+     "do": "look",
+     "at": "w10",
+     "turn": -30
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "june",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "june",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "25 TRAYS",
+     "pos": [
+      0,
+      -7,
+      9.0
+     ],
+     "color": "#ffffff",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "And Grandma Dot counts her grandkids twice a day.",
+   "set": "school_front",
+   "place": {
+    "dot": [
+     0,
+     3.0,
+     0
+    ],
+    "zoe": [
+     -3.8,
+     1.0,
+     20
+    ],
+    "theo": [
+     3.8,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dot",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -3.8,
+      1.0
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "dot",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      3.8,
+      1.0
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": [
+      "dot",
+      "zoe",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "dot",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w6",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 A DAY",
+     "over": "dot",
+     "z": 7.0,
+     "color": "#ffffff",
+     "size": 1.0,
+     "show": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Once by name. Once by hugs.",
+   "set": "school_front",
+   "place": {
+    "dot": [
+     -1.2,
+     -0.9,
+     50
+    ],
+    "zoe": [
+     1.4,
+     1.6,
+     -125
+    ]
+   },
+   "do": [
+    {
+     "who": "dot",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "dot",
+     "do": "hug",
+     "at": "w3",
+     "to": "zoe",
+     "face": "love"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "dot",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "dot",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "On Monday, I counted our line.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -4.0,
+     -1.0,
+     0
+    ],
+    "lily": [
+     -0.7,
+     -1.0,
+     0
+    ],
+    "kai": [
+     2.6,
+     -1.0,
+     0
+    ],
+    "nora": [
+     5.9,
+     -1.0,
+     0
+    ],
+    "dex": [
+     9.2,
+     -1.0,
+     0
+    ],
+    "leo": [
+     -8.5,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -4.0,
+      -1.0
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      2.6,
+      -1.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": [
+      "jax",
+      "lily",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONDAY",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#ffffff",
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Twenty-six.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.35
+    }
+   ],
+   "signs": [
+    {
+     "text": "26",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.4
+    }
+   ]
+  },
+  {
+   "text": "I counted again. Twenty-six.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -4.0,
+     -1.0,
+     0
+    ],
+    "lily": [
+     -0.7,
+     -1.0,
+     0
+    ],
+    "kai": [
+     2.6,
+     -1.0,
+     0
+    ],
+    "nora": [
+     5.9,
+     -1.0,
+     0
+    ],
+    "dex": [
+     9.2,
+     -1.0,
+     0
+    ],
+    "leo": [
+     -8.5,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -4.0,
+      -1.0
+     ],
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      5.9,
+      -1.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "nora",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w3",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "26",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.4
+    }
+   ]
+  },
+  {
+   "text": "On Tuesday, Jax's mom walked right past him at pickup.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -1.0,
+     3.5,
+     0
+    ],
+    "jmom": [
+     -6.0,
+     -3.0,
+     -65
+    ]
+   },
+   "do": [
+    {
+     "who": "jmom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5.0,
+      2.0
+     ]
+    },
+    {
+     "who": "jmom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jmom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w7"
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "TUESDAY",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#ffffff",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "She waved at the kid behind him.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     5.0,
+     2.5,
+     -20
+    ],
+    "jmom": [
+     -4.0,
+     -2.0,
+     30
+    ],
+    "dex": [
+     1.0,
+     -2.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "jmom",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "dex",
+     "do": "wave",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "jmom",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "On Wednesday, his name was scratched off his locker.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     -5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w5",
+     "turn": 20
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "pos": [
+      0,
+      -7,
+      8.2
+     ],
+     "color": "#ffffff",
+     "size": 1.2,
+     "hide": "w5"
+    },
+    {
+     "text": "WEDNESDAY",
+     "pos": [
+      0,
+      -7,
+      9.8
+     ],
+     "color": "#ffffff",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Nobody in the hall even noticed.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "On Thursday, Miss June ran out of trays, and Jax was the one who went hungry.",
+   "set": "cafeteria",
+   "place": {
+    "june": [
+     -3.0,
+     1.0,
+     20
+    ],
+    "jax": [
+     3.0,
+     2.5,
+     -30
+    ],
+    "ivy": [
+     6.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "june",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "ivy",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w9",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "june",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "june",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w4"
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "THURSDAY",
+     "pos": [
+      0,
+      -7,
+      9.0
+     ],
+     "color": "#ffffff",
+     "size": 0.9
+    }
+   ],
+   "not_shown": {
+    "ran": "'ran out of trays', nobody runs"
+   }
+  },
+  {
+   "text": "Somebody was taking Jax's place.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ],
+    "jax": [
+     3.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": "w3"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "And the last bell rings at three fifteen.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell",
+     "w3",
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "3:15 PM",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Friday, three ten.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -1.0,
+     0.5,
+     0
+    ],
+    "lily": [
+     2.3,
+     0.5,
+     0
+    ],
+    "nora": [
+     5.6,
+     0.5,
+     0
+    ],
+    "ben": [
+     8.9,
+     0.5,
+     0
+    ],
+    "leo": [
+     -8.0,
+     3.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -4.5,
+      3.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "3:10 PM",
+     "pos": [
+      0,
+      -8,
+      7.5
+     ],
+     "color": "#f87171",
+     "size": 1.2
+    }
+   ]
+  },
+  {
+   "text": "I checked every face in the line.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -1.0,
+     0.5,
+     0
+    ],
+    "lily": [
+     2.3,
+     0.5,
+     0
+    ],
+    "nora": [
+     5.6,
+     0.5,
+     0
+    ],
+    "ben": [
+     8.9,
+     0.5,
+     0
+    ],
+    "leo": [
+     -4.5,
+     3.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6.0,
+      3.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Then I saw him.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Remy, the quiet kid by the fence.",
+   "set": "playground",
+   "place": {
+    "remy": [
+     0,
+     -5.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "remy",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Nobody remembered when he moved here. Not even Remy.",
+   "set": "playground",
+   "place": {
+    "remy": [
+     0,
+     -5.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "at": "w4",
+     "turn": -30
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -25,
+     "at": "w6"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "At three fourteen, I walked up, pointed at him, and said it.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -6.0,
+     -3.0,
+     -50
+    ],
+    "remy": [
+     2.5,
+     0.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      -2.5,
+      0.0
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      2.5,
+      0.0
+     ],
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": "w6"
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "3:14 PM",
+     "pos": [
+      0,
+      -8,
+      7.5
+     ],
+     "color": "#f87171",
+     "size": 1.2
+    }
+   ]
+  },
+  {
+   "text": "You're not from here.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -2.5,
+     0.0,
+     -90
+    ],
+    "remy": [
+     2.5,
+     0.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.5,
+      0.0
+     ],
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": 0,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Remy just looked at me, like he felt sorry for me.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -2.5,
+     0.0,
+     -90
+    ],
+    "remy": [
+     2.5,
+     0.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "remy",
+     "do": "nod",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": 0
+    },
+    {
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -55,
+     "at": "w6"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Then he was gone.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -2.5,
+     0.0,
+     -90
+    ],
+    "remy": [
+     2.5,
+     0.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2+0.2",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 45,
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell",
+     "w2",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "The bell rang. I counted. Twenty-five.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -4.0,
+     0.5,
+     0
+    ],
+    "lily": [
+     -0.7,
+     0.5,
+     0
+    ],
+    "nora": [
+     2.6,
+     0.5,
+     0
+    ],
+    "ben": [
+     5.9,
+     0.5,
+     0
+    ],
+    "jax": [
+     9.2,
+     0.5,
+     0
+    ],
+    "leo": [
+     -8.0,
+     3.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0.0,
+      0.5
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "lily",
+      "nora",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "at": "w4",
+     "world_az": true
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell",
+     0,
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "25",
+     "pos": [
+      0,
+      -8,
+      7.5
+     ],
+     "color": "#4ade80",
+     "size": 1.4,
+     "show": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Jax's mom ran over and hugged him.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     1.4,
+     1.6,
+     -125
+    ],
+    "jmom": [
+     -4.0,
+     -3.2,
+     -53
+    ]
+   },
+   "do": [
+    {
+     "who": "jmom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      -0.9
+     ]
+    },
+    {
+     "who": "jmom",
+     "do": "hug",
+     "at": "w4",
+     "to": "jax",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jmom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "jmom",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    }
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "She said his name three times. Then Jax hugged me.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     -1.0,
+     0
+    ],
+    "jax": [
+     0.3,
+     1.8,
+     180
+    ],
+    "jmom": [
+     4.0,
+     -2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jmom",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "jax",
+     "do": "hug",
+     "at": "w7",
+     "to": "leo",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jmom",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w7",
+     "world_az": true
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "JAX JAX JAX",
+     "pos": [
+      5.5,
+      -8,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 0.45,
+     "show": "w2"
+    }
+   ]
+  },
+  {
+   "text": "On Monday, Mr. Hale took our class photo.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -10.0,
+     -4.0,
+     0
+    ],
+    "lily": [
+     -6.0,
+     -4.0,
+     0
+    ],
+    "jax": [
+     -2.0,
+     -4.0,
+     0
+    ],
+    "nora": [
+     2.0,
+     -4.0,
+     0
+    ],
+    "ben": [
+     6.0,
+     -4.0,
+     0
+    ],
+    "leo": [
+     10.0,
+     -4.0,
+     0
+    ],
+    "hale": [
+     2.0,
+     4.5,
+     165
+    ]
+   },
+   "do": [
+    {
+     "who": "hale",
+     "do": "photo",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "tada",
+     "face": "grin"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "hale",
+     "size": "close",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": [
+      "nora",
+      "ben",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": "w5",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I counted the faces. Twenty-four.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "24",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.4,
+     "show": "w4"
+    }
+   ]
+  },
+  {
+   "text": "I counted again. Twenty-four.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "move": "push",
+     "amount": 0.35
+    }
+   ],
+   "signs": [
+    {
+     "text": "24",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.4
+    }
+   ]
+  },
+  {
+   "text": "I wasn't in it.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO LEO",
+     "pos": [
+      0,
+      -6,
+      9
+     ],
+     "color": "#f87171",
+     "size": 1.2,
+     "show": "w2"
+    }
+   ]
+  },
+  {
+   "text": "So I read rule two again.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": 10,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ],
+   "look": "night",
+   "signs": [
+    {
+     "text": "2. ONE TOO MANY",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.55
+    }
+   ]
+  },
+  {
+   "text": "The extra kid takes somebody's place.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": 0
+    }
+   ],
+   "look": "night",
+   "signs": [
+    {
+     "text": "TAKES A PLACE",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#facc15",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "text": "It never says the extra kid knows.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "bell",
+     0,
+     0.5
+    ]
+   ],
+   "signs": [
+    {
+     "text": "THEY DON'T KNOW",
+     "pos": [
+      0,
+      -7,
+      9.6
+     ],
+     "color": "#f87171",
+     "size": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Remy wasn't extra. I was.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "move": "push",
+     "amount": 0.45
+    }
+   ]
+  },
+  {
+   "text": "And I'd just picked whose place to take.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ],
+    "jax": [
+     3.5,
+     -1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "cry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Mom keeps a photo of every Christmas on the shelf.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -6,
+     -2.5,
+     -80
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.0,
+      -1.2
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "leo",
+      "prop:photos"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w6",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": -5,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 0,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 5,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "text": "Eleven Christmases.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     2.0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": -5,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 0,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 5,
+     "scale": 1.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "11",
+     "pos": [
+      3.5,
+      -9,
+      8.5
+     ],
+     "color": "#ffffff",
+     "size": 1.4
+    }
+   ]
+  },
+  {
+   "text": "I'm not in a single one.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     2.0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": -5,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 0,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 5,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "text": "I always thought I was the one holding the camera.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     2.0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "camera",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": -5,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 0,
+     "scale": 1.7
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "on": "dining_table",
+     "x": 5,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "text": "So tonight, count your family. Then check the photos.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      8
+     ],
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w5",
+     "item": "homework",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    }
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photos",
+     "pos": [
+      3.5,
+      -6.5,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Because in this town, every class has one extra kid.",
+   "set": "school_hall_night",
+   "place": {
+    "ben": [
+     -8.25,
+     -2.0,
+     0
+    ],
+    "lily": [
+     -4.95,
+     -2.0,
+     0
+    ],
+    "kai": [
+     -1.65,
+     -2.0,
+     0
+    ],
+    "nora": [
+     1.65,
+     -2.0,
+     0
+    ],
+    "leo": [
+     4.95,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "vanish",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "nora",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0,
+     "world_az": true
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6",
+     "move": "push",
+     "amount": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "bell",
+     "w9",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "class": "the class lined up in the dark school hallway (school_hall_night)"
+   }
+  }
+ ]
+}
