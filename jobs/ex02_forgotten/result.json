@@ -1,0 +1,15 @@
+{
+ "video": "videos/ex02_forgotten.mp4",
+ "shards": 16,
+ "avg_sec_per_frame": 28.31,
+ "max_shard_sec": 2911.3,
+ "settings": {
+  "res": "720x1280",
+  "samples": 12,
+  "quality": "final",
+  "shards": 16,
+  "out": "1080x1920",
+  "chunk": 6
+ },
+ "finished": "2026-12-25 00:03:14 UTC"
+}
