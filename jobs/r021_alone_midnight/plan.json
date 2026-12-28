@@ -1555,17 +1555,17 @@
    "set": "dining_room",
    "place": {
     "mom": [
-     -8,
-     -10.0,
-     0
+     7,
+     -1.0,
+     -30
     ],
     "dad": [
-     0,
+     -4,
      -10.0,
      0
     ],
     "leo": [
-     8,
+     4,
      -10.0,
      0
     ]
@@ -1573,23 +1573,22 @@
    "do": [
     {
      "who": "mom",
-     "do": "sit",
+     "do": "face",
      "at": 0,
-     "on": "chair1",
      "face": "worried"
     },
     {
      "who": "dad",
      "do": "sit",
      "at": 0,
-     "on": "chair3",
+     "on": "chair2",
      "face": "blank"
     },
     {
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair5",
+     "on": "chair4",
      "face": "worried"
     }
    ],
@@ -1602,7 +1601,7 @@
      "on": "dad",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 10,
      "at": 0,
      "move": "push",
      "amount": 0.3
@@ -1641,17 +1640,17 @@
    "set": "dining_room",
    "place": {
     "mom": [
-     -8,
-     -10.0,
-     0
+     7,
+     -1.0,
+     -30
     ],
     "dad": [
-     0,
+     -4,
      -10.0,
      0
     ],
     "leo": [
-     8,
+     4,
      -10.0,
      0
     ]
@@ -1659,23 +1658,22 @@
    "do": [
     {
      "who": "mom",
-     "do": "sit",
+     "do": "face",
      "at": 0,
-     "on": "chair1",
      "face": "sad"
     },
     {
      "who": "dad",
      "do": "sit",
      "at": 0,
-     "on": "chair3",
+     "on": "chair2",
      "face": "happy"
     },
     {
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "chair5",
+     "on": "chair4",
      "face": "sus"
     }
    ],
@@ -1688,7 +1686,7 @@
      "on": "dad",
      "size": "close",
      "height": "chest",
-     "az": -15,
+     "az": -10,
      "at": 0
     },
     {
@@ -1725,12 +1723,12 @@
    "set": "dining_room",
    "place": {
     "mom": [
-     -2,
+     -1,
      -1.0,
      20
     ],
     "dad": [
-     0,
+     -4,
      -10.0,
      0
     ]
@@ -1740,7 +1738,7 @@
      "who": "dad",
      "do": "sit",
      "at": 0,
-     "on": "chair3",
+     "on": "chair2",
      "face": "happy"
     },
     {

@@ -159,18 +159,18 @@ beat("Dad just smiled.", "driveway", {"dad": [0, 2.0, 0], "leo": [4.5, 3.0, -50]
      [D("dad", "face", 0, face="happy")], [sh("dad", "close", 10, 0)], look=DUSK, life=(1, 1))
 PLATES = [{"prop": "plate_stack", "name": "plates", "on": "dining_table", "x": x} for x in (-7, 0, 7)]
 beat("That night at dinner, he sat perfectly still for a whole minute.", "dining_room",
-     {"mom": [-8, -10.0, 0], "dad": [0, -10.0, 0], "leo": [8, -10.0, 0]},
-     [D("mom", "sit", 0, on="chair1", face="worried"), D("dad", "sit", 0, on="chair3", face="blank"),
-      D("leo", "sit", 0, on="chair5", face="worried")],
-     [sh("dad", "medium", 0, 0, move="push", amount=0.3), sh("mom", "close", 15, "w8")], props=PLATES)
+     {"mom": [7, -1.0, -30], "dad": [-4, -10.0, 0], "leo": [4, -10.0, 0]},
+     [D("mom", "face", 0, face="worried"), D("dad", "sit", 0, on="chair2", face="blank"),
+      D("leo", "sit", 0, on="chair4", face="worried")],
+     [sh("dad", "medium", 10, 0, move="push", amount=0.3), sh("mom", "close", 15, "w8")], props=PLATES)
 beat("He said he was practicing.", "dining_room",
-     {"mom": [-8, -10.0, 0], "dad": [0, -10.0, 0], "leo": [8, -10.0, 0]},
-     [D("mom", "sit", 0, on="chair1", face="sad"), D("dad", "sit", 0, on="chair3", face="happy"),
-      D("leo", "sit", 0, on="chair5", face="sus")],
-     [sh("dad", "close", -15, 0), sh("leo", "close", 20, "w3")], props=PLATES)
+     {"mom": [7, -1.0, -30], "dad": [-4, -10.0, 0], "leo": [4, -10.0, 0]},
+     [D("mom", "face", 0, face="sad"), D("dad", "sit", 0, on="chair2", face="happy"),
+      D("leo", "sit", 0, on="chair4", face="sus")],
+     [sh("dad", "close", -10, 0), sh("leo", "close", 20, "w3")], props=PLATES)
 beat("Mom kept filling his plate, like it was his last.", "dining_room",
-     {"mom": [-2, -1.0, 20], "dad": [0, -10.0, 0]},
-     [D("dad", "sit", 0, on="chair3", face="happy"), D("mom", "hold", 0, item="tray", face="sad", until="w5"),
+     {"mom": [-1, -1.0, 20], "dad": [-4, -10.0, 0]},
+     [D("dad", "sit", 0, on="chair2", face="happy"), D("mom", "hold", 0, item="tray", face="sad", until="w5"),
       D("mom", "face", "w5", face="teary")],
      [sh("mom", "medium", 15, 0), sh("mom", "close", -20, "w5")], props=PLATES)
 
