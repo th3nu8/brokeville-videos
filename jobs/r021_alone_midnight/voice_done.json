@@ -1,0 +1,17 @@
+{
+ "requested": {
+  "provider": "elevenlabs",
+  "voice": "pNInz6obpgDQGcFmaJgB",
+  "speed": 1.1,
+  "pitch_ratio": 1.6,
+  "formant": "preserved"
+ },
+ "provider": "elevenlabs",
+ "pitch_ratio": 1.6,
+ "voice": "pNInz6obpgDQGcFmaJgB",
+ "log": "voice made with elevenlabs (pNInz6obpgDQGcFmaJgB) -> /home/runner/work/brokeville-videos/brokeville-videos/engine/bounce/clips/r021_alone_midnight/audio/vo_raw.mp3\n",
+ "files": [
+  "vo_raw.mp3"
+ ],
+ "finished": "2026-12-28 17:28:35 UTC"
+}
