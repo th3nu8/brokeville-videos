@@ -1,15 +1,16 @@
 {
  "video": "videos/r021_alone_midnight.mp4",
  "shards": 16,
- "avg_sec_per_frame": 25.77,
- "max_shard_sec": 3171.6,
+ "avg_sec_per_frame": 24.78,
+ "max_shard_sec": 3167.5,
  "settings": {
   "res": "720x1280",
   "samples": 12,
   "quality": "final",
   "shards": 16,
   "out": "1080x1920",
-  "chunk": 6
+  "chunk": 6,
+  "retry": 1
  },
- "finished": "2026-12-28 19:44:15 UTC"
+ "finished": "2026-12-28 21:53:49 UTC"
 }
