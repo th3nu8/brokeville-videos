@@ -8,10 +8,10 @@
   "rose": "grandma",
   "gramps": "gary",
   "mayor": "mayor",
-  "frozen": "principal",
-  "milo": "milo",
+  "frozen": "doctor",
+  "milo": "ben",
   "zoe": "zoe",
-  "ben": "ben",
+  "ben": "remy",
   "kai": "kai",
   "lily": "lily",
   "nora": "nora",
@@ -48,7 +48,7 @@
     ],
     "milo": [
      1.5,
-     -5.0,
+     -2.5,
      0
     ]
    },
@@ -70,9 +70,9 @@
     },
     {
      "who": "milo",
-     "do": "look",
+     "do": "face",
      "at": "w5",
-     "turn": -30
+     "face": "scream"
     },
     {
      "who": "zoe",
@@ -122,9 +122,7 @@
      "pose": {
       "rarm.swing": 70,
       "rarm.raise": 25,
-      "larm.swing": 20,
-      "head.nod": -6,
-      "torso.pitch": 6
+      "larm.swing": 15
      },
      "keep": true,
      "face": "terror"
@@ -160,7 +158,7 @@
     },
     {
      "on": "milo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
      "az": 20,
      "at": "w11"
@@ -251,9 +249,7 @@
      "pose": {
       "rarm.swing": 70,
       "rarm.raise": 25,
-      "larm.swing": 20,
-      "head.nod": -6,
-      "torso.pitch": 6
+      "larm.swing": 15
      },
      "keep": true,
      "face": "terror"
@@ -402,7 +398,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 25,
+     "az": 10,
      "at": "w5"
     }
    ],
@@ -412,8 +408,8 @@
      "text": "THE RULES",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
      "size": 0.7
@@ -475,7 +471,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": 10,
      "at": 0
     },
     {
@@ -485,7 +481,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": -20,
+     "az": -10,
      "at": "w5"
     }
    ],
@@ -502,11 +498,11 @@
      "text": "1. HOLD A HAND",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
-     "size": 0.6
+     "size": 0.5
     }
    ],
    "contacts": [
@@ -528,9 +524,9 @@
      0
     ],
     "theo": [
-     10,
-     2.5,
-     -70
+     7.5,
+     -3.0,
+     -30
     ]
    },
    "do": [
@@ -552,9 +548,7 @@
      "pose": {
       "rarm.swing": 70,
       "rarm.raise": 25,
-      "larm.swing": 20,
-      "head.nod": -6,
-      "torso.pitch": 6
+      "larm.swing": 15
      },
      "keep": true,
      "face": "shock"
@@ -609,7 +603,7 @@
      "on": "nora",
      "size": "medium",
      "height": "chest",
-     "az": 20,
+     "az": 10,
      "at": 0
     },
     {
@@ -626,7 +620,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 10,
+     "az": 5,
      "at": "w16"
     }
    ],
@@ -643,8 +637,8 @@
      "text": "2. ALONE = FROZEN",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
      "size": 0.5
@@ -717,7 +711,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 25,
+     "az": 10,
      "at": 0
     },
     {
@@ -734,11 +728,11 @@
      "text": "3. ONE HAND EACH",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
-     "size": 0.5
+     "size": 0.45
     }
    ],
    "contacts": [
@@ -792,7 +786,7 @@
      "on": "leo",
      "size": "medium",
      "height": "chest",
-     "az": 30,
+     "az": 5,
      "at": "w3"
     }
    ],
@@ -802,8 +796,8 @@
      "text": "301",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#f87171",
      "size": 1.6,
@@ -916,8 +910,8 @@
     }
    ],
    "life": [
-    1,
-    1
+    0,
+    0
    ],
    "shots": [
     {
@@ -999,8 +993,8 @@
     }
    ],
    "life": [
-    3,
-    1
+    2,
+    0
    ],
    "shots": [
     {
@@ -1189,8 +1183,8 @@
      "text": "SINCE DEC 25",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#ffffff",
      "size": 0.6
@@ -1375,20 +1369,27 @@
     "fogg": [
      -2.5,
      1.5,
-     40
+     20
     ],
     "leo": [
      2.5,
      1.5,
-     -40
+     -20
     ]
    },
    "do": [
     {
      "who": "fogg",
-     "do": "give",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
      "at": "w5",
-     "to": "leo",
      "item": "homework"
     },
     {
@@ -1411,14 +1412,16 @@
      "size": "medium",
      "height": "chest",
      "az": 0,
-     "at": 0
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -15,
-     "at": "w8"
+     "az": 0,
+     "at": "w8",
+     "world_az": true
     }
    ],
    "look": "dusk",
@@ -1483,7 +1486,15 @@
      "size": "close",
      "height": "chest",
      "az": -15,
-     "at": "w11"
+     "at": "w6"
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w11",
+     "world_az": true
     }
    ],
    "look": "dusk",
@@ -2248,8 +2259,8 @@
      "text": "3. ONE HAND EACH",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
      "size": 0.5
@@ -2343,8 +2354,8 @@
      "text": "2 HANDS",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#facc15",
      "size": 0.9,
@@ -2833,37 +2844,52 @@
    "text": "and the chain turned into a ring.",
    "set": "park",
    "place": {
+    "frozen": [
+     10.86,
+     16.48,
+     77.1
+    ],
+    "rose": [
+     8.71,
+     20.95,
+     51.4
+    ],
+    "jax": [
+     4.83,
+     24.04,
+     25.7
+    ],
     "leo": [
      0.0,
      25.14,
      0.0
     ],
-    "jax": [
+    "dad": [
      -4.83,
      24.04,
      -25.7
     ],
-    "rose": [
+    "mom": [
      -8.71,
      20.95,
      -51.4
     ],
-    "frozen": [
+    "fogg": [
      -10.86,
      16.48,
      -77.1
     ],
-    "zoe": [
+    "mayor": [
      -10.86,
      11.52,
      -102.9
     ],
-    "ben": [
+    "theo": [
      -8.71,
      7.05,
      -128.6
     ],
-    "kai": [
+    "nora": [
      -4.83,
      3.96,
      -154.3
@@ -2873,40 +2899,38 @@
      2.86,
      -180.0
     ],
-    "nora": [
+    "kai": [
      4.83,
      3.96,
      -205.7
     ],
-    "theo": [
+    "ben": [
      8.71,
      7.05,
      -231.4
     ],
-    "mayor": [
+    "zoe": [
      10.86,
      11.52,
      -257.1
-    ],
-    "fogg": [
-     10.86,
-     16.48,
-     -282.9
-    ],
-    "mom": [
-     8.71,
-     20.95,
-     -308.6
-    ],
-    "dad": [
-     4.83,
-     24.04,
-     -334.3
     ]
    },
    "do": [
     {
-     "who": "leo",
+     "who": "frozen",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "rose",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -2932,7 +2956,7 @@
      "face": "happy"
     },
     {
-     "who": "rose",
+     "who": "leo",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -2945,111 +2969,7 @@
      "face": "happy"
     },
     {
-     "who": "frozen",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "terror"
-    },
-    {
-     "who": "zoe",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "ben",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "kai",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "lily",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "nora",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "theo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "mayor",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "fogg",
+     "who": "dad",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3075,7 +2995,98 @@
      "face": "happy"
     },
     {
-     "who": "dad",
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3119,86 +3130,86 @@
    ],
    "contacts": [
     [
-     "leo",
-     "jax",
-     0,
-     "end"
-    ],
-    [
-     "jax",
+     "frozen",
      "rose",
      0,
      "end"
     ],
     [
      "rose",
-     "frozen",
+     "jax",
      0,
      "end"
     ],
     [
-     "frozen",
-     "zoe",
-     0,
-     "end"
-    ],
-    [
-     "zoe",
-     "ben",
-     0,
-     "end"
-    ],
-    [
-     "ben",
-     "kai",
-     0,
-     "end"
-    ],
-    [
-     "kai",
-     "lily",
-     0,
-     "end"
-    ],
-    [
-     "lily",
-     "nora",
-     0,
-     "end"
-    ],
-    [
-     "nora",
-     "theo",
-     0,
-     "end"
-    ],
-    [
-     "theo",
-     "mayor",
-     0,
-     "end"
-    ],
-    [
-     "mayor",
-     "fogg",
-     0,
-     "end"
-    ],
-    [
-     "fogg",
-     "mom",
-     0,
-     "end"
-    ],
-    [
-     "mom",
-     "dad",
-     0,
-     "end"
-    ],
-    [
-     "dad",
+     "jax",
      "leo",
+     0,
+     "end"
+    ],
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ],
+    [
+     "dad",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "mom",
+     "fogg",
+     0,
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     0,
+     "end"
+    ],
+    [
+     "mayor",
+     "theo",
+     0,
+     "end"
+    ],
+    [
+     "theo",
+     "nora",
+     0,
+     "end"
+    ],
+    [
+     "nora",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "frozen",
      0,
      "end"
     ]
@@ -3208,37 +3219,52 @@
    "text": "Three hundred and one people. Not one hand left over.",
    "set": "park",
    "place": {
+    "frozen": [
+     10.86,
+     16.48,
+     77.1
+    ],
+    "rose": [
+     8.71,
+     20.95,
+     51.4
+    ],
+    "jax": [
+     4.83,
+     24.04,
+     25.7
+    ],
     "leo": [
      0.0,
      25.14,
      0.0
     ],
-    "jax": [
+    "dad": [
      -4.83,
      24.04,
      -25.7
     ],
-    "rose": [
+    "mom": [
      -8.71,
      20.95,
      -51.4
     ],
-    "frozen": [
+    "fogg": [
      -10.86,
      16.48,
      -77.1
     ],
-    "zoe": [
+    "mayor": [
      -10.86,
      11.52,
      -102.9
     ],
-    "ben": [
+    "theo": [
      -8.71,
      7.05,
      -128.6
     ],
-    "kai": [
+    "nora": [
      -4.83,
      3.96,
      -154.3
@@ -3248,40 +3274,38 @@
      2.86,
      -180.0
     ],
-    "nora": [
+    "kai": [
      4.83,
      3.96,
      -205.7
     ],
-    "theo": [
+    "ben": [
      8.71,
      7.05,
      -231.4
     ],
-    "mayor": [
+    "zoe": [
      10.86,
      11.52,
      -257.1
-    ],
-    "fogg": [
-     10.86,
-     16.48,
-     -282.9
-    ],
-    "mom": [
-     8.71,
-     20.95,
-     -308.6
-    ],
-    "dad": [
-     4.83,
-     24.04,
-     -334.3
     ]
    },
    "do": [
     {
-     "who": "leo",
+     "who": "frozen",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "rose",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3307,7 +3331,7 @@
      "face": "happy"
     },
     {
-     "who": "rose",
+     "who": "leo",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3320,111 +3344,7 @@
      "face": "happy"
     },
     {
-     "who": "frozen",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "terror"
-    },
-    {
-     "who": "zoe",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "ben",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "kai",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "lily",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "nora",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "theo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "mayor",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "happy"
-    },
-    {
-     "who": "fogg",
+     "who": "dad",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3450,7 +3370,98 @@
      "face": "happy"
     },
     {
-     "who": "dad",
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3504,86 +3515,86 @@
    ],
    "contacts": [
     [
-     "leo",
-     "jax",
-     0,
-     "end"
-    ],
-    [
-     "jax",
+     "frozen",
      "rose",
      0,
      "end"
     ],
     [
      "rose",
-     "frozen",
+     "jax",
      0,
      "end"
     ],
     [
-     "frozen",
-     "zoe",
-     0,
-     "end"
-    ],
-    [
-     "zoe",
-     "ben",
-     0,
-     "end"
-    ],
-    [
-     "ben",
-     "kai",
-     0,
-     "end"
-    ],
-    [
-     "kai",
-     "lily",
-     0,
-     "end"
-    ],
-    [
-     "lily",
-     "nora",
-     0,
-     "end"
-    ],
-    [
-     "nora",
-     "theo",
-     0,
-     "end"
-    ],
-    [
-     "theo",
-     "mayor",
-     0,
-     "end"
-    ],
-    [
-     "mayor",
-     "fogg",
-     0,
-     "end"
-    ],
-    [
-     "fogg",
-     "mom",
-     0,
-     "end"
-    ],
-    [
-     "mom",
-     "dad",
-     0,
-     "end"
-    ],
-    [
-     "dad",
+     "jax",
      "leo",
+     0,
+     "end"
+    ],
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ],
+    [
+     "dad",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "mom",
+     "fogg",
+     0,
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     0,
+     "end"
+    ],
+    [
+     "mayor",
+     "theo",
+     0,
+     "end"
+    ],
+    [
+     "theo",
+     "nora",
+     0,
+     "end"
+    ],
+    [
+     "nora",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "frozen",
      0,
      "end"
     ]
@@ -3605,37 +3616,52 @@
    "text": "The bell rang twelve times. Nobody froze.",
    "set": "park",
    "place": {
+    "frozen": [
+     10.86,
+     16.48,
+     77.1
+    ],
+    "rose": [
+     8.71,
+     20.95,
+     51.4
+    ],
+    "jax": [
+     4.83,
+     24.04,
+     25.7
+    ],
     "leo": [
      0.0,
      25.14,
      0.0
     ],
-    "jax": [
+    "dad": [
      -4.83,
      24.04,
      -25.7
     ],
-    "rose": [
+    "mom": [
      -8.71,
      20.95,
      -51.4
     ],
-    "frozen": [
+    "fogg": [
      -10.86,
      16.48,
      -77.1
     ],
-    "zoe": [
+    "mayor": [
      -10.86,
      11.52,
      -102.9
     ],
-    "ben": [
+    "theo": [
      -8.71,
      7.05,
      -128.6
     ],
-    "kai": [
+    "nora": [
      -4.83,
      3.96,
      -154.3
@@ -3645,77 +3671,23 @@
      2.86,
      -180.0
     ],
-    "nora": [
+    "kai": [
      4.83,
      3.96,
      -205.7
     ],
-    "theo": [
+    "ben": [
      8.71,
      7.05,
      -231.4
     ],
-    "mayor": [
+    "zoe": [
      10.86,
      11.52,
      -257.1
-    ],
-    "fogg": [
-     10.86,
-     16.48,
-     -282.9
-    ],
-    "mom": [
-     8.71,
-     20.95,
-     -308.6
-    ],
-    "dad": [
-     4.83,
-     24.04,
-     -334.3
     ]
    },
    "do": [
-    {
-     "who": "leo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "jax",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "rose",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
     {
      "who": "frozen",
      "do": "pose",
@@ -3730,7 +3702,7 @@
      "face": "terror"
     },
     {
-     "who": "zoe",
+     "who": "rose",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3743,111 +3715,7 @@
      "face": "worried"
     },
     {
-     "who": "ben",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "kai",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "lily",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "nora",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "theo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "mayor",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "fogg",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "mom",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "worried"
-    },
-    {
-     "who": "dad",
+     "who": "jax",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -3861,6 +3729,149 @@
     },
     {
      "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "rose",
      "do": "face",
      "at": "w5",
      "face": "joy"
@@ -3872,55 +3883,13 @@
      "face": "joy"
     },
     {
-     "who": "rose",
+     "who": "leo",
      "do": "face",
      "at": "w5",
      "face": "joy"
     },
     {
-     "who": "zoe",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "ben",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "kai",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "lily",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "nora",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "theo",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "mayor",
-     "do": "face",
-     "at": "w5",
-     "face": "joy"
-    },
-    {
-     "who": "fogg",
+     "who": "dad",
      "do": "face",
      "at": "w5",
      "face": "joy"
@@ -3932,7 +3901,49 @@
      "face": "joy"
     },
     {
-     "who": "dad",
+     "who": "fogg",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
      "do": "face",
      "at": "w5",
      "face": "joy"
@@ -3976,86 +3987,86 @@
    ],
    "contacts": [
     [
-     "leo",
-     "jax",
-     0,
-     "end"
-    ],
-    [
-     "jax",
+     "frozen",
      "rose",
      0,
      "end"
     ],
     [
      "rose",
-     "frozen",
+     "jax",
      0,
      "end"
     ],
     [
-     "frozen",
-     "zoe",
-     0,
-     "end"
-    ],
-    [
-     "zoe",
-     "ben",
-     0,
-     "end"
-    ],
-    [
-     "ben",
-     "kai",
-     0,
-     "end"
-    ],
-    [
-     "kai",
-     "lily",
-     0,
-     "end"
-    ],
-    [
-     "lily",
-     "nora",
-     0,
-     "end"
-    ],
-    [
-     "nora",
-     "theo",
-     0,
-     "end"
-    ],
-    [
-     "theo",
-     "mayor",
-     0,
-     "end"
-    ],
-    [
-     "mayor",
-     "fogg",
-     0,
-     "end"
-    ],
-    [
-     "fogg",
-     "mom",
-     0,
-     "end"
-    ],
-    [
-     "mom",
-     "dad",
-     0,
-     "end"
-    ],
-    [
-     "dad",
+     "jax",
      "leo",
+     0,
+     "end"
+    ],
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ],
+    [
+     "dad",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "mom",
+     "fogg",
+     0,
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     0,
+     "end"
+    ],
+    [
+     "mayor",
+     "theo",
+     0,
+     "end"
+    ],
+    [
+     "theo",
+     "nora",
+     0,
+     "end"
+    ],
+    [
+     "nora",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "frozen",
      0,
      "end"
     ]
@@ -4089,37 +4100,52 @@
    "text": "Even the frozen man woke up.",
    "set": "park",
    "place": {
+    "frozen": [
+     10.86,
+     16.48,
+     77.1
+    ],
+    "rose": [
+     8.71,
+     20.95,
+     51.4
+    ],
+    "jax": [
+     4.83,
+     24.04,
+     25.7
+    ],
     "leo": [
      0.0,
      25.14,
      0.0
     ],
-    "jax": [
+    "dad": [
      -4.83,
      24.04,
      -25.7
     ],
-    "rose": [
+    "mom": [
      -8.71,
      20.95,
      -51.4
     ],
-    "frozen": [
+    "fogg": [
      -10.86,
      16.48,
      -77.1
     ],
-    "zoe": [
+    "mayor": [
      -10.86,
      11.52,
      -102.9
     ],
-    "ben": [
+    "theo": [
      -8.71,
      7.05,
      -128.6
     ],
-    "kai": [
+    "nora": [
      -4.83,
      3.96,
      -154.3
@@ -4129,40 +4155,38 @@
      2.86,
      -180.0
     ],
-    "nora": [
+    "kai": [
      4.83,
      3.96,
      -205.7
     ],
-    "theo": [
+    "ben": [
      8.71,
      7.05,
      -231.4
     ],
-    "mayor": [
+    "zoe": [
      10.86,
      11.52,
      -257.1
-    ],
-    "fogg": [
-     10.86,
-     16.48,
-     -282.9
-    ],
-    "mom": [
-     8.71,
-     20.95,
-     -308.6
-    ],
-    "dad": [
-     4.83,
-     24.04,
-     -334.3
     ]
    },
    "do": [
     {
-     "who": "leo",
+     "who": "frozen",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "rose",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4188,7 +4212,7 @@
      "face": "joy"
     },
     {
-     "who": "rose",
+     "who": "leo",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4201,111 +4225,7 @@
      "face": "joy"
     },
     {
-     "who": "frozen",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "terror"
-    },
-    {
-     "who": "zoe",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "ben",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "kai",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "lily",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "nora",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "theo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "mayor",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "fogg",
+     "who": "dad",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4331,7 +4251,98 @@
      "face": "joy"
     },
     {
-     "who": "dad",
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4386,86 +4397,86 @@
    ],
    "contacts": [
     [
-     "leo",
-     "jax",
-     0,
-     "end"
-    ],
-    [
-     "jax",
+     "frozen",
      "rose",
      0,
      "end"
     ],
     [
      "rose",
-     "frozen",
+     "jax",
      0,
      "end"
     ],
     [
-     "frozen",
-     "zoe",
-     0,
-     "end"
-    ],
-    [
-     "zoe",
-     "ben",
-     0,
-     "end"
-    ],
-    [
-     "ben",
-     "kai",
-     0,
-     "end"
-    ],
-    [
-     "kai",
-     "lily",
-     0,
-     "end"
-    ],
-    [
-     "lily",
-     "nora",
-     0,
-     "end"
-    ],
-    [
-     "nora",
-     "theo",
-     0,
-     "end"
-    ],
-    [
-     "theo",
-     "mayor",
-     0,
-     "end"
-    ],
-    [
-     "mayor",
-     "fogg",
-     0,
-     "end"
-    ],
-    [
-     "fogg",
-     "mom",
-     0,
-     "end"
-    ],
-    [
-     "mom",
-     "dad",
-     0,
-     "end"
-    ],
-    [
-     "dad",
+     "jax",
      "leo",
+     0,
+     "end"
+    ],
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ],
+    [
+     "dad",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "mom",
+     "fogg",
+     0,
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     0,
+     "end"
+    ],
+    [
+     "mayor",
+     "theo",
+     0,
+     "end"
+    ],
+    [
+     "theo",
+     "nora",
+     0,
+     "end"
+    ],
+    [
+     "nora",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "frozen",
      0,
      "end"
     ]
@@ -4475,37 +4486,52 @@
    "text": "Dad squeezed my hand so hard I laughed.",
    "set": "park",
    "place": {
+    "frozen": [
+     10.86,
+     16.48,
+     77.1
+    ],
+    "rose": [
+     8.71,
+     20.95,
+     51.4
+    ],
+    "jax": [
+     4.83,
+     24.04,
+     25.7
+    ],
     "leo": [
      0.0,
      25.14,
      0.0
     ],
-    "jax": [
+    "dad": [
      -4.83,
      24.04,
      -25.7
     ],
-    "rose": [
+    "mom": [
      -8.71,
      20.95,
      -51.4
     ],
-    "frozen": [
+    "fogg": [
      -10.86,
      16.48,
      -77.1
     ],
-    "zoe": [
+    "mayor": [
      -10.86,
      11.52,
      -102.9
     ],
-    "ben": [
+    "theo": [
      -8.71,
      7.05,
      -128.6
     ],
-    "kai": [
+    "nora": [
      -4.83,
      3.96,
      -154.3
@@ -4515,40 +4541,38 @@
      2.86,
      -180.0
     ],
-    "nora": [
+    "kai": [
      4.83,
      3.96,
      -205.7
     ],
-    "theo": [
+    "ben": [
      8.71,
      7.05,
      -231.4
     ],
-    "mayor": [
+    "zoe": [
      10.86,
      11.52,
      -257.1
-    ],
-    "fogg": [
-     10.86,
-     16.48,
-     -282.9
-    ],
-    "mom": [
-     8.71,
-     20.95,
-     -308.6
-    ],
-    "dad": [
-     4.83,
-     24.04,
-     -334.3
     ]
    },
    "do": [
     {
-     "who": "leo",
+     "who": "frozen",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "rose",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4574,7 +4598,7 @@
      "face": "joy"
     },
     {
-     "who": "rose",
+     "who": "leo",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4587,111 +4611,7 @@
      "face": "joy"
     },
     {
-     "who": "frozen",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "terror"
-    },
-    {
-     "who": "zoe",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "ben",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "kai",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "lily",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "nora",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "theo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "mayor",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "arms.raise": [
-       35,
-       35
-      ]
-     },
-     "keep": true,
-     "face": "joy"
-    },
-    {
-     "who": "fogg",
+     "who": "dad",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4717,7 +4637,98 @@
      "face": "joy"
     },
     {
-     "who": "dad",
+     "who": "fogg",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       35,
+       35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
      "do": "pose",
      "at": 0,
      "pose": {
@@ -4768,86 +4779,86 @@
    ],
    "contacts": [
     [
-     "leo",
-     "jax",
-     0,
-     "end"
-    ],
-    [
-     "jax",
+     "frozen",
      "rose",
      0,
      "end"
     ],
     [
      "rose",
-     "frozen",
+     "jax",
      0,
      "end"
     ],
     [
-     "frozen",
-     "zoe",
-     0,
-     "end"
-    ],
-    [
-     "zoe",
-     "ben",
-     0,
-     "end"
-    ],
-    [
-     "ben",
-     "kai",
-     0,
-     "end"
-    ],
-    [
-     "kai",
-     "lily",
-     0,
-     "end"
-    ],
-    [
-     "lily",
-     "nora",
-     0,
-     "end"
-    ],
-    [
-     "nora",
-     "theo",
-     0,
-     "end"
-    ],
-    [
-     "theo",
-     "mayor",
-     0,
-     "end"
-    ],
-    [
-     "mayor",
-     "fogg",
-     0,
-     "end"
-    ],
-    [
-     "fogg",
-     "mom",
-     0,
-     "end"
-    ],
-    [
-     "mom",
-     "dad",
-     0,
-     "end"
-    ],
-    [
-     "dad",
+     "jax",
      "leo",
+     0,
+     "end"
+    ],
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ],
+    [
+     "dad",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "mom",
+     "fogg",
+     0,
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     0,
+     "end"
+    ],
+    [
+     "mayor",
+     "theo",
+     0,
+     "end"
+    ],
+    [
+     "theo",
+     "nora",
+     0,
+     "end"
+    ],
+    [
+     "nora",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "frozen",
      0,
      "end"
     ]
@@ -4858,8 +4869,8 @@
    "set": "dining_room",
    "place": {
     "leo": [
-     -3,
-     1.0,
+     -1,
+     1.5,
      0
     ],
     "mom": [
@@ -4871,12 +4882,9 @@
    "do": [
     {
      "who": "leo",
-     "do": "walk",
-     "at": 0,
-     "to": [
-      -1,
-      1.5
-     ]
+     "do": "look",
+     "at": "w2",
+     "turn": -15
     },
     {
      "who": "leo",
@@ -4904,16 +4912,16 @@
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
      "az": 20,
      "at": 0
     },
     {
      "on": "leo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
-     "az": -15,
+     "az": 5,
      "at": "w4"
     }
    ],
@@ -4941,9 +4949,9 @@
     {
      "text": "DEC 31",
      "pos": [
-      0,
+      -1,
       -12,
-      8.5
+      11
      ],
      "color": "#ffffff",
      "size": 1.0
@@ -5049,20 +5057,27 @@
     "fogg": [
      -2.5,
      1.5,
-     40
+     20
     ],
     "leo": [
      2.5,
      1.5,
-     -40
+     -20
     ]
    },
    "do": [
     {
      "who": "fogg",
-     "do": "give",
-     "at": "w2",
-     "to": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework",
+     "until": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w3",
      "item": "homework"
     },
     {
@@ -5084,15 +5099,17 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 15,
-     "at": 0
+     "az": 0,
+     "at": 0,
+     "world_az": true
     },
     {
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -15,
-     "at": "w4"
+     "az": 0,
+     "at": "w4",
+     "world_az": true
     }
    ],
    "look": "day",
@@ -5168,7 +5185,10 @@
      "at": "w3"
     }
    ],
-   "look": "day"
+   "look": "day",
+   "not_shown": {
+    "gave": "gave a speech (the mayor talking, arms up), not an object"
+   }
   },
   {
    "text": "That's when I remembered what the mayor always says.",
@@ -5195,8 +5215,8 @@
     }
    ],
    "life": [
-    1,
-    1
+    0,
+    0
    ],
    "shots": [
     {
@@ -5281,27 +5301,27 @@
      "who": "leo",
      "do": "pose",
      "at": "w8",
-     "pose": "hands_on_face",
+     "pose": "hands_on_head",
      "face": "terror"
     }
    ],
    "life": [
-    1,
-    1
+    0,
+    0
    ],
    "shots": [
     {
      "on": "leo",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
-     "az": 10,
+     "az": 15,
      "at": 0
     },
     {
      "on": "leo",
-     "size": "close",
+     "size": "medium",
      "height": "chest",
-     "az": -15,
+     "az": 5,
      "at": "w8"
     }
    ],
@@ -5311,8 +5331,8 @@
      "text": "4. SOMEONE STAYS",
      "pos": [
       0,
-      -7,
-      9.6
+      -6,
+      9.0
      ],
      "color": "#f87171",
      "size": 0.5,
@@ -5507,7 +5527,10 @@
      0,
      "end"
     ]
-   ]
+   ],
+   "not_shown": {
+    "breakfast": "a time reference: he is holding Dad's hand now, at night"
+   }
   },
   {
    "text": "So tell me. Would you let go?",
@@ -5639,11 +5662,21 @@
      "at": 0
     },
     {
-     "on": "dad",
+     "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": 15,
-     "at": "w12"
+     "az": -15,
+     "at": "w6"
+    },
+    {
+     "on": [
+      "leo",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w10"
     }
    ],
    "look": "night",

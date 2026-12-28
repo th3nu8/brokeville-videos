@@ -1,19 +1,21 @@
 ## Performance (rewritten by every run, step 1a)
 
-As of 2026-12-25 (TikTok views from Metricool; YouTube still returns no numbers; r017 (2 days) and r019 (1 day, not
-in the TikTok data yet) left out as too new; r018 is a spare; median of the 16 posted videos 3+ days old ~563):
-- **Twist thrillers (new format from 2026-12-24):** none posted yet. r020 (today) is the first, so there is no
-  twist-thriller baseline and no Part 2 to ride. Compare r020 onward against each other, not against the comedy ones.
-- **Hit (old comedy format):** r016 My Sister Turned Me Into a BUG, **5,492** (~10x the median; same number as
-  yesterday, so it has plateaued), 476 likes, 4 comments. Its Part 2 (r019) already ran on 2026-12-24.
-- **Top 3 (3+ days old):** r016 BUG 5,492 (first-person family title, a sibling trigger, caption question);
-  r002 Picked LAST 1,098 (school moment + pigeon); r004 Fake SICK 1,026 (bug stages on a kid).
-- **Bottom 3:** r011 Stop Copying ME 290 (abstract follow-the-line cost); r015 Steal a BITE 382 (repeat of r001's
-  float-away, Mia in danger again); r005 Be NAUGHTY 498 (North Pole, not an everyday moment).
-- **Common thread:** the top 3 have a cost you can SEE on a kid, an everyday trigger, and (r016) a question that
-  invites comments; the losers are abstract or repeats. For twist thrillers: keep the cost visible (vanish beats,
-  signs with counts) and end on a question viewers can argue about.
-- **Also:** r017 (turkeys) is at only 247 after 2 days; the comedy format has stalled around 500-1,000 apart from r016.
+As of 2026-12-28 (TikTok views from Metricool; YouTube still returns no numbers). Metricool's TikTok list still stops
+at r017 (posted 12-23): r019 (12-24) and r020 (12-25) are not in it yet, and every number is identical to the 12-25
+snapshot, so the TikTok sync looks stale. Median of the 17 posted videos in the data: **563**.
+- **Twist thrillers (new format from 2026-12-24):** r020 Our Class Had One EXTRA Kid is the only one posted and it has
+  no numbers yet, so there is no twist-thriller baseline and no Part 2 to ride. Keep comparing r020 onward against
+  each other, not against the comedy ones.
+- **Hit (old comedy format):** r016 My Sister Turned Me Into a BUG, **5,492** (~10x the median, unchanged since
+  12-25), 476 likes, 4 comments. Its Part 2 (r019) ran on 2026-12-24.
+- **Top 3:** r016 BUG 5,492 (first-person family title, a sibling trigger, caption question); r002 Picked LAST 1,098
+  (school moment + pigeon); r004 Fake SICK 1,026 (bug stages on a kid).
+- **Bottom 3:** r017 TURKEYS 247 (cafeteria crowd, no family stake, after r016 the same transformation trick);
+  r011 Stop Copying ME 290 (abstract follow-the-line cost); r015 Steal a BITE 382 (repeat of r001's float-away).
+- **Common thread:** the top 3 have a cost you can SEE on a kid, an everyday trigger, a family/friend at stake and a
+  caption question; the losers are abstract, crowd-only or repeats. For twist thrillers: keep the cost visible
+  (vanish/freeze beats with a bell, signs with counts), make it personal (family), and end on a question viewers can
+  argue about. Timely hooks (New Year's on 12-28) are worth trying.
 
 # Leo's Town (current format, from 2026-11-30)
 
