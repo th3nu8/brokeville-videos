@@ -111,18 +111,20 @@ plan again, re-render), captions readable, list filling in. Never post a broken 
 ### 8. Post with Buffer (YouTube only)
 
 The owner posts through **Buffer** (not Metricool any more). Organization "My organization"
-`6b33befbfcf01ab7c59fc6fd`, YouTube channel **Pawsome Ranked** `6b33bf1eff36e1dda229ee81`, timezone
-America/Detroit (Eastern). The channel's posting schedule holds Buffer's recommended slot for each day:
-Mon 9:16 PM, Tue 9:34 PM, Wed 8:07 PM, Thu 7:54 PM, Fri 6:42 PM, Sat 7:36 PM, Sun 12:52 PM (Eastern).
-Read it fresh with `get_channel` (its `postingSchedule`) in case the owner changes it.
+`6b33befbfcf01ab7c59fc6fd`, YouTube channel **Pawsome Ranked** `6b33bf1eff36e1dda229ee81`.
+**Post times are Central (America/Chicago), every day:** Mon 9:16 PM, Tue 9:34 PM, Wed 8:07 PM, Thu 7:54 PM,
+Fri 6:42 PM, Sat 7:36 PM, Sun 12:52 PM. These are Buffer's recommended slots, but the owner wants them in
+Central time (his home time zone), while the Buffer account and channel are set to Eastern (America/Detroit).
+So never use Buffer's queue slots (addToQueue / shareNext): always schedule an exact time with a Central offset
+(-06:00 in winter, -05:00 in summer).
 
 1. `list_posts` (organizationId above, channelIds [channel], status scheduled, dueAt = today in Eastern): if a
    Pawsome post is already scheduled today, don't post again. The free plan allows only 10 scheduled posts.
 2. `upload_asset` with `url` = `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/pawsome/<name>.mp4`
    (check it answers 200 first) and `name` = `<name>.mp4`. If its status is "processing", poll `list_assets` until "ready".
 3. `create_post`: channelId above, `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = **today's
-   slot** from the posting schedule with the Eastern offset (e.g. `2026-12-29T21:34:00-05:00`). If today's slot
-   has already passed, use `mode` "shareNext" instead. `assets` [{"video": {"id": <asset id>}}].
+   time from the table above, in Central** (e.g. Tuesday `2026-12-29T21:34:00-06:00`). If that has already
+   passed, use now + 15 minutes. `assets` [{"video": {"id": <asset id>}}].
    - **text** (the YouTube description): a hook line ("Number 1 is unreal 😂"), a comment question, then the full
      contents of `pawsome/jobs/<name>/description.txt` (the CC BY credits are required by the licence), then
      `#shorts #animals #ranking #<animal>`.
