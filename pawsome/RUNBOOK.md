@@ -118,7 +118,7 @@ Central time (his home time zone), while the Buffer account and channel are set 
 So never use Buffer's queue slots (addToQueue / shareNext): always schedule an exact time with a Central offset
 (-06:00 in winter, -05:00 in summer).
 
-1. `list_posts` (organizationId above, channelIds [channel], status scheduled, dueAt = today in Eastern): if a
+1. `list_posts` (organizationId above, channelIds [channel], status scheduled, dueAt = today in Central): if a
    Pawsome post is already scheduled today, don't post again. The free plan allows only 10 scheduled posts.
 2. `upload_asset` with `url` = `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/pawsome/<name>.mp4`
    (check it answers 200 first) and `name` = `<name>.mp4`. If its status is "processing", poll `list_assets` until "ready".
