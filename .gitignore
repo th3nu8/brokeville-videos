@@ -15,3 +15,5 @@ episodes/*/preview/
 engine/
 stage/
 bakes/
+pawsome/jobs/test*/
+videos/pawsome/test*

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Wrapper installed on the server as /yt-vids/pawsome/rank
+exec /yt-vids/.venv/bin/python /yt-vids/pawsome/repo/pawsome/server_tool.py "$@"

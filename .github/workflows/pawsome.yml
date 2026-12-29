@@ -1,0 +1,42 @@
+# Pawsome Ranks: renders pawsome/jobs/<name>/ into videos/pawsome/<name>.mp4 when its plan.json is pushed.
+# The clips are cut on the owner's server (pawsome/server_tool.py) and pushed with the plan.
+# Voice lines: ElevenLabs "Adam" via the repo secret ELEVENLABS_API_KEY.
+name: Pawsome render
+on:
+  push:
+    branches: [main]
+    paths: ["pawsome/jobs/*/plan.json"]
+permissions:
+  contents: write
+concurrency: { group: pawsome, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: pick
+        run: |
+          n=$(git diff --name-only HEAD~1 HEAD | grep -m1 -E '^pawsome/jobs/[a-z0-9_]+/plan.json$' | cut -d/ -f3 || true)
+          [ -n "$n" ] || { echo "no pawsome job in this push"; exit 1; }
+          echo "name=$n" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg)) 2>&1 | tail -2
+          pip install -q pillow numpy
+      - run: |
+          set -o pipefail
+          X264_PRESET=medium python pawsome/render.py "${{ steps.pick.outputs.name }}" 2>&1 | tee render.log
+        env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
+      - if: failure()
+        run: tse/push_log.sh render.log "pawsome-${{ steps.pick.outputs.name }}"
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - name: commit video
+        run: |
+          n="${{ steps.pick.outputs.name }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "videos/pawsome/$n.mp4" "pawsome/jobs/$n/vo" "pawsome/jobs/$n/result.json" "pawsome/jobs/$n/sheet.jpg" "pawsome/jobs/$n/description.txt"
+          git commit -m "Pawsome video $n"
+          for k in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((k*5)); done
