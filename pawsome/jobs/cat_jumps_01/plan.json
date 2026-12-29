@@ -1,0 +1,14 @@
+{
+ "top": "Ranking The Best",
+ "topic": "Cat Jumps",
+ "intro": "Ranking the best cat jumps.",
+ "items": [
+  {"rank": 5, "label": "Tiny hop", "clip": "clips/05.mp4", "cx": 0.42, "line": "Number five. Tiny legs, big dreams, zero height."},
+  {"rank": 4, "label": "Miscalculated", "clip": "clips/04.mp4", "cx": 0.2, "line": "Number four. Did the math. Got it wrong."},
+  {"rank": 3, "label": "Locked in", "clip": "clips/03.mp4", "cx": 0.35, "line": "Number three. Locked onto that toy like a missile."},
+  {"rank": 2, "label": "Superhero", "clip": "clips/02.mp4", "cx": 0.6, "line": "Number two. Came down from the skylight like a superhero."},
+  {"rank": 1, "label": "Legendary", "clip": "clips/01.mp4", "cx": 0.5, "line": "And number one. Slow motion makes it even better."}
+ ],
+ "outro": "Which jump was your favorite?",
+ "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}
+}
