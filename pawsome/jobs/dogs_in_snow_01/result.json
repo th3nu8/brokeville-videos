@@ -1,6 +1,6 @@
 {
  "video": "videos/pawsome/dogs_in_snow_01.mp4",
- "seconds": 64.52,
+ "seconds": 53.99,
  "size": [
   1080,
   1920
@@ -19,27 +19,27 @@
   {
    "rank": 5,
    "start": 0.0,
-   "dur": 13.67
+   "dur": 11.17
   },
   {
    "rank": 4,
-   "start": 13.67,
-   "dur": 11.83
+   "start": 11.17,
+   "dur": 9.33
   },
   {
    "rank": 3,
-   "start": 25.5,
-   "dur": 12.61
+   "start": 20.5,
+   "dur": 10.61
   },
   {
    "rank": 2,
-   "start": 38.11,
-   "dur": 11.36
+   "start": 31.11,
+   "dur": 8.86
   },
   {
    "rank": 1,
-   "start": 49.47,
-   "dur": 15.0
+   "start": 39.97,
+   "dur": 14.0
   }
  ]
 }
