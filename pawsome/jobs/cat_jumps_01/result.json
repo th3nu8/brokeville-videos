@@ -1,0 +1,45 @@
+{
+ "video": "videos/pawsome/cat_jumps_01.mp4",
+ "seconds": 41.19,
+ "size": [
+  1080,
+  1920
+ ],
+ "audio": true,
+ "voice_lines": {
+  "intro": 1.7,
+  "05": 5.02,
+  "04": 2.93,
+  "03": 3.29,
+  "02": 3.94,
+  "01": 3.19,
+  "outro": 1.52
+ },
+ "timeline": [
+  {
+   "rank": 5,
+   "start": 0.0,
+   "dur": 9.16
+  },
+  {
+   "rank": 4,
+   "start": 9.16,
+   "dur": 8.0
+  },
+  {
+   "rank": 3,
+   "start": 17.16,
+   "dur": 8.0
+  },
+  {
+   "rank": 2,
+   "start": 25.16,
+   "dur": 8.0
+  },
+  {
+   "rank": 1,
+   "start": 33.16,
+   "dur": 8.0
+  }
+ ]
+}
