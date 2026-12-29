@@ -12,6 +12,7 @@
   cut NAME NN ID START DUR     cut a segment into pawsome/jobs/NAME/clips/NN.mp4 (and remember the credit)
   push NAME                    commit pawsome/jobs/NAME and push; that starts the "Pawsome render" workflow
   used                         every clip used in a ranking so far
+  log NAME TITLE POST_ID       add the posted video to pawsome/episodes.md and push
 
 The repo is a sparse clone of th3nu8/brokeville-videos at /yt-vids/pawsome/repo (only pawsome/ is checked out).
 Downloads here are separate from the grandma clips in /yt-vids/animal-vids.
@@ -175,7 +176,7 @@ def cmd_sheet(a):
             out = Path(td) / "s.jpg"
             subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", "%.2f" % t0, "-t", "%.2f" % (t1 - t0), "-i", str(p),
                             "-vf", "fps=1/%.3f,scale=%d:-2,tile=4x4" % (step, w), "-frames:v", "1", "-q:v", str(q), str(out)], check=True)
-            if out.stat().st_size < 43000:
+            if out.stat().st_size < 40000:
                 break
         print("clip %s: %.1f s long. Sheet = 16 frames, left to right then down, one every %.2f s starting at %.1f s." % (a.id, d, step, t0))
         print("BASE64_JPEG_START")
@@ -184,6 +185,8 @@ def cmd_sheet(a):
 
 
 def cmd_cut(a):
+    if not re.fullmatch(r"[a-z0-9_]+", a.name):
+        sys.exit("job names are lowercase letters, digits and _")
     e, p = src(a.id)
     d = duration(p)
     start = max(0.0, min(a.start, d - 1)); dur = max(1.0, min(a.dur, d - start))
@@ -208,6 +211,7 @@ def git(*args, check=True):
 
 
 def cmd_push(a):
+    git("pull", "-q", "--rebase", "origin", "main", check=False)
     job = REPO / "pawsome" / "jobs" / a.name
     plan = jload(job / "plan.json", None)
     if not plan:
@@ -228,6 +232,21 @@ def cmd_push(a):
     sys.exit("push failed")
 
 
+def cmd_log(a):
+    ep = REPO / "pawsome" / "episodes.md"
+    if not ep.exists():
+        ep.write_text("# Pawsome Ranks episodes\n\n| date | job | title | Metricool post |\n|---|---|---|---|\n")
+    with ep.open("a") as f:
+        f.write("| %s | %s | %s | %s |\n" % (datetime.now().strftime("%Y-%m-%d"), a.name, a.title.replace("|", "/"), a.post))
+    git("add", "pawsome/episodes.md")
+    git("-c", "user.name=th3nu8", "-c", "user.email=blueboltgamingyt@gmail.com", "commit", "-q", "-m", "Pawsome log " + a.name)
+    for k in range(4):
+        git("pull", "-q", "--rebase", "origin", "main", check=False)
+        if subprocess.run(["git", "-C", str(REPO), "push", "-q", "origin", "HEAD:main"]).returncode == 0:
+            print("logged"); return
+    sys.exit("push failed")
+
+
 def cmd_used(a):
     for i, n in jload(USED, {}).items():
         print(i, n)
@@ -245,6 +264,7 @@ def main():
     s = sp.add_parser("sheet"); s.add_argument("id", type=vid_id); s.add_argument("--from", dest="start", type=float, default=0); s.add_argument("--to", dest="end", type=float, default=0)
     s = sp.add_parser("cut"); s.add_argument("name"); s.add_argument("nn", type=int); s.add_argument("id", type=vid_id); s.add_argument("start", type=float); s.add_argument("dur", type=float)
     s = sp.add_parser("push"); s.add_argument("name")
+    s = sp.add_parser("log"); s.add_argument("name"); s.add_argument("title"); s.add_argument("post")
     a = ap.parse_args()
     HOME.mkdir(parents=True, exist_ok=True)
     globals()["cmd_" + a.cmd.lstrip("_")](a)
