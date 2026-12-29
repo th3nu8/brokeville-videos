@@ -1,0 +1,45 @@
+{
+ "video": "videos/pawsome/dogs_in_snow_01.mp4",
+ "seconds": 64.52,
+ "size": [
+  1080,
+  1920
+ ],
+ "audio": true,
+ "voice_lines": {
+  "intro": 1.93,
+  "05": 4.44,
+  "04": 4.68,
+  "03": 5.46,
+  "02": 4.21,
+  "01": 4.96,
+  "outro": 1.99
+ },
+ "timeline": [
+  {
+   "rank": 5,
+   "start": 0.0,
+   "dur": 13.67
+  },
+  {
+   "rank": 4,
+   "start": 13.67,
+   "dur": 11.83
+  },
+  {
+   "rank": 3,
+   "start": 25.5,
+   "dur": 12.61
+  },
+  {
+   "rank": 2,
+   "start": 38.11,
+   "dur": 11.36
+  },
+  {
+   "rank": 1,
+   "start": 49.47,
+   "dur": 15.0
+  }
+ ]
+}
