@@ -27,7 +27,7 @@ plan.json:
 }
 cx = where the animal is across the clip (0 = left edge, 0.5 = middle, 1 = right edge): the clip is cropped to fill
 the tall screen around that point. While Adam says the line the clip plays blurred and quiet; then it restarts from
-its first frame, sharp and loud, for "play" seconds (default 7, at most the clip's length). Cut clips 8-10 s long
+its first frame, sharp and loud, for "play" seconds (default 6.5, at most the clip's length). Cut clips 8-10 s long
 with the action in the first 6-7 s.
 """
 import base64, json, math, os, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.request, wave
