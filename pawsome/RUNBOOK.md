@@ -1,7 +1,6 @@
 # Pawsome Ranks: daily runbook
 
-One YouTube Short a day on the owner's channel **Pawsome Ranks** (Metricool brand `8340054`, YouTube only, no
-TikTok). Format: **"Ranking The Best <animal thing>"**: 5 real animal clips counted down from 5 to 1, a short
+One YouTube Short a day on the owner's channel **Pawsome Ranks** (posted with Buffer, YouTube only, no TikTok). Format: **"Ranking The Best <animal thing>"**: 5 real animal clips counted down from 5 to 1, a short
 **Adam** voice line on every clip, word-by-word captions, a big 1-5 list on the left that fills in with a short
 label. No scores ("8/10") anywhere. About **40-55 s** long (research: longer Shorts break out more often within a
 channel, but a ranking has to stay punchy; 5 clips of ~8-10 s each).
@@ -20,7 +19,7 @@ Short he picked ("Ranking The Best Aura Crowd Moments"). `pawsome/render.py` dra
 - **GitHub Actions** ("Pawsome render", `.github/workflows/pawsome.yml`): when the job's `plan.json` is pushed it
   records the voice lines (ElevenLabs Adam, key in the repo secret `ELEVENLABS_API_KEY`; never print it), renders,
   and commits `videos/pawsome/<name>.mp4`, `sheet.jpg`, `result.json` and `description.txt`. About 3-5 minutes.
-- **Metricool** posts it to YouTube from the public raw URL.
+- **Buffer** posts it to YouTube at the day's recommended time (step 8).
 
 ## Copyright: only Creative Commons clips
 
@@ -34,8 +33,8 @@ zoos, sanctuaries, slow-motion hobbyists.
 
 ### 1. Pick today's topic
 
-Read `pawsome/episodes.md` (topics already done) and, if available, Metricool's YouTube numbers for the last
-videos. Pick a **specific, funny or impressive theme** with a clear "best" order, e.g. Cat Jumps, Dogs Stealing
+Read `pawsome/episodes.md` (topics already done) and, if available, Buffer's numbers for the last videos
+(`list_posts` with `includeMetrics: true`). Pick a **specific, funny or impressive theme** with a clear "best" order, e.g. Cat Jumps, Dogs Stealing
 Food, Animals Being Dramatic, Goat Screams, Dogs Seeing Snow, Parrots Talking, Animals Getting Zoomies, Ducklings
 Following Mom, Dog Reactions To Magic, Cats vs Cucumbers (only if not cruel). Don't repeat a topic from the last
 14 days. If one topic clearly beat the channel's median views, do a variant of it ("... Part 2" or a sister topic).
@@ -109,21 +108,29 @@ Clone or pull th3nu8/brokeville-videos in your workspace (or fetch the files wit
 frames yourself: the animal must be in frame for every clip (wrong `cx` is the usual problem: fix `cx`, push the
 plan again, re-render), captions readable, list filling in. Never post a broken video.
 
-### 8. Post (YouTube only)
+### 8. Post with Buffer (YouTube only)
 
-`getScheduledPosts` first: if today already has a Pawsome Ranks post, don't post again.
-`createScheduledPost`, blogId `8340054`, providers `[{"network": "youtube"}]` only:
-- **date:** today 17:00 America/Chicago (the channel's evening viewer peak); if that's past, now + 15 min.
-- **media:** `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/pawsome/<name>.mp4`
-  (check it answers 200 first).
-- **text / description:** one line hook ("Number 1 is unreal 😂"), a comment question, then the full contents of
-  `pawsome/jobs/<name>/description.txt` (the CC BY credits are required by the licence), then
-  `#shorts #animals #ranking #<animal>`.
-- **youtubeData:** `{"title": "Ranking The Best <Topic> 🐾" (<=100 chars), "type": "short", "privacy": "public",
-  "madeForKids": false, "category": "PETS_ANIMALS", "isAiGeneratedContent": false, "tags": ["animals", "ranking", ...]}`.
-  (PETS_ANIMALS is a valid Metricool category.)
+The owner posts through **Buffer** (not Metricool any more). Organization "My organization"
+`6b33befbfcf01ab7c59fc6fd`, YouTube channel **Pawsome Ranked** `6b33bf1eff36e1dda229ee81`, timezone
+America/Detroit (Eastern). The channel's posting schedule holds Buffer's recommended slot for each day:
+Mon 9:16 PM, Tue 9:34 PM, Wed 8:07 PM, Thu 7:54 PM, Fri 6:42 PM, Sat 7:36 PM, Sun 12:52 PM (Eastern).
+Read it fresh with `get_channel` (its `postingSchedule`) in case the owner changes it.
+
+1. `list_posts` (organizationId above, channelIds [channel], status scheduled, dueAt = today in Eastern): if a
+   Pawsome post is already scheduled today, don't post again. The free plan allows only 10 scheduled posts.
+2. `upload_asset` with `url` = `https://raw.githubusercontent.com/th3nu8/brokeville-videos/main/videos/pawsome/<name>.mp4`
+   (check it answers 200 first) and `name` = `<name>.mp4`. If its status is "processing", poll `list_assets` until "ready".
+3. `create_post`: channelId above, `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = **today's
+   slot** from the posting schedule with the Eastern offset (e.g. `2026-12-29T21:34:00-05:00`). If today's slot
+   has already passed, use `mode` "shareNext" instead. `assets` [{"video": {"id": <asset id>}}].
+   - **text** (the YouTube description): a hook line ("Number 1 is unreal 😂"), a comment question, then the full
+     contents of `pawsome/jobs/<name>/description.txt` (the CC BY credits are required by the licence), then
+     `#shorts #animals #ranking #<animal>`.
+   - **metadata.youtube:** `{"type": "short", "title": "Ranking The Best <Topic> 🐾" (<=100 chars), "categoryId": "15"
+     (Pets & Animals), "privacy": "public", "madeForKids": false, "isAiGenerated": false, "license": "youtube"}`.
+   Buffer then publishes it by itself at that time.
 
 ### 9. Log
 
-`/yt-vids/pawsome/rank log <name> "<title>" <metricool post id>`. Then send the owner a short summary: title,
+`/yt-vids/pawsome/rank log <name> "<title>" <buffer post id>`. Then send the owner a short summary: title,
 the 5 clips (rank, label, channel), length, post time, and that you can't hear the audio.
