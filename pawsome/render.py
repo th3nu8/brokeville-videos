@@ -26,7 +26,9 @@ plan.json:
  "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}     # optional (Adam is the default)
 }
 cx = where the animal is across the clip (0 = left edge, 0.5 = middle, 1 = right edge): the clip is cropped to fill
-the tall screen around that point. Each clip plays for its voice line plus about 2 s (at least 8 s), so cut clips 10-12 s long.
+the tall screen around that point. While Adam says the line the clip plays blurred and quiet; then it restarts from
+its first frame, sharp and loud, for "play" seconds (default 7, at most the clip's length). Cut clips 8-10 s long
+with the action in the first 6-7 s.
 """
 import base64, json, math, os, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.request, wave
 from pathlib import Path
@@ -235,43 +237,66 @@ def write_sfx(path):
 
 
 # ---------------------------------------------------------------- render
-def segment(clip, cx, layers, pop, caps, vo_files, seg, out, sfx):
-    """layers: static PNG; pop: PNG that fades in at 0.1 s; caps: [(png, start, end)]; vo_files: [(mp3, start, dur)]."""
+def segment(clip, cx, layers, pop, caps, vo_files, phases, out, sfx):
+    """One ranked clip, built from phases: ("talk", dur) = the clip blurred and quiet while Adam speaks,
+    ("play", dur) = the clip restarted from its first frame, sharp and at full sound. A talk phase after a play
+    phase (the outro) carries on from where the clip got to. layers: static PNG; pop: PNG that fades in at 0.1 s;
+    caps: [(png, start, end)]; vo_files: [(mp3, start, dur)], times measured from the start of the segment."""
     d, has_a, cw, ch = probe(clip)
-    cmd = ["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-t", "%.3f" % seg, "-i", str(clip),
-           "-loop", "1", "-t", "%.3f" % seg, "-i", str(layers), "-loop", "1", "-t", "%.3f" % seg, "-i", str(pop)]
+    seg = sum(x for _, x in phases)
+    area = H - BAR
+    cmd = ["ffmpeg", "-v", "error", "-y"]
+    f, offs, pos = [], [], 0.0
+    for i, (kind, dur) in enumerate(phases):
+        off = 0.0 if kind == "play" or i == 0 else pos      # play restarts the clip; a later talk continues it
+        offs.append(off)
+        cmd += ["-stream_loop", "-1", "-ss", "%.3f" % (off % max(d, 0.1)), "-t", "%.3f" % dur, "-i", str(clip)]
+        pos = (off + dur) if kind == "play" else pos
+    n = len(phases)
+    cmd += ["-loop", "1", "-t", "%.3f" % seg, "-i", str(layers), "-loop", "1", "-t", "%.3f" % seg, "-i", str(pop)]
     for p, _, _ in caps:
         cmd += ["-loop", "1", "-t", "%.3f" % seg, "-i", str(p)]
-    ai = 3 + len(caps)
+    ai = n + 2 + len(caps)
     for p, _, _ in vo_files:
         cmd += ["-i", str(p)]
     cmd += ["-i", str(sfx)]
-    area = H - BAR
-    # scale the clip to the height of the tall area, then crop it to the screen width around cx
-    f = ["[0:v]fps=30,setsar=1,scale=-2:%d:flags=lanczos,crop=%d:%d:'max(0,min(iw-%d,iw*%.3f-%d))':0[cl]" % (area, W, area, W, cx, W // 2),
-         "color=c=black:s=%dx%d:r=30,trim=duration=%.3f[base]" % (W, H, seg),
-         "[base][cl]overlay=0:%d:shortest=1[v0]" % BAR,
-         "[v0][1:v]overlay=0:0[v1]",
-         "[2:v]format=rgba,fade=t=in:st=0.08:d=0.18:alpha=1[pp]",
-         "[v1][pp]overlay=0:0[v2]"]
+    crop = "scale=-2:%d:flags=lanczos,crop=%d:%d:'max(0,min(iw-%d,iw*%.3f-%d))':0" % (area, W, area, W, cx, W // 2)
+    cat = []
+    for i, (kind, dur) in enumerate(phases):
+        v = "[%d:v]fps=30,setsar=1,%s,trim=duration=%.3f,setpts=PTS-STARTPTS" % (i, crop, dur)
+        if kind == "talk":   # soft blur (done small, so it's cheap) and a little darker, so the words stand out
+            v += ",scale=270:%d,boxblur=7:2,scale=%d:%d,eq=brightness=-0.12" % (area // 4, W, area)
+        f.append(v + ",setsar=1[pv%d]" % i)
+        if has_a:
+            f.append("[%d:a]aresample=44100,aformat=channel_layouts=stereo,atrim=duration=%.3f,asetpts=PTS-STARTPTS,apad,atrim=duration=%.3f,volume=%s[pa%d]"
+                     % (i, dur, dur, "0.12" if kind == "talk" else "0.85", i))
+        else:
+            f.append("anullsrc=r=44100:cl=stereo,atrim=duration=%.3f[pa%d]" % (dur, i))
+        cat.append("[pv%d][pa%d]" % (i, i))
+    f.append("%sconcat=n=%d:v=1:a=1[cl][ca]" % ("".join(cat), n))
+    f += ["color=c=black:s=%dx%d:r=30,trim=duration=%.3f[base]" % (W, H, seg),
+          "[base][cl]overlay=0:%d:shortest=1[v0]" % BAR,
+          "[v0][%d:v]overlay=0:0[v1]" % n,
+          "[%d:v]format=rgba,fade=t=in:st=0.08:d=0.18:alpha=1[pp]" % (n + 1),
+          "[v1][pp]overlay=0:0[v2]"]
     last = "v2"
-    for i, (_, s, e) in enumerate(caps):
-        f.append("[%s][%d:v]overlay=0:0:enable='between(t,%.3f,%.3f)'[c%d]" % (last, 3 + i, s, e, i)); last = "c%d" % i
+    for i, (_, st, en) in enumerate(caps):
+        f.append("[%s][%d:v]overlay=0:0:enable='between(t,%.3f,%.3f)'[c%d]" % (last, n + 2 + i, st, en, i)); last = "c%d" % i
     f.append("[%s]format=yuv420p[vout]" % last)
-    duck = "+".join("between(t,%.3f,%.3f)" % (s, s + l) for _, s, l in vo_files) or "0"
-    if has_a:
-        f.append("[0:a]aresample=44100,aformat=channel_layouts=stereo,volume='if(%s,0.22,0.7)':eval=frame[ca]" % duck)
-    else:
-        f.append("anullsrc=r=44100:cl=stereo,atrim=0:%.3f[ca]" % seg)
     mix = ["[ca]"]
-    for i, (p, s, _) in enumerate(vo_files):
-        f.append("[%d:a]aresample=44100,aformat=channel_layouts=stereo,adelay=%d|%d,volume=1.7[vo%d]" % (ai + i, s * 1000, s * 1000, i))
+    for i, (p, st, _) in enumerate(vo_files):
+        f.append("[%d:a]aresample=44100,aformat=channel_layouts=stereo,adelay=%d|%d,volume=1.7[vo%d]" % (ai + i, st * 1000, st * 1000, i))
         mix.append("[vo%d]" % i)
-    f.append("[%d:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.7[sx]" % (ai + len(vo_files))); mix.append("[sx]")
+    # whoosh + ding on the reveal, and again when the clip restarts
+    play_at = sum(x for k, x in phases[:[k for k, _ in phases].index("play")]) if any(k == "play" for k, _ in phases) else 0
+    f.append("[%d:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.7,asplit=2[sx0][sx1]" % (ai + len(vo_files)))
+    f.append("[sx1]adelay=%d|%d,volume=0.6[sx2]" % (play_at * 1000, play_at * 1000))
+    mix += ["[sx0]", "[sx2]"]
     f.append("%samix=inputs=%d:duration=first:normalize=0,atrim=0:%.3f,asetpts=N/SR/TB[aout]" % ("".join(mix), len(mix), seg))
     run(cmd + ["-filter_complex", ";".join(f), "-map", "[vout]", "-map", "[aout]", "-t", "%.3f" % seg,
                "-c:v", "libx264", "-preset", os.environ.get("X264_PRESET", "veryfast"), "-crf", "19", "-r", "30",
                "-c:a", "aac", "-b:a", "192k", "-ar", "44100", str(out)])
+    return seg
 
 
 def main():
@@ -296,20 +321,23 @@ def main():
         if k == 0 and "intro" in vo:
             parts.append(("intro", t)); t += vo["intro"]["dur"] + 0.15
         parts.append(("%02d" % r, t)); t += vo["%02d" % r]["dur"]
+        talk = t + 0.35
+        clip_len = probe(job / it["clip"])[0]
+        play = max(3.0, min(clip_len, float(it.get("play", 6.5))))
+        phases = [("talk", talk), ("play", play)]
         if k == len(items) - 1 and "outro" in vo:
-            t += 0.5; parts.append(("outro", t)); t += vo["outro"]["dur"]
-        seg = max(8.0, t + 2.0)
+            parts.append(("outro", talk + play + 0.2)); phases.append(("talk", vo["outro"]["dur"] + 0.9))
         caps, vfiles, ci = [], [], 0
         for key, st in parts:
             v = vo[key]; vfiles.append((v["mp3"], st, v["dur"]))
             ch = chunks(v["words"])
             for j, c in enumerate(ch):
-                s = st + c[0][1]
+                s0 = st + c[0][1]
                 e = st + (ch[j + 1][0][1] if j + 1 < len(ch) else c[-1][2] + 0.25)
                 p = td / ("C%02d_%03d.png" % (k, ci)); ci += 1
-                caption_png(" ".join(w[0] for w in c), p); caps.append((p, s, e))
+                caption_png(" ".join(w[0] for w in c), p); caps.append((p, s0, e))
         out = td / ("S%02d.mp4" % k)
-        segment(job / it["clip"], float(it.get("cx", 0.5)), layers, pop, caps, vfiles, seg, out, sfx)
+        seg = segment(job / it["clip"], float(it.get("cx", 0.5)), layers, pop, caps, vfiles, phases, out, sfx)
         segs.append(out); timeline.append({"rank": r, "start": round(t_total, 2), "dur": round(seg, 2)}); t_total += seg
         print("segment %d/%d  #%d  %.1f s" % (k + 1, len(items), r, seg), flush=True)
     lst = td / "list.txt"; lst.write_text("".join("file '%s'\n" % s for s in segs))

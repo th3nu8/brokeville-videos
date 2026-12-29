@@ -64,14 +64,15 @@ One sheet per call (the connector cuts output at ~60 KB). Reject: animated/CGI/A
 branded intros, very dark footage, an animal that's tiny or off to one side the whole time, anything with an
 animal hurt, scared or in danger. Keep the 5 best and **order them**: #1 must be the most impressive/funniest.
 
-For each kept clip note the best 10-12 s (where the action is) and **`cx`**, where the animal is across the frame
+For each kept clip note the best 8-10 s, with the action in its first 6-7 s (while Adam talks the clip plays
+blurred, then it restarts from that first frame, sharp, for 6.5 s; set an item's "play" to change that), and **`cx`**, where the animal is across the frame
 (0 = left edge, 0.5 = middle, 1 = right). The renderer crops the clip to the tall screen around `cx`, keeping only
 about a third of a wide clip, so `cx` must follow the action. Prefer clips where the animal stays in one area.
 
 ### 4. Cut
 
 ```
-/yt-vids/pawsome/rank cut <name> 5 <ID> <start_s> 10
+/yt-vids/pawsome/rank cut <name> 5 <ID> <start_s> 9
 ... one per rank, 4 3 2 1 ...
 ```
 `<name>` = `<topic>_<NN>` in lowercase with underscores (e.g. `cat_jumps_01`). This also writes `credits.json`.
@@ -91,8 +92,8 @@ about a third of a wide clip, so `cx` must follow the action. Prefer clips where
 - **label:** 1-2 words in the owner's style: "Almost", "Perfect", "Loud silence", "Legendary", "Full send". No
   scores, no emojis (the font can't draw them).
 - **line:** starts "Number five." ... "And number one.", then ONE funny, specific observation about what's on
-  screen, 6-12 words. Write what's actually in the clip, not a guess. These keep people watching: make each one land.
-- **intro:** at most 6 words. **outro:** a comment question ("Which one was your favorite?").
+  screen, 4-8 words (the clip waits, blurred, while Adam talks, so keep it short). Write what's actually in the clip, not a guess. These keep people watching: make each one land.
+- **intro:** at most 5 words (it also plays over the blurred first clip). **outro:** a comment question ("Which one was your favorite?").
 
 ### 6. Render
 
