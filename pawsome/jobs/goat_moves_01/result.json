@@ -1,6 +1,6 @@
 {
  "video": "videos/pawsome/goat_moves_01.mp4",
- "seconds": 56.76,
+ "seconds": 55.26,
  "size": [
   1080,
   1920
@@ -24,22 +24,22 @@
   {
    "rank": 4,
    "start": 11.18,
-   "dur": 10.65
+   "dur": 10.15
   },
   {
    "rank": 3,
-   "start": 21.82,
+   "start": 21.32,
    "dur": 9.33
   },
   {
    "rank": 2,
-   "start": 31.15,
+   "start": 30.65,
    "dur": 10.09
   },
   {
    "rank": 1,
-   "start": 41.25,
-   "dur": 15.48
+   "start": 40.75,
+   "dur": 14.48
   }
  ]
 }
