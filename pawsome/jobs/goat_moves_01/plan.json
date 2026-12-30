@@ -1,0 +1,19 @@
+{
+ "top": "Ranking The Best",
+ "topic": "Goat Moves",
+ "intro": "Ranking the best goat moves.",
+ "items": [
+  {"rank": 5, "label": "Sparring", "clip": "clips/05.mp4", "cx": 0.5, "play": 4.5,
+   "line": "Number five. Two days old and already practicing headbutts."},
+  {"rank": 4, "label": "Popcorn", "clip": "clips/04.mp4", "cx": 0.42, "play": 6.0,
+   "line": "Number four. That baby goat bounced like a popcorn kernel."},
+  {"rank": 3, "label": "Lumberjacks", "clip": "clips/03.mp4", "cx": 0.52, "play": 4.5,
+   "line": "Number three. A whole woodpile, and they chose the top."},
+  {"rank": 2, "label": "Parkour", "clip": "clips/02.mp4", "cx": 0.42, "play": 5.5,
+   "line": "Number two. Hay bales are just goat parkour courses."},
+  {"rank": 1, "label": "Never quits", "clip": "clips/01.mp4", "cx": 0.38, "play": 8.0,
+   "line": "And number one. Kept jumping at that window until it worked."}
+ ],
+ "outro": "Which goat move was your favorite?",
+ "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}
+}
