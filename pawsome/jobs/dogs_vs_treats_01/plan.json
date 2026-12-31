@@ -1,0 +1,8 @@
+{"top": "Ranking The Best", "topic": "Dogs Vs Treats", "intro": "Ranking dogs versus treats.",
+ "items": [
+  {"rank": 5, "label": "Full send", "clip": "clips/05.mp4", "cx": 0.62, "line": "Number five. Full kangaroo jump, then a quick grass search."},
+  {"rank": 4, "label": "Bonk", "clip": "clips/04.mp4", "cx": 0.68, "line": "Number four. That popcorn bounced right off his face."},
+  {"rank": 3, "label": "Smooth", "clip": "clips/03.mp4", "cx": 0.5, "line": "Number three. Slow motion catch, then the proudest little smile."},
+  {"rank": 2, "label": "Slurp", "clip": "clips/02.mp4", "cx": 0.48, "line": "Number two. That tongue is working overtime on this spoon."},
+  {"rank": 1, "label": "Legendary", "clip": "clips/01.mp4", "cx": 0.57, "line": "And number one. Pancake on his nose, gone in one snap."}],
+ "outro": "Which dog was your favorite?", "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}}
