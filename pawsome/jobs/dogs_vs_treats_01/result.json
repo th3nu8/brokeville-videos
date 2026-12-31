@@ -1,0 +1,45 @@
+{
+ "video": "videos/pawsome/dogs_vs_treats_01.mp4",
+ "seconds": 61.49,
+ "size": [
+  1080,
+  1920
+ ],
+ "audio": true,
+ "voice_lines": {
+  "intro": 1.7,
+  "05": 4.31,
+  "04": 3.76,
+  "03": 5.38,
+  "02": 4.0,
+  "01": 4.0,
+  "outro": 1.49
+ },
+ "timeline": [
+  {
+   "rank": 5,
+   "start": 0.0,
+   "dur": 13.31
+  },
+  {
+   "rank": 4,
+   "start": 13.31,
+   "dur": 10.91
+  },
+  {
+   "rank": 3,
+   "start": 24.22,
+   "dur": 12.53
+  },
+  {
+   "rank": 2,
+   "start": 36.75,
+   "dur": 11.15
+  },
+  {
+   "rank": 1,
+   "start": 47.9,
+   "dur": 13.54
+  }
+ ]
+}
