@@ -1,6 +1,6 @@
 {
  "video": "videos/pawsome/dogs_howling_01.mp4",
- "seconds": 61.42,
+ "seconds": 54.12,
  "size": [
   1080,
   1920
@@ -19,27 +19,27 @@
   {
    "rank": 5,
    "start": 0.0,
-   "dur": 12.42
+   "dur": 10.92
   },
   {
    "rank": 4,
-   "start": 12.42,
-   "dur": 10.99
+   "start": 10.92,
+   "dur": 9.49
   },
   {
    "rank": 3,
-   "start": 23.41,
-   "dur": 10.99
+   "start": 20.41,
+   "dur": 9.49
   },
   {
    "rank": 2,
-   "start": 34.4,
-   "dur": 12.94
+   "start": 29.9,
+   "dur": 11.14
   },
   {
    "rank": 1,
-   "start": 47.34,
-   "dur": 14.03
+   "start": 41.04,
+   "dur": 13.03
   }
  ]
 }
