@@ -1,0 +1,45 @@
+{
+ "video": "videos/pawsome/dogs_howling_01.mp4",
+ "seconds": 61.42,
+ "size": [
+  1080,
+  1920
+ ],
+ "audio": true,
+ "voice_lines": {
+  "intro": 1.7,
+  "05": 3.42,
+  "04": 3.84,
+  "03": 3.84,
+  "02": 4.49,
+  "01": 4.6,
+  "outro": 1.38
+ },
+ "timeline": [
+  {
+   "rank": 5,
+   "start": 0.0,
+   "dur": 12.42
+  },
+  {
+   "rank": 4,
+   "start": 12.42,
+   "dur": 10.99
+  },
+  {
+   "rank": 3,
+   "start": 23.41,
+   "dur": 10.99
+  },
+  {
+   "rank": 2,
+   "start": 34.4,
+   "dur": 12.94
+  },
+  {
+   "rank": 1,
+   "start": 47.34,
+   "dur": 14.03
+  }
+ ]
+}
