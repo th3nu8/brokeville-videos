@@ -1,0 +1,8 @@
+{"top": "Ranking The Best", "topic": "Dog Howls", "intro": "Ranking the best dog howls.",
+ "items": [
+  {"rank": 5, "label": "Rookie", "clip": "clips/05.mp4", "cx": 0.5, "line": "Number five. Still on the leash, already singing opera."},
+  {"rank": 4, "label": "Fluffy solo", "clip": "clips/04.mp4", "cx": 0.5, "line": "Number four. Looks like a mop, sounds like a wolf."},
+  {"rank": 3, "label": "Duet", "clip": "clips/03.mp4", "cx": 0.45, "line": "Number three. Comfy on a lap, answering every fire truck."},
+  {"rank": 2, "label": "Road trip", "clip": "clips/02.mp4", "cx": 0.37, "play": 7.8, "line": "Number two. Yawns first, then howls from the back seat."},
+  {"rank": 1, "label": "Legendary", "clip": "clips/01.mp4", "cx": 0.55, "line": "And number one. Big fluffy cloud doing a perfect siren impression."}],
+ "outro": "Which howl was your favorite?", "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}}
