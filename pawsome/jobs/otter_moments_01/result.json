@@ -1,0 +1,45 @@
+{
+ "video": "videos/pawsome/otter_moments_01.mp4",
+ "seconds": 60.2,
+ "size": [
+  1080,
+  1920
+ ],
+ "audio": true,
+ "voice_lines": {
+  "intro": 1.8,
+  "05": 3.71,
+  "04": 4.26,
+  "03": 3.66,
+  "02": 3.76,
+  "01": 3.89,
+  "outro": 1.28
+ },
+ "timeline": [
+  {
+   "rank": 5,
+   "start": 0.0,
+   "dur": 12.81
+  },
+  {
+   "rank": 4,
+   "start": 12.81,
+   "dur": 12.41
+  },
+  {
+   "rank": 3,
+   "start": 25.22,
+   "dur": 10.81
+  },
+  {
+   "rank": 2,
+   "start": 36.03,
+   "dur": 10.91
+  },
+  {
+   "rank": 1,
+   "start": 46.94,
+   "dur": 13.22
+  }
+ ]
+}
