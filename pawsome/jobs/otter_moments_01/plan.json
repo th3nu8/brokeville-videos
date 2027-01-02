@@ -1,8 +1,8 @@
-{"top": "Ranking The Best", "topic": "Otter Moments", "intro": "Ranking the best otter moments.",
+{"top": "Ranking The Best", "topic": "Otter Moments", "intro": "Best otter moments, ranked.",
  "items": [
-  {"rank": 5, "label": "Chill", "clip": "clips/05.mp4", "cx": 0.55, "line": "Number five. He guards that ice cube like treasure."},
-  {"rank": 4, "label": "Tiny boss", "clip": "clips/04.mp4", "cx": 0.58, "play": 7.5, "line": "Number four. Tiny face, giant opinions about everything."},
-  {"rank": 3, "label": "Loud crew", "clip": "clips/03.mp4", "cx": 0.45, "line": "Number three. The whole gang showed up to complain."},
-  {"rank": 2, "label": "Big brain", "clip": "clips/02.mp4", "cx": 0.55, "line": "Number two. Solving puzzles faster than me, honestly."},
+  {"rank": 5, "label": "Chill", "clip": "clips/05.mp4", "cx": 0.55, "play": 6.0, "line": "Number five. He guards that ice cube like treasure."},
+  {"rank": 4, "label": "Tiny boss", "clip": "clips/04.mp4", "cx": 0.63, "play": 6.0, "line": "Number four. Tiny face, giant opinions about everything."},
+  {"rank": 3, "label": "Loud crew", "clip": "clips/03.mp4", "cx": 0.56, "play": 6.0, "line": "Number three. The whole gang showed up to complain."},
+  {"rank": 2, "label": "Big brain", "clip": "clips/02.mp4", "cx": 0.55, "play": 6.0, "line": "Number two. Solving puzzles faster than me, honestly."},
   {"rank": 1, "label": "Legendary", "clip": "clips/01.mp4", "cx": 0.5, "line": "And number one. He will not let go of that ball."}],
  "outro": "Which otter was your favorite?", "voice": {"id": "pNInz6obpgDQGcFmaJgB", "speed": 1.1}}
